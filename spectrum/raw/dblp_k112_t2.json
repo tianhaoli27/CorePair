@@ -1,0 +1,31 @@
+{
+  "graph": "dblp",
+  "k": 112,
+  "phase": "t2",
+  "stdout": "dblp_k112_t2.csv",
+  "stderr": "dblp_k112_t2.stderr",
+  "process": {
+    "argv": [
+      "./bin/frozen",
+      "./graphs/dblp/graph.u32",
+      "112",
+      "0",
+      "2026",
+      "indexstar",
+      "1"
+    ],
+    "cpu": 4,
+    "timeout_s": 100.0,
+    "initial_available_bytes": 7452127232,
+    "memory_total_bytes": 10451427328,
+    "reserve_bytes": 671088640,
+    "rlimit_as_bytes": 6781038592,
+    "utc_start_unix_ns": 1795835657662063474,
+    "guard": null,
+    "exit_code": 0,
+    "wall_s": 0.03706450399840833,
+    "peak_rss_bytes": 34164736,
+    "user_s": 0.019523,
+    "system_s": 0.016305999999999998
+  }
+}

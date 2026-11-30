@@ -1,0 +1,27 @@
+{
+  "edge_weight": 4294967295,
+  "global_bits": 129,
+  "global_exact": "680564571265687523251085678176999833600",
+  "graph_sha256": "3efba2461075f2797e9ebf21ad96fc2d7646c32759b4b6ac7f3191bf71611c3f",
+  "k": 2,
+  "plans": {
+    "B": {
+      "bytes": 267324404,
+      "global_total": "680564571265687523251085678176999833600",
+      "return_code": 0,
+      "rows_checked": 4194304,
+      "sha256": "a9d2dd5084948ef0b2f6a4c895499c2be334279138bea85aa90fd8f983b8b2f2"
+    },
+    "C": {
+      "bytes": 267324404,
+      "global_total": "680564571265687523251085678176999833600",
+      "return_code": 0,
+      "rows_checked": 4194304,
+      "sha256": "a9d2dd5084948ef0b2f6a4c895499c2be334279138bea85aa90fd8f983b8b2f2"
+    }
+  },
+  "row_bits": 107,
+  "row_exact": "162259238068029290020724696678400",
+  "vertices": 4194304,
+  "weight_sha256": "dffab0dd410657cb30c7b2fd7f2586a4792e8472e58882b3532581f8111a646d"
+}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite CorePair and record the Git commit you used."
+title: "CorePair: Factorized Query Processing for Exact Second-Order Graph Core Resilience"
+type: software
+repository-code: "https://github.com/tianhaoli27/CorePair"
+authors:
+  - family-names: Li
+    given-names: Tianhao
+    orcid: "https://orcid.org/0009-0004-1891-5791"
+  - family-names: Sun
+    given-names: Menglu
+    orcid: "https://orcid.org/0009-0004-8905-6904"
+  - family-names: Zhao
+    given-names: Yue
+    orcid: "https://orcid.org/0000-0002-7865-5555"

@@ -1,0 +1,2 @@
+# Keep all SHA-256-covered payloads byte-identical on checkout.
+* -text

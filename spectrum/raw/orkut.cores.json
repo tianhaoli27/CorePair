@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "./bin/core_spectrum",
+    "./graphs/orkut/graph.u32",
+    "3072441"
+  ],
+  "cpu": 4,
+  "timeout_s": 240,
+  "initial_available_bytes": 8552001536,
+  "memory_total_bytes": 10451427328,
+  "reserve_bytes": 671088640,
+  "rlimit_as_bytes": 7880912896,
+  "utc_start_unix_ns": 1795835348047869548,
+  "guard": null,
+  "exit_code": 0,
+  "wall_s": 10.00462072299888,
+  "peak_rss_bytes": 989376512,
+  "user_s": 7.822666,
+  "system_s": 1.901653
+}

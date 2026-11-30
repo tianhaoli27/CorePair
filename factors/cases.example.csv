@@ -1,0 +1,8 @@
+case,k,graph
+amazon5,5,graphs/amazon/graph.u32
+pokec24,24,graphs/pokec/graph.u32
+dblp10,10,graphs/dblp/graph.u32
+youtube8,8,graphs/youtube/graph.u32
+wiki10,10,graphs/wiki/graph.u32
+astro10,10,graphs/astro/graph.u32
+pokec8,8,graphs/pokec/graph.u32

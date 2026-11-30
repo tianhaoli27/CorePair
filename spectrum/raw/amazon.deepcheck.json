@@ -1,0 +1,33 @@
+{
+  "argv": [
+    "./bin/check_deep",
+    "./graphs/amazon/graph.u32",
+    "334863",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "cpu": 4,
+  "timeout_s": 120,
+  "initial_available_bytes": 7470649344,
+  "memory_total_bytes": 10451427328,
+  "reserve_bytes": 671088640,
+  "rlimit_as_bytes": 6799560704,
+  "utc_start_unix_ns": 1795836054582626627,
+  "guard": null,
+  "exit_code": 0,
+  "wall_s": 0.12001880300158518,
+  "peak_rss_bytes": 44986368,
+  "user_s": 0.098913,
+  "system_s": 0.019781999999999998,
+  "verification": "Unchanged frozen induced_core(full,k+2) matches bucket decomposition",
+  "checked_thresholds": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

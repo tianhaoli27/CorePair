@@ -1,0 +1,19 @@
+{
+  "cpu": 1,
+  "samples_per_stratum": 1024,
+  "trials": 3,
+  "warmup_passes": 1,
+  "order": "seeded shuffle per pair, rotated across three passes",
+  "seeds": {
+    "amazon5": 20261127,
+    "pokec24": 20261128,
+    "dblp10": 20261129,
+    "youtube8": 20261130,
+    "wiki10": 20261131,
+    "astro10": 20261132,
+    "pokec8": 20261133
+  },
+  "point_binary_sha256": "a94007be863e5d5fccac218a28adc96fb26632fec158e9a077f883083161a8bd",
+  "cap_bytes": 8589934592,
+  "clock": "steady_clock in nanoseconds"
+}

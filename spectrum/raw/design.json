@@ -1,0 +1,82 @@
+{
+  "frozen_zip_sha256": "c34ecb117b3b66dd40997e95a55730874ed5ef9fc0dc8eca9d2c3fec42b7db82",
+  "frozen_cpp_sha256": "94fb8dec5550f2b72e681aedf39d800f5a89528fbe57785d31eeb4d2bdb9cb1c",
+  "common_hpp_sha256": "593b186199543fabd2b7c30ec8305b8e0b63126151fdcdee48f914297800b9df",
+  "compile_flags": [
+    "g++",
+    "-O3",
+    "-DNDEBUG",
+    "-std=c++17"
+  ],
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu": 4,
+  "timeout_per_process_s": 100.0,
+  "timed_rounds": 3,
+  "graphs": {
+    "amazon": {
+      "n": 334863,
+      "raw_edges": 925872,
+      "normalized_sha256": "1e19010993a57505c49e898ce6d9a58fae3b9cfa8b500daa3d23871b193c8468",
+      "maximum_coreness": 6,
+      "thresholds": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "dblp": {
+      "n": 317080,
+      "raw_edges": 1049866,
+      "normalized_sha256": "d25ed6a024aedc4010e9e55c4bae1bf34073de38911f17dc7da6395ab4876523",
+      "maximum_coreness": 113,
+      "thresholds": [
+        10,
+        40,
+        80,
+        112,
+        113
+      ]
+    },
+    "pokec": {
+      "n": 1632803,
+      "raw_edges": 22301964,
+      "normalized_sha256": "a12e173e859da5dfa726a6bbccefee5a9ccc0ab155e71134cfd2e3f574aa272a",
+      "maximum_coreness": 47,
+      "thresholds": [
+        8,
+        24,
+        35,
+        44,
+        47
+      ]
+    },
+    "livejournal": {
+      "n": 3997962,
+      "raw_edges": 34681189,
+      "normalized_sha256": "343cd8cc0602a7e629fe338f75b023d8797d36c14b013dcdcba35c8ddb4ab55a",
+      "maximum_coreness": 360,
+      "thresholds": [
+        8,
+        90,
+        180,
+        270,
+        360
+      ]
+    },
+    "orkut": {
+      "n": 3072441,
+      "raw_edges": 117185083,
+      "normalized_sha256": "14985e31134f21cfe5d646d3c111bedcfba2d4a7376756d1db54bd8bd8f46d04",
+      "maximum_coreness": 253,
+      "thresholds": [
+        8,
+        64,
+        128,
+        192,
+        253
+      ]
+    }
+  }
+}

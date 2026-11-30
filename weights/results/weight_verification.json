@@ -1,0 +1,12 @@
+{
+  "real_configurations": 7,
+  "real_nonuniform_rows_compared": 3122222,
+  "restricted_bank_cells": 42,
+  "restricted_rows_compared": 9366666,
+  "further_explicit_rows_compared": 1113330,
+  "small_graph_weighted_rows": 3688,
+  "timed_weighted_query_evaluations": 336,
+  "caller_weight_file_rows": 20,
+  "resident_peeling_calls": 0,
+  "reported_end_to_end_scenarios": 39
+}

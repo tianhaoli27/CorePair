@@ -1,0 +1,33 @@
+{
+  "argv": [
+    "./bin/check_deep",
+    "./graphs/dblp/graph.u32",
+    "317080",
+    "12",
+    "42",
+    "82",
+    "114",
+    "115"
+  ],
+  "cpu": 4,
+  "timeout_s": 120,
+  "initial_available_bytes": 7410958336,
+  "memory_total_bytes": 10451427328,
+  "reserve_bytes": 671088640,
+  "rlimit_as_bytes": 6739869696,
+  "utc_start_unix_ns": 1795836054703372416,
+  "guard": null,
+  "exit_code": 0,
+  "wall_s": 0.07866604800074128,
+  "peak_rss_bytes": 35991552,
+  "user_s": 0.069143,
+  "system_s": 0.008334,
+  "verification": "Unchanged frozen induced_core(full,k+2) matches bucket decomposition",
+  "checked_thresholds": [
+    12,
+    42,
+    82,
+    114,
+    115
+  ]
+}

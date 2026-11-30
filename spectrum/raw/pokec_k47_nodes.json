@@ -1,0 +1,40 @@
+{
+  "graph": "pokec",
+  "k": 47,
+  "phase": "nodes",
+  "stdout": "pokec_k47_nodes.csv",
+  "stderr": "pokec_k47_nodes.stderr",
+  "process": {
+    "argv": [
+      "./bin/frozen",
+      "./graphs/pokec/graph.u32",
+      "47",
+      "0",
+      "2026",
+      "indexstar",
+      "1"
+    ],
+    "cpu": 4,
+    "timeout_s": 100.0,
+    "initial_available_bytes": 7682363392,
+    "memory_total_bytes": 10451427328,
+    "reserve_bytes": 671088640,
+    "rlimit_as_bytes": 7011274752,
+    "utc_start_unix_ns": 1795835477197377188,
+    "guard": null,
+    "exit_code": 0,
+    "wall_s": 1.154740590000074,
+    "peak_rss_bytes": 571494400,
+    "user_s": 0.83888,
+    "system_s": 0.308594
+  },
+  "audit": {
+    "node_rows": 211,
+    "node_csv_sha256": "834be7b858786caf41caaa5b49968de84f11e3973228630776ceacb19f284e74",
+    "hidden_vertices": 0,
+    "hidden_mass": 0,
+    "direct_hidden": 0,
+    "propagated_hidden": 0
+  },
+  "ledger": "pokec_k47.nodes.csv.gz"
+}

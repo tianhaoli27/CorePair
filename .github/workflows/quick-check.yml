@@ -1,0 +1,24 @@
+name: CorePair quick check
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  offline-correctness:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out the artifact
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends g++ libssl-dev python3
+      - name: Check checksum coverage
+        run: python3 -B scripts/refresh_checksums.py --check
+      - name: Build and run the offline correctness checks
+        run: sh scripts/check_quick.sh

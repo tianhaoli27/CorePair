@@ -1,0 +1,106 @@
+{
+  "historical_report": {
+    "capacity_and_omp": "passed",
+    "frozen_sha256": "c34ecb117b3b66dd40997e95a55730874ed5ef9fc0dc8eca9d2c3fec42b7db82",
+    "legacy_outputs_rebuilt": 16,
+    "manifest_files": 794,
+    "physical_policy": "passed",
+    "predecessor_replay_steps": 6,
+    "rank_and_atlas": "passed",
+    "rank_depth": "passed",
+    "regimes": "passed",
+    "registered_doi": 43,
+    "seven_ledger_query_outputs_rebuilt": 6
+  },
+  "index_identity": {
+    "all_13_lengths": "checked",
+    "atomic_commit_failure_preserved_destination": "passed",
+    "changed_identity_or_directory": "rejected",
+    "incomplete_build": "rejected",
+    "legacy_manifest_import": "passed",
+    "legacy_short_descriptor": "passed",
+    "readers": [
+      "weighted_file resident",
+      "session C"
+    ],
+    "strict_directory_byte_changes": "rejected",
+    "unsupported_layout": "rejected",
+    "v10_arrays_byte_identical": 13,
+    "wrong_dimensions": "rejected",
+    "wrong_k": "rejected",
+    "wrong_snapshot": "rejected"
+  },
+  "manifest_members": 700,
+  "mixed_sessions": {
+    "distinct_aggregate_rows": 18696542,
+    "operation_records": 1764,
+    "point_requests_checked": 7168,
+    "timed_core_configurations": 7,
+    "unique_config_pair_keys": 6643,
+    "unique_real_networks": 7,
+    "verified_core_configurations": 8,
+    "weighted_atlas": {
+      "bitmap_tests": [
+        {
+          "bitmap": 0,
+          "sha256": "43459eefe50687c5317f0b617280046b96cc0eda5885b6c8021032008ee87d0c"
+        },
+        {
+          "bitmap": 1,
+          "sha256": "0ae517b18ffb6ff8a0c2596944aef6310c4db8ada57751557d8dd3dbe1456a13"
+        },
+        {
+          "bitmap": 23,
+          "sha256": "51426479503f0e95282c1c845c14dd6293bb2118007644189510c07bd54372cb"
+        },
+        {
+          "bitmap": 31,
+          "sha256": "7c668c3f0dec123c4c04a58b8423bd4e9fffcaee4d12de2d6d62c4d90f234a43"
+        }
+      ],
+      "graph_thresholds": 378,
+      "graphs": 85,
+      "ledger_files": 1512,
+      "policies": 4,
+      "source_sha256": "73fc416df0164923607751cb759f4ae81deb5f6550bf25be59c86de3b747e41d",
+      "totals_above_uint64": 20,
+      "vertex_triples": 3688
+    }
+  },
+  "native_fixture_graphs": 4,
+  "stages": {
+    "Measured source, binary and input identities": "passed",
+    "global protection": "passed",
+    "point query and index": "passed",
+    "real graph thresholds": "passed",
+    "residual and Atlas": "passed",
+    "weighted and restricted banks": "passed"
+  },
+  "weighted_cycle": {
+    "edge_weight": 4294967295,
+    "global_bits": 129,
+    "global_exact": "680564571265687523251085678176999833600",
+    "graph_sha256": "3efba2461075f2797e9ebf21ad96fc2d7646c32759b4b6ac7f3191bf71611c3f",
+    "k": 2,
+    "plans": {
+      "B": {
+        "bytes": 267324404,
+        "global_total": "680564571265687523251085678176999833600",
+        "return_code": 0,
+        "rows_checked": 4194304,
+        "sha256": "a9d2dd5084948ef0b2f6a4c895499c2be334279138bea85aa90fd8f983b8b2f2"
+      },
+      "C": {
+        "bytes": 267324404,
+        "global_total": "680564571265687523251085678176999833600",
+        "return_code": 0,
+        "rows_checked": 4194304,
+        "sha256": "a9d2dd5084948ef0b2f6a4c895499c2be334279138bea85aa90fd8f983b8b2f2"
+      }
+    },
+    "row_bits": 107,
+    "row_exact": "162259238068029290020724696678400",
+    "vertices": 4194304,
+    "weight_sha256": "dffab0dd410657cb30c7b2fd7f2586a4792e8472e58882b3532581f8111a646d"
+  }
+}

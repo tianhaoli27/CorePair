@@ -1,0 +1,33 @@
+{
+  "argv": [
+    "./bin/check_deep",
+    "./graphs/pokec/graph.u32",
+    "1632803",
+    "10",
+    "26",
+    "37",
+    "46",
+    "49"
+  ],
+  "cpu": 4,
+  "timeout_s": 120,
+  "initial_available_bytes": 7941750784,
+  "memory_total_bytes": 10451427328,
+  "reserve_bytes": 671088640,
+  "rlimit_as_bytes": 7270662144,
+  "utc_start_unix_ns": 1795836055692854111,
+  "guard": null,
+  "exit_code": 0,
+  "wall_s": 3.51547013399977,
+  "peak_rss_bytes": 1035309056,
+  "user_s": 2.9051739999999997,
+  "system_s": 0.609271,
+  "verification": "Unchanged frozen induced_core(full,k+2) matches bucket decomposition",
+  "checked_thresholds": [
+    10,
+    26,
+    37,
+    46,
+    49
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "argv": [
+    "./bin/check_deep",
+    "./graphs/orkut/graph.u32",
+    "3072441",
+    "10",
+    "66",
+    "130",
+    "194",
+    "255"
+  ],
+  "cpu": 4,
+  "timeout_s": 120,
+  "initial_available_bytes": 8088420352,
+  "memory_total_bytes": 10451427328,
+  "reserve_bytes": 671088640,
+  "rlimit_as_bytes": 7417331712,
+  "utc_start_unix_ns": 1795836072398428486,
+  "guard": null,
+  "exit_code": 0,
+  "wall_s": 21.741749806998996,
+  "peak_rss_bytes": 5656023040,
+  "user_s": 13.845092,
+  "system_s": 7.882458,
+  "verification": "Unchanged frozen induced_core(full,k+2) matches bucket decomposition",
+  "checked_thresholds": [
+    10,
+    66,
+    130,
+    194,
+    255
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "cpu": 4,
+  "flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c++17"
+  ],
+  "shell_cpp_sha256": "77a75a859cc3de7d39e1886cd873394e7a6abc2c52392b2bdef3095827feaf38",
+  "paired_rounds": 3,
+  "frozen_control_zipped_member": "CorePair_Pokec_CrossPlatform_Data/code/shell_control/paircore_deep_shell.cpp",
+  "caps_bytes": {
+    "livejournal": 3221225472,
+    "orkut": 6442450944
+  },
+  "layouts_pair_order": "I,S; S,I; I,S",
+  "completed": 12
+}

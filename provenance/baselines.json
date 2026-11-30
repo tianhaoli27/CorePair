@@ -1,0 +1,36 @@
+{
+  "predecessor_files": [
+    {
+      "path": "history/CorePair_PVLDB_Artifact.zip",
+      "bytes": 25926704,
+      "sha256": "220fcae2a453b75f71e64ce0c78332c4145e0cc0509e0367ac1b177318282282"
+    },
+    {
+      "path": "history/CorePair_Pokec_CrossPlatform_Data.zip",
+      "bytes": 38431736,
+      "sha256": "eb18944cac450a241fc0cfa8b1714b6c5a725048f0b9cba75ddee49198dae88d"
+    }
+  ],
+  "frozen_solver_sources": [
+    {
+      "path": "stress/engines/corepair_common.hpp",
+      "bytes": 4298,
+      "sha256": "593b186199543fabd2b7c30ec8305b8e0b63126151fdcdee48f914297800b9df"
+    },
+    {
+      "path": "stress/engines/paircore.cpp",
+      "bytes": 14583,
+      "sha256": "fefd2ac0de10c7b1bacb3b686cb6662d0f33a7e78d593d1100acf72d034eec5e"
+    },
+    {
+      "path": "stress/engines/paircore_deep_shell.cpp",
+      "bytes": 15702,
+      "sha256": "77a75a859cc3de7d39e1886cd873394e7a6abc2c52392b2bdef3095827feaf38"
+    },
+    {
+      "path": "stress/engines/paircore_implicit.cpp",
+      "bytes": 13229,
+      "sha256": "94fb8dec5550f2b72e681aedf39d800f5a89528fbe57785d31eeb4d2bdb9cb1c"
+    }
+  ]
+}

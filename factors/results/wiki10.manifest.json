@@ -1,0 +1,80 @@
+{
+  "case": "wiki10",
+  "k": 10,
+  "original_graph_sha256": "10dc2510c659a68cbc6087c174af30b5fab78966b650dc609f221b4a8f0635d5",
+  "n": 30786,
+  "m": 921932,
+  "pairs": 424978845346,
+  "unit_weight_fingerprint": "17507219948044767263",
+  "unit_weight_total": "29088768945",
+  "files": {
+    "nodes": {
+      "bytes": 123144,
+      "sha256": "340cd8a0cd4a803b6f10ad0de739ae507b9db353dd44b819acfd0000996537f4",
+      "records": 30786
+    },
+    "degrees": {
+      "bytes": 123144,
+      "sha256": "e3d70563431f15a068442e4646a7f8ccb6c79370628f28cd884dbf718b52b146",
+      "records": 30786
+    },
+    "edges": {
+      "bytes": 11063184,
+      "sha256": "c54c544f9b49561c8a2dd983cdb8bc2d8a29fc1b86ebf44c4dcd32f6ee216136",
+      "records": 921932
+    },
+    "single_off": {
+      "bytes": 23104,
+      "sha256": "3f4ae6dbe54fecf572d47866ca18473eb19e47c4cd42dfb1d1820526e6b38e71",
+      "records": 2888
+    },
+    "single_v": {
+      "bytes": 11908,
+      "sha256": "520be6a3e6f0d29180728ab2aa2626880e0615c66007f2bc655a8773d38ff6d8",
+      "records": 2977
+    },
+    "extra_keys": {
+      "bytes": 14144,
+      "sha256": "1746073fa8f6b00ff6a9f59a9a5dde6cf34ff57a8731627e28addeab0475c647",
+      "records": 1768
+    },
+    "extra_off": {
+      "bytes": 14152,
+      "sha256": "d865f767b4e9aa5046ce9a9c952b019b187fb60b65aa8cd9bb3125d1617b3270",
+      "records": 1769
+    },
+    "extra_v": {
+      "bytes": 7992,
+      "sha256": "91a71c9bba4d4c13c1b71c52233603004601ee4243648be09e25dd23ee95a7dd",
+      "records": 1998
+    },
+    "star_center": {
+      "bytes": 9676,
+      "sha256": "3a2e336460a68ec13a70fb4556515e1c9aee34f9deb73be11b8d862bad2bb75e",
+      "records": 2419
+    },
+    "star_member_off": {
+      "bytes": 19360,
+      "sha256": "cbca4265ff183190962d9325796a3eccfff1b8ded013ff4b21505eb86f42d71c",
+      "records": 2420
+    },
+    "star_member": {
+      "bytes": 105728,
+      "sha256": "4a880c261aa5a091aaf8df6c96b410d4ff60fa037e01b0cc9a142030e68f772c",
+      "records": 26432
+    },
+    "star_loss_off": {
+      "bytes": 19360,
+      "sha256": "f66b15b344555cbab47985208cacd0ffec752cc0721653b62b1f6779d0f619ee",
+      "records": 2420
+    },
+    "star_loss": {
+      "bytes": 10444,
+      "sha256": "311477877cf255098a23dd6277834008bbebac05d39bb8ae5f7a74154f08d46f",
+      "records": 2611
+    }
+  },
+  "total_disk_bytes": 11545340,
+  "filesystem_allocated_bytes": 11567104,
+  "comparison_eight_bytes_per_pair": 3399830762768
+}

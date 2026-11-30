@@ -1,0 +1,23 @@
+{
+  "atlas_sha256": "73fc416df0164923607751cb759f4ae81deb5f6550bf25be59c86de3b747e41d",
+  "graphs": 1253,
+  "graph_thresholds": 7225,
+  "all_threshold_rows_csv_sha256": "a6cfedb4d2dd61a44ea97daf5f4fddc8aaddf4fb8c368caec089b56709fa604c",
+  "scope": "All core edge pairs, all single-vertex pins on every nonempty graph threshold; additionally direct support-clique simulation on all graphs through 5 vertices.",
+  "nonempty": 3126,
+  "vertices": 19144,
+  "pairs": 157886,
+  "all_exits": 185747,
+  "immediate_all": 105408,
+  "hidden_exits": 43167,
+  "immediate_hidden": 15682,
+  "pin_pair_replays": 1036645,
+  "saved_all": 234315,
+  "saved_all_on_pins": 185747,
+  "saved_propagated": 128907,
+  "saved_hidden": 70472,
+  "saved_hidden_on_pins": 43167,
+  "saved_propagated_hidden": 54790,
+  "bystander_immediate_rescues": 0,
+  "explicit_scaffold_replays": 5031
+}

@@ -1,0 +1,28 @@
+{
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "logical_cpu": 1,
+  "as_limit": 8589934592,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "kernel": "6.18.57",
+  "flags": "-O3 -DNDEBUG -std=c++20",
+  "clock": "CLOCK_MONOTONIC",
+  "rounds": 3,
+  "rotation": [
+    "ABC",
+    "BCA",
+    "CAB"
+  ],
+  "session_binary": "8ee48ce39b40e5e4ef51c22c4268ee0cfc2f871f96cd7c090f7f71faf7a05be5",
+  "writer_binary": "46b221801cd487ba89c2ea19d4a32b3ee2bf288821f3fcdd6e0fe5a7c3883f3e",
+  "startup": "fresh process, operating system page cache retained; each C trial writes and closes a new index",
+  "curve": "one continuous 16-policy session per plan and repetition; measured prefixes",
+  "mixed": "unit, four nonuniform policies, four supplied bitmap requests, 1024 certified active-active pairs",
+  "sha256": {
+    "session": "8ee48ce39b40e5e4ef51c22c4268ee0cfc2f871f96cd7c090f7f71faf7a05be5",
+    "build_factors": "46b221801cd487ba89c2ea19d4a32b3ee2bf288821f3fcdd6e0fe5a7c3883f3e",
+    "implicit": "5772ad9f069da6892a6caa0016c534faa18f059a8e2971e0d7dca9c4e9a41759",
+    "weighted_rca": "dba49141f6ee720da7cf7a8fe7c0e4e07607b47e6ab03f58e5ba02b3168ec250",
+    "weighted_file": "f862318931f8b80005b66cb85b044377830043c0367e4893984f9f6a8a66e880"
+  },
+  "banks": "C reads each supplied bitmap and generates Boolean edge weights within the query clock"
+}

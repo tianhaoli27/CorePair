@@ -1,0 +1,31 @@
+{
+  "graph": "orkut",
+  "k": 192,
+  "phase": "t3",
+  "stdout": "orkut_k192_t3.csv",
+  "stderr": "orkut_k192_t3.stderr",
+  "process": {
+    "argv": [
+      "./bin/frozen",
+      "./graphs/orkut/graph.u32",
+      "192",
+      "0",
+      "2026",
+      "indexstar",
+      "1"
+    ],
+    "cpu": 4,
+    "timeout_s": 100.0,
+    "initial_available_bytes": 7737352192,
+    "memory_total_bytes": 10451427328,
+    "reserve_bytes": 671088640,
+    "rlimit_as_bytes": 7066263552,
+    "utc_start_unix_ns": 1795835846506169035,
+    "guard": null,
+    "exit_code": 0,
+    "wall_s": 6.164048787999491,
+    "peak_rss_bytes": 3102576640,
+    "user_s": 4.174209,
+    "system_s": 1.95461
+  }
+}

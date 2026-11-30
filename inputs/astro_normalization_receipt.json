@@ -1,0 +1,44 @@
+{
+  "command": [
+    "./tools/normalize",
+    "normalize",
+    "./graphs/tmpdf678a6q/astro",
+    "3000000",
+    "396160"
+  ],
+  "affinity": [
+    0
+  ],
+  "memory_before": {
+    "MemTotal": 10451427328,
+    "MemAvailable": 7095541760,
+    "cgroup_byte_limit_if_exposed": null,
+    "physical_guard_bytes": 10415295692,
+    "working_ceiling_bytes": 8589934592,
+    "reserve_bytes": 536870912,
+    "preflight_process_cap_bytes": 6558670848
+  },
+  "time_limit_s": 1800,
+  "rlimit_as_bytes": 6558670848,
+  "guard_trigger": null,
+  "sampled_peak_vm_bytes": 54538240,
+  "sampled_peak_rss_bytes": 8216576,
+  "returncode": 0,
+  "process_wall_s": 0.14242365099926246,
+  "process_peak_rss_bytes": 14811136,
+  "user_cpu_s": 0.105366,
+  "system_cpu_s": 0.003744,
+  "gzip_returncode": 0,
+  "stats": {
+    "raw_rows": 396160,
+    "self_loops": 60,
+    "unique_edges": 198050,
+    "vertices": 18771,
+    "sort_runs": 1
+  },
+  "graph_sha256": "bb91653b40056b87c7f859a911e0f506109a0b1812e2b7df79caaf41447ee438",
+  "original_ids_sha256": "0a215d09d08fd3b6390f6e9e8c3bf48dbfb96082f33680ef6484ecc03e35325d",
+  "compressed_sha256": "51bf1e2cace269b884481a8502474efa67c0fd01d998ff7f5a154d7d3e527f27",
+  "source_cpp_sha256_after_stdio_switch": "3ab4220b627cca0a8bc1883744d7db76a3a62ea604c1e210c0d80e2588fd27c5",
+  "verified": true
+}

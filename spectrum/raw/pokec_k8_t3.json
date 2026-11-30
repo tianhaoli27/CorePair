@@ -1,0 +1,31 @@
+{
+  "graph": "pokec",
+  "k": 8,
+  "phase": "t3",
+  "stdout": "pokec_k8_t3.csv",
+  "stderr": "pokec_k8_t3.stderr",
+  "process": {
+    "argv": [
+      "./bin/frozen",
+      "./graphs/pokec/graph.u32",
+      "8",
+      "0",
+      "2026",
+      "indexstar",
+      "1"
+    ],
+    "cpu": 4,
+    "timeout_s": 100.0,
+    "initial_available_bytes": 8468533248,
+    "memory_total_bytes": 10451427328,
+    "reserve_bytes": 671088640,
+    "rlimit_as_bytes": 7797444608,
+    "utc_start_unix_ns": 1795835782144350438,
+    "guard": null,
+    "exit_code": 0,
+    "wall_s": 3.5184875699997065,
+    "peak_rss_bytes": 1214390272,
+    "user_s": 2.798403,
+    "system_s": 0.7049059999999999
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "graph": "dblp",
+  "k": 10,
+  "phase": "nodes",
+  "stdout": "dblp_k10_nodes.csv",
+  "stderr": "dblp_k10_nodes.stderr",
+  "process": {
+    "argv": [
+      "./bin/frozen",
+      "./graphs/dblp/graph.u32",
+      "10",
+      "0",
+      "2026",
+      "indexstar",
+      "1"
+    ],
+    "cpu": 4,
+    "timeout_s": 100.0,
+    "initial_available_bytes": 7974334464,
+    "memory_total_bytes": 10451427328,
+    "reserve_bytes": 671088640,
+    "rlimit_as_bytes": 7303245824,
+    "utc_start_unix_ns": 1795835506044198803,
+    "guard": null,
+    "exit_code": 0,
+    "wall_s": 0.05392142099844932,
+    "peak_rss_bytes": 38490112,
+    "user_s": 0.044385999999999995,
+    "system_s": 0.008454999999999999
+  },
+  "audit": {
+    "node_rows": 17849,
+    "node_csv_sha256": "8dbdd4cc8d5f1341a6d7a990fec6892c1455656befc7488991e2b6e747ad8455",
+    "hidden_vertices": 1750,
+    "hidden_mass": 647782,
+    "direct_hidden": 88385,
+    "propagated_hidden": 559397
+  },
+  "ledger": "dblp_k10.nodes.csv.gz"
+}

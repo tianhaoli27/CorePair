@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "./bin/core_spectrum",
+    "./graphs/pokec/graph.u32",
+    "1632803"
+  ],
+  "cpu": 4,
+  "timeout_s": 240,
+  "initial_available_bytes": 8564576256,
+  "memory_total_bytes": 10451427328,
+  "reserve_bytes": 671088640,
+  "rlimit_as_bytes": 7893487616,
+  "utc_start_unix_ns": 1795835342843704724,
+  "guard": null,
+  "exit_code": 0,
+  "wall_s": 1.974369294999633,
+  "peak_rss_bytes": 207294464,
+  "user_s": 1.473426,
+  "system_s": 0.253687
+}

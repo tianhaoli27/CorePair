@@ -1,0 +1,71 @@
+{
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "weighted_flags": "-std=c++17 -O3 -DNDEBUG",
+  "restricted_flags": "-std=c++17 -O3 -DNDEBUG",
+  "weighted_binary_sha256": "c0449fef341cfe686b80b0dd521ab9d3b7b3f1582d71ea57c4bf060d7b141172",
+  "cpu": 2,
+  "per_process_AS_limit": 8589934592,
+  "warmup_batches": 1,
+  "measured_batches": 3,
+  "timed_workloads_in_order": [
+    [
+      "q01",
+      "inverse",
+      512,
+      17,
+      100
+    ],
+    [
+      "q02",
+      "skew",
+      0,
+      17,
+      100
+    ],
+    [
+      "q03",
+      "inverse",
+      1024,
+      71,
+      100
+    ],
+    [
+      "q04",
+      "skew",
+      0,
+      71,
+      100
+    ],
+    [
+      "q05",
+      "inverse",
+      2048,
+      997,
+      100
+    ],
+    [
+      "q06",
+      "skew",
+      0,
+      997,
+      100
+    ],
+    [
+      "q07",
+      "inverse",
+      4096,
+      12345,
+      100
+    ],
+    [
+      "q08",
+      "skew",
+      0,
+      12345,
+      100
+    ]
+  ],
+  "reduced_bank_seed": 71,
+  "reduced_bank_count": "floor(pct * m / 100)",
+  "auxiliary_caps": "8 GiB"
+}

@@ -1,0 +1,40 @@
+{
+  "graph": "livejournal",
+  "k": 180,
+  "phase": "nodes",
+  "stdout": "livejournal_k180_nodes.csv",
+  "stderr": "livejournal_k180_nodes.stderr",
+  "process": {
+    "argv": [
+      "./bin/frozen",
+      "./graphs/livejournal/graph.u32",
+      "180",
+      "0",
+      "2026",
+      "indexstar",
+      "1"
+    ],
+    "cpu": 4,
+    "timeout_s": 100.0,
+    "initial_available_bytes": 7369445376,
+    "memory_total_bytes": 10451427328,
+    "reserve_bytes": 671088640,
+    "rlimit_as_bytes": 6698356736,
+    "utc_start_unix_ns": 1795835537868076793,
+    "guard": null,
+    "exit_code": 0,
+    "wall_s": 1.824175773999741,
+    "peak_rss_bytes": 923406336,
+    "user_s": 1.354462,
+    "system_s": 0.446827
+  },
+  "audit": {
+    "node_rows": 3128,
+    "node_csv_sha256": "4ea20584b87f09067997a66cde39b3b9b5751f4d18517aee98cfc8ef1ddefe45",
+    "hidden_vertices": 8,
+    "hidden_mass": 259200,
+    "direct_hidden": 130320,
+    "propagated_hidden": 128880
+  },
+  "ledger": "livejournal_k180.nodes.csv.gz"
+}

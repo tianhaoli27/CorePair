@@ -1,0 +1,33 @@
+{
+  "argv": [
+    "./bin/check_deep",
+    "./graphs/livejournal/graph.u32",
+    "3997962",
+    "10",
+    "92",
+    "182",
+    "272",
+    "362"
+  ],
+  "cpu": 4,
+  "timeout_s": 120,
+  "initial_available_bytes": 7624097792,
+  "memory_total_bytes": 10451427328,
+  "reserve_bytes": 671088640,
+  "rlimit_as_bytes": 6953009152,
+  "utc_start_unix_ns": 1795836063653972808,
+  "guard": null,
+  "exit_code": 0,
+  "wall_s": 4.311415080999723,
+  "peak_rss_bytes": 1532092416,
+  "user_s": 3.167721,
+  "system_s": 1.139967,
+  "verification": "Unchanged frozen induced_core(full,k+2) matches bucket decomposition",
+  "checked_thresholds": [
+    10,
+    92,
+    182,
+    272,
+    362
+  ]
+}

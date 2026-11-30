@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "./bin/core_spectrum",
+    "./graphs/amazon/graph.u32",
+    "334863"
+  ],
+  "cpu": 4,
+  "timeout_s": 240,
+  "initial_available_bytes": 8576069632,
+  "memory_total_bytes": 10451427328,
+  "reserve_bytes": 671088640,
+  "rlimit_as_bytes": 7904980992,
+  "utc_start_unix_ns": 1795835342710909296,
+  "guard": null,
+  "exit_code": 0,
+  "wall_s": 0.06835007600056997,
+  "peak_rss_bytes": 15421440,
+  "user_s": 0.047568,
+  "system_s": 0.006312
+}

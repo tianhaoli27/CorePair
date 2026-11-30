@@ -1,0 +1,32 @@
+{
+  "amazon_k5_b2048": {
+    "corepair": {
+      "rows": 57499,
+      "sha256": "0da80988a6b1625acb1c784892c2b3d7b376673fe848b5a11a49ec37fb1e94ad"
+    },
+    "residual": {
+      "rows": 57499,
+      "sha256": "0da80988a6b1625acb1c784892c2b3d7b376673fe848b5a11a49ec37fb1e94ad"
+    }
+  },
+  "dblp_k10_b8192": {
+    "corepair": {
+      "rows": 17849,
+      "sha256": "a2ce6e5a8c6bceaf9e9f58682d85d3c46e91e529003e7d53c00988a6b83a2c8d"
+    },
+    "residual": {
+      "rows": 17849,
+      "sha256": "a2ce6e5a8c6bceaf9e9f58682d85d3c46e91e529003e7d53c00988a6b83a2c8d"
+    }
+  },
+  "pokec_k8_b8192": {
+    "corepair": {
+      "rows": 980916,
+      "sha256": "44ee7d9b4a305ca5a3fbd8511fc8f642b715fc2b7c4052649dd1b6bb4ee82d61"
+    },
+    "residual": {
+      "rows": 980916,
+      "sha256": "44ee7d9b4a305ca5a3fbd8511fc8f642b715fc2b7c4052649dd1b6bb4ee82d61"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "./bin/core_spectrum",
+    "./graphs/dblp/graph.u32",
+    "317080"
+  ],
+  "cpu": 4,
+  "timeout_s": 240,
+  "initial_available_bytes": 8566415360,
+  "memory_total_bytes": 10451427328,
+  "reserve_bytes": 671088640,
+  "rlimit_as_bytes": 7895326720,
+  "utc_start_unix_ns": 1795835342779890064,
+  "guard": null,
+  "exit_code": 0,
+  "wall_s": 0.0631624349989579,
+  "peak_rss_bytes": 16138240,
+  "user_s": 0.037259,
+  "system_s": 0.017043
+}

@@ -1,0 +1,12 @@
+{
+  "atlas_sha256": "73fc416df0164923607751cb759f4ae81deb5f6550bf25be59c86de3b747e41d",
+  "graphs": 85,
+  "graph_thresholds": 378,
+  "unique_structural_pairs": 6522,
+  "weight_profiles": 4,
+  "per_vertex_weighted_triples": 3688,
+  "engines_checked": 2,
+  "per_target_totals_above_uint64": 20,
+  "largest_vertex_pair_mass": 26901501724051811010,
+  "all_rows_equal": true
+}

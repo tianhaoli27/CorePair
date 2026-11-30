@@ -1,0 +1,40 @@
+{
+  "graph": "amazon",
+  "k": 6,
+  "phase": "nodes",
+  "stdout": "amazon_k6_nodes.csv",
+  "stderr": "amazon_k6_nodes.stderr",
+  "process": {
+    "argv": [
+      "./bin/frozen",
+      "./graphs/amazon/graph.u32",
+      "6",
+      "0",
+      "2026",
+      "indexstar",
+      "1"
+    ],
+    "cpu": 4,
+    "timeout_s": 100.0,
+    "initial_available_bytes": 7676481536,
+    "memory_total_bytes": 10451427328,
+    "reserve_bytes": 671088640,
+    "rlimit_as_bytes": 7005392896,
+    "utc_start_unix_ns": 1795835477117965725,
+    "guard": null,
+    "exit_code": 0,
+    "wall_s": 0.04193261199907283,
+    "peak_rss_bytes": 31387648,
+    "user_s": 0.027933999999999997,
+    "system_s": 0.013051
+  },
+  "audit": {
+    "node_rows": 497,
+    "node_csv_sha256": "6ffb31dcc2a7fc18ae0aea449277916891d7efda9db2d3f6c9ce5c52cf1033ab",
+    "hidden_vertices": 94,
+    "hidden_mass": 24557,
+    "direct_hidden": 1029,
+    "propagated_hidden": 23528
+  },
+  "ledger": "amazon_k6.nodes.csv.gz"
+}

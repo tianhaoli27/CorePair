@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "./bin/max_shell",
+    "./graphs/livejournal/graph.u32",
+    "360",
+    "0",
+    "2026",
+    "indexstar",
+    "1"
+  ],
+  "cpu": 4,
+  "timeout_s": 100,
+  "initial_available_bytes": 7448653824,
+  "memory_total_bytes": 10451427328,
+  "reserve_bytes": 671088640,
+  "rlimit_as_bytes": 3221225472,
+  "utc_start_unix_ns": 1795835866009085631,
+  "guard": null,
+  "exit_code": 0,
+  "wall_s": 2.1626676400010183,
+  "peak_rss_bytes": 914890752,
+  "user_s": 1.803255,
+  "system_s": 0.35606899999999997,
+  "graph": "livejournal",
+  "k": 360,
+  "layout": "shell",
+  "round": 2,
+  "stdout": "livejournal_k360_shell_2.csv"
+}

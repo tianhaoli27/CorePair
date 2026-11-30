@@ -1,0 +1,80 @@
+{
+  "case": "pokec8",
+  "k": 8,
+  "original_graph_sha256": "a12e173e859da5dfa726a6bbccefee5a9ccc0ab155e71134cfd2e3f574aa272a",
+  "n": 980916,
+  "m": 20181409,
+  "pairs": 203644624521936,
+  "unit_weight_fingerprint": "13675838517300324380",
+  "unit_weight_total": "8232521344095",
+  "files": {
+    "nodes": {
+      "bytes": 3923664,
+      "sha256": "8d0e8da96f46ffa78475c34f706cfe2352942711cbc88f6ad46295c0ab34e924",
+      "records": 980916
+    },
+    "degrees": {
+      "bytes": 3923664,
+      "sha256": "2b17cb9841de59ea83a6c8e51c959adbc6d0945a4f538c7d4af5ec813dd7caaf",
+      "records": 980916
+    },
+    "edges": {
+      "bytes": 242176908,
+      "sha256": "3d194158b5e3c7c33ff1618197735d02d73184945ee3deed92520b8e998250c0",
+      "records": 20181409
+    },
+    "single_off": {
+      "bytes": 311416,
+      "sha256": "684a4145312c192a0202cc934ba452c0c5396751086b0aac46ec71ca405a125e",
+      "records": 38927
+    },
+    "single_v": {
+      "bytes": 170824,
+      "sha256": "6cf3081a19057894631e37912bdf8b2ba62947086c5696c5f16d9600f8aa8ac8",
+      "records": 42706
+    },
+    "extra_keys": {
+      "bytes": 451144,
+      "sha256": "93021da2f6dde5dce6d617dee53ecd25983819b30b657d9a84009751da0dcc2e",
+      "records": 56393
+    },
+    "extra_off": {
+      "bytes": 451152,
+      "sha256": "4182730e99951f5619c73d4728ebea4af070d2c2322ac75bae8ce51cb48f114d",
+      "records": 56394
+    },
+    "extra_v": {
+      "bytes": 292868,
+      "sha256": "15d82abb46031bd6e86a110a1d4ab919495fc937df0b8000deff9be20ca1ce77",
+      "records": 73217
+    },
+    "star_center": {
+      "bytes": 155140,
+      "sha256": "d38fae202f0a73af0655558f19b24b5b29941a07f7a73d8fd06bfd2adfd09551",
+      "records": 38785
+    },
+    "star_member_off": {
+      "bytes": 310288,
+      "sha256": "e7d5181c084a30a23c04a9193e0a9429049a15d60dc32f179c022b99d8c77a21",
+      "records": 38786
+    },
+    "star_member": {
+      "bytes": 1367204,
+      "sha256": "2b40402e99d8f0add087d36cf5a01cb3e531d3d1f566a227aa8e670e261c4970",
+      "records": 341801
+    },
+    "star_loss_off": {
+      "bytes": 310288,
+      "sha256": "969aa9c7f3412cca98efd4c4606c4865e0fdf8ce032e180540c995a7a52bc50a",
+      "records": 38786
+    },
+    "star_loss": {
+      "bytes": 192976,
+      "sha256": "2633ceb112bc878e430c2edc18f1f6556c5984ebd8f2be8a86da5ff866d23aaa",
+      "records": 48244
+    }
+  },
+  "total_disk_bytes": 254037536,
+  "filesystem_allocated_bytes": 254062592,
+  "comparison_eight_bytes_per_pair": 1629156996175488
+}

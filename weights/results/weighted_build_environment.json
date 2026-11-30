@@ -1,0 +1,12 @@
+{
+  "cpu": 2,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c++20"
+  ],
+  "solver_binary_sha256": "9baba10cc848e1d46e228b0645f17a18015c849b8181bf3db13602bd8c31c017",
+  "repetitions": 3
+}

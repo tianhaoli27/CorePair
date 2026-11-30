@@ -1,0 +1,258 @@
+{
+  "complete_rows_checked": 20,
+  "bad_length_rejected": true,
+  "cases": {
+    "empty": {
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "truth": {
+        "0": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "1": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "2": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "3": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "4": [
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "reader_outputs": [
+        {
+          "positive_edges": "0",
+          "pair_mass": "0",
+          "weighted_single": "0",
+          "weighted_excess": "0",
+          "weighted_total": "0",
+          "peel_calls": "0"
+        },
+        {
+          "positive_edges": "0",
+          "pair_mass": "0",
+          "weighted_single": "0",
+          "weighted_excess": "0",
+          "weighted_total": "0",
+          "peel_calls": "0"
+        }
+      ]
+    },
+    "one": {
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        97
+      ],
+      "truth": {
+        "0": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "1": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "2": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "3": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "4": [
+          3,
+          97,
+          0,
+          0
+        ]
+      },
+      "reader_outputs": [
+        {
+          "positive_edges": "1",
+          "pair_mass": "0",
+          "weighted_single": "97",
+          "weighted_excess": "0",
+          "weighted_total": "0",
+          "peel_calls": "0"
+        },
+        {
+          "positive_edges": "1",
+          "pair_mass": "0",
+          "weighted_single": "97",
+          "weighted_excess": "0",
+          "weighted_total": "0",
+          "peel_calls": "1"
+        }
+      ]
+    },
+    "custom": {
+      "weights": [
+        8,
+        0,
+        39,
+        2,
+        0,
+        99,
+        1,
+        7,
+        41
+      ],
+      "truth": {
+        "0": [
+          3,
+          47,
+          443,
+          7805
+        ],
+        "1": [
+          4,
+          0,
+          7493,
+          7493
+        ],
+        "2": [
+          4,
+          0,
+          7493,
+          7493
+        ],
+        "3": [
+          4,
+          0,
+          7493,
+          7493
+        ],
+        "4": [
+          3,
+          147,
+          143,
+          12532
+        ]
+      },
+      "reader_outputs": [
+        {
+          "positive_edges": "7",
+          "pair_mass": "12844",
+          "weighted_single": "194",
+          "weighted_excess": "23065",
+          "weighted_total": "42816",
+          "peel_calls": "0"
+        },
+        {
+          "positive_edges": "7",
+          "pair_mass": "12844",
+          "weighted_single": "194",
+          "weighted_excess": "23065",
+          "weighted_total": "42816",
+          "peel_calls": "8"
+        }
+      ]
+    },
+    "max_uint32": {
+      "weights": [
+        4294967295,
+        4294967295,
+        4294967295,
+        4294967295,
+        4294967295,
+        4294967295,
+        4294967295,
+        4294967295,
+        4294967295
+      ],
+      "truth": {
+        "0": [
+          3,
+          12884901885,
+          221360928781435404300,
+          608742554148947361825
+        ],
+        "1": [
+          4,
+          0,
+          553402321953588510750,
+          553402321953588510750
+        ],
+        "2": [
+          4,
+          0,
+          553402321953588510750,
+          553402321953588510750
+        ],
+        "3": [
+          4,
+          0,
+          553402321953588510750,
+          553402321953588510750
+        ],
+        "4": [
+          3,
+          12884901885,
+          221360928781435404300,
+          608742554148947361825
+        ]
+      },
+      "reader_outputs": [
+        {
+          "positive_edges": "9",
+          "pair_mass": "664082786344306212900",
+          "weighted_single": "25769803770",
+          "weighted_excess": "2102928823423636340850",
+          "weighted_total": "2877692074158660255900",
+          "peel_calls": "0"
+        },
+        {
+          "positive_edges": "9",
+          "pair_mass": "664082786344306212900",
+          "weighted_single": "25769803770",
+          "weighted_excess": "2102928823423636340850",
+          "weighted_total": "2877692074158660255900",
+          "peel_calls": "12"
+        }
+      ]
+    }
+  }
+}

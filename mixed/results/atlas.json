@@ -1,0 +1,27 @@
+{
+  "graphs": 85,
+  "graph_thresholds": 378,
+  "policies": 4,
+  "ledger_files": 1512,
+  "vertex_triples": 3688,
+  "totals_above_uint64": 20,
+  "source_sha256": "73fc416df0164923607751cb759f4ae81deb5f6550bf25be59c86de3b747e41d",
+  "bitmap_tests": [
+    {
+      "bitmap": 0,
+      "sha256": "43459eefe50687c5317f0b617280046b96cc0eda5885b6c8021032008ee87d0c"
+    },
+    {
+      "bitmap": 1,
+      "sha256": "0ae517b18ffb6ff8a0c2596944aef6310c4db8ada57751557d8dd3dbe1456a13"
+    },
+    {
+      "bitmap": 23,
+      "sha256": "51426479503f0e95282c1c845c14dd6293bb2118007644189510c07bd54372cb"
+    },
+    {
+      "bitmap": 31,
+      "sha256": "7c668c3f0dec123c4c04a58b8423bd4e9fffcaee4d12de2d6d62c4d90f234a43"
+    }
+  ]
+}

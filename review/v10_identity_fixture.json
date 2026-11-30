@@ -1,0 +1,75 @@
+{
+  "baseline_artifact_sha256": "001c5d75b206c6469ae398d5b775bb98b71937782911aa464c50911e157c5442",
+  "case": "diamond",
+  "files": {
+    "degrees": {
+      "bytes": 16,
+      "records": 4,
+      "sha256": "1e776bca603e6d6738e23da58bed1d068b5bec7e1c3e8cf1562e927563901225"
+    },
+    "edges": {
+      "bytes": 60,
+      "records": 5,
+      "sha256": "ce5e812af4609b403aa532444f817b2abb1ade6d84c8771ae1a44d00fec02b5a"
+    },
+    "extra_keys": {
+      "bytes": 24,
+      "records": 3,
+      "sha256": "71a5a59cfe136bfa6c22b8c016368c9dba2d4776f0f170b3adbb6e4baeb7f3c2"
+    },
+    "extra_off": {
+      "bytes": 32,
+      "records": 4,
+      "sha256": "487ac05cd7b03361f23bedf8cb004cb24475b0a82885146216b9f5668791fd57"
+    },
+    "extra_v": {
+      "bytes": 32,
+      "records": 8,
+      "sha256": "fd9655cef100659d5a35b806f0dbdff8cd5fa8f0674cc991c7e9415663be911c"
+    },
+    "nodes": {
+      "bytes": 16,
+      "records": 4,
+      "sha256": "baed642339816affb3fe8719792d0e4ce82f12db72b7373d244eaa65445800fe"
+    },
+    "single_off": {
+      "bytes": 24,
+      "records": 3,
+      "sha256": "ab25350e3e65efebe24584461683ecda68725576e825e550038b90e7b1479946"
+    },
+    "single_v": {
+      "bytes": 8,
+      "records": 2,
+      "sha256": "30656bde983020b4a04d4fb8027463ad8cd15d89d4b953f961654b1d6579b9b9"
+    },
+    "star_center": {
+      "bytes": 0,
+      "records": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "star_loss": {
+      "bytes": 0,
+      "records": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "star_loss_off": {
+      "bytes": 8,
+      "records": 1,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "star_member": {
+      "bytes": 0,
+      "records": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "star_member_off": {
+      "bytes": 8,
+      "records": 1,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    }
+  },
+  "k": 2,
+  "m": 5,
+  "n": 4,
+  "original_graph_sha256": "7f9b262a6eaca5559f3635d09353188173cf57375a6d67882980cb8681c5a6c4"
+}

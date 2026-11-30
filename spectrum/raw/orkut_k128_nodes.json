@@ -1,0 +1,40 @@
+{
+  "graph": "orkut",
+  "k": 128,
+  "phase": "nodes",
+  "stdout": "orkut_k128_nodes.csv",
+  "stderr": "orkut_k128_nodes.stderr",
+  "process": {
+    "argv": [
+      "./bin/frozen",
+      "./graphs/orkut/graph.u32",
+      "128",
+      "0",
+      "2026",
+      "indexstar",
+      "1"
+    ],
+    "cpu": 4,
+    "timeout_s": 100.0,
+    "initial_available_bytes": 8299724800,
+    "memory_total_bytes": 10451427328,
+    "reserve_bytes": 671088640,
+    "rlimit_as_bytes": 7628636160,
+    "utc_start_unix_ns": 1795835539699649463,
+    "guard": null,
+    "exit_code": 0,
+    "wall_s": 7.906756771999426,
+    "peak_rss_bytes": 3239047168,
+    "user_s": 4.755799,
+    "system_s": 2.8882719999999997
+  },
+  "audit": {
+    "node_rows": 69659,
+    "node_csv_sha256": "f315337df14a960d2441a5c84df4af547afdd5f9ac90c28346a61a5edaf62526",
+    "hidden_vertices": 484,
+    "hidden_mass": 15956246,
+    "direct_hidden": 3946368,
+    "propagated_hidden": 12009878
+  },
+  "ledger": "orkut_k128.nodes.csv.gz"
+}

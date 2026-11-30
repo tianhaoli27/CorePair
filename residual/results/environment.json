@@ -1,0 +1,36 @@
+{
+  "as_limit_bytes": 8589934592,
+  "binary_sha256": {
+    "corepair": "10ee765a4f1b79ab7ee35230b9ca057c4e16b7ae48a3c46cd0d5d49c141c3281",
+    "measure": "c10a14ca40754b641c2ac18317bf2e5f2127e93b069e4962f02bc59a4e78bb55",
+    "residual": "d0d923bf1f3794edd044dff1c1debb08106359a14f2c9792294c699a6c58b4e5"
+  },
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu": 3,
+  "flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c++17"
+  ],
+  "graph_sha256": {
+    "amazon": "1e19010993a57505c49e898ce6d9a58fae3b9cfa8b500daa3d23871b193c8468",
+    "astro": "bb91653b40056b87c7f859a911e0f506109a0b1812e2b7df79caaf41447ee438",
+    "dblp": "d25ed6a024aedc4010e9e55c4bae1bf34073de38911f17dc7da6395ab4876523",
+    "pokec": "a12e173e859da5dfa726a6bbccefee5a9ccc0ab155e71134cfd2e3f574aa272a",
+    "wiki": "10dc2510c659a68cbc6087c174af30b5fab78966b650dc609f221b4a8f0635d5",
+    "youtube": "8b524b6e0c1fe097d94f8d4874104d6cf287ab4d5866971acc365d33d8e5df11"
+  },
+  "kernel": "6.18.57",
+  "model": "AMD EPYC 9V74 80-Core Processor",
+  "seed": 71,
+  "source_sha256": {
+    "frozen/corepair_common.hpp": "593b186199543fabd2b7c30ec8305b8e0b63126151fdcdee48f914297800b9df",
+    "frozen/paircore_implicit.cpp": "94fb8dec5550f2b72e681aedf39d800f5a89528fbe57785d31eeb4d2bdb9cb1c",
+    "measure.cpp": "a05463533eb0c5c002ea73af71632012bf6c343fd693e806a1d0e5ac0b4b8b45",
+    "residual_corona.cpp": "9b91175cf3bc0c6bef64b0d5c40e7984fe5ca28a67665e873e1e19a9126bd189"
+  },
+  "stages": "warmup, paired timings, independent full node export; all fresh processes",
+  "trials": 6,
+  "warm_cache": true,
+  "warmups_per_method": 1
+}

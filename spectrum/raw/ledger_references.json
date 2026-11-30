@@ -1,0 +1,62 @@
+[
+  {
+    "graph": "amazon",
+    "k": 5,
+    "ledger": "amazon_k5.nodes.csv.gz",
+    "full_csv_sha256": "3d7979e21510b2477e9ec97c870ce8802b7543a179d9a376a1fb5966417607e5",
+    "non_header_rows": 57499,
+    "source_archive": "CorePair_Pokec_CrossPlatform_Data.zip",
+    "actual_export_compressed_bytes": 304597,
+    "byte_for_byte_equal": true
+  },
+  {
+    "graph": "dblp",
+    "k": 10,
+    "ledger": "dblp_k10.nodes.csv.gz",
+    "full_csv_sha256": "8dbdd4cc8d5f1341a6d7a990fec6892c1455656befc7488991e2b6e747ad8455",
+    "non_header_rows": 17849,
+    "source_archive": "CorePair_Pokec_CrossPlatform_Data.zip",
+    "actual_export_compressed_bytes": 72362,
+    "byte_for_byte_equal": true
+  },
+  {
+    "graph": "livejournal",
+    "k": 8,
+    "ledger": "livejournal_k8.nodes.csv.gz",
+    "full_csv_sha256": "f9ec15be8be1bc8b90e5ff64c2a306c5fde2895fb5d52ffcb6320c5707ef5d6b",
+    "non_header_rows": 1553753,
+    "source_archive": "CorePair_PVLDB_Artifact.zip",
+    "actual_export_compressed_bytes": 5758203,
+    "byte_for_byte_equal": true
+  },
+  {
+    "graph": "orkut",
+    "k": 8,
+    "ledger": "orkut_k8.nodes.csv.gz",
+    "full_csv_sha256": "fc9f38abd00ba1c07fb5d4e48540125ac59f9b2030a3f6e981db7ed661a4cff1",
+    "non_header_rows": 2767105,
+    "source_archive": "CorePair_PVLDB_Artifact.zip",
+    "actual_export_compressed_bytes": 10509607,
+    "byte_for_byte_equal": true
+  },
+  {
+    "graph": "pokec",
+    "k": 8,
+    "ledger": "pokec_k8.nodes.csv.gz",
+    "full_csv_sha256": "07b91b31114dd57c09b1b15c10c0512b7172296d660e2ad93d7ee9edc9c52f01",
+    "non_header_rows": 980916,
+    "source_archive": "CorePair_Pokec_CrossPlatform_Data.zip",
+    "actual_export_compressed_bytes": 3614835,
+    "byte_for_byte_equal": true
+  },
+  {
+    "graph": "pokec",
+    "k": 24,
+    "ledger": "pokec_k24.nodes.csv.gz",
+    "full_csv_sha256": "db19bcf683533dfd1d1aaa76441fa7bfdbc7b86111ec477c855685d35612294b",
+    "non_header_rows": 394640,
+    "source_archive": "CorePair_Pokec_CrossPlatform_Data.zip",
+    "actual_export_compressed_bytes": 1570192,
+    "byte_for_byte_equal": true
+  }
+]

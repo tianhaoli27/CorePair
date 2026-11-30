@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "./bin/max_shell",
+    "./graphs/orkut/graph.u32",
+    "253",
+    "0",
+    "2026",
+    "indexstar",
+    "1"
+  ],
+  "cpu": 4,
+  "timeout_s": 100,
+  "initial_available_bytes": 7766024192,
+  "memory_total_bytes": 10451427328,
+  "reserve_bytes": 671088640,
+  "rlimit_as_bytes": 6442450944,
+  "utc_start_unix_ns": 1795835885634061960,
+  "guard": null,
+  "exit_code": 0,
+  "wall_s": 8.365620357999433,
+  "peak_rss_bytes": 3777961984,
+  "user_s": 6.10718,
+  "system_s": 2.256161,
+  "graph": "orkut",
+  "k": 253,
+  "layout": "shell",
+  "round": 1,
+  "stdout": "orkut_k253_shell_1.csv"
+}

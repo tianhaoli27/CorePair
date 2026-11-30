@@ -1,0 +1,16 @@
+{
+  "case": "livejournal8",
+  "k": 8,
+  "n": 1553753,
+  "m": 27800192,
+  "policies": 5,
+  "plans": 3,
+  "rows_per_plan": 7768765,
+  "graph_sha256": "343cd8cc0602a7e629fe338f75b023d8797d36c14b013dcdcba35c8ddb4ab55a",
+  "id_sha256": "b37afb0738280414484992cb6d43ef676c9524ffd5a52b00d977e97e25c1393c",
+  "frozen_unit_sha256": "f9ec15be8be1bc8b90e5ff64c2a306c5fde2895fb5d52ffcb6320c5707ef5d6b",
+  "mask_sha256": "ee78ad5692acc19357348a08baadb1120bb20248b6a8504f40ec45ab136063a5",
+  "custom_u32_sha256": "c13092782984eea5ff6c103cf06a9593231118ebfb45961e1c2b840d1e59c9d6",
+  "effective_u32_sha256": "d80b59b5a1a5c153f873c30ee851e36d1ccf0031eea7ca3f2a5dfc60e48d8a0e",
+  "comparison": "full exported bytes, filecmp shallow=False"
+}

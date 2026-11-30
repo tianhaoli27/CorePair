@@ -1,0 +1,31 @@
+{
+  "graph": "amazon",
+  "k": 3,
+  "phase": "t1",
+  "stdout": "amazon_k3_t1.csv",
+  "stderr": "amazon_k3_t1.stderr",
+  "process": {
+    "argv": [
+      "./bin/frozen",
+      "./graphs/amazon/graph.u32",
+      "3",
+      "0",
+      "2026",
+      "indexstar",
+      "1"
+    ],
+    "cpu": 4,
+    "timeout_s": 100.0,
+    "initial_available_bytes": 8716963840,
+    "memory_total_bytes": 10451427328,
+    "reserve_bytes": 671088640,
+    "rlimit_as_bytes": 8045875200,
+    "utc_start_unix_ns": 1795835566469443842,
+    "guard": null,
+    "exit_code": 0,
+    "wall_s": 0.2326185150013771,
+    "peak_rss_bytes": 84307968,
+    "user_s": 0.14271999999999999,
+    "system_s": 0.087948
+  }
+}

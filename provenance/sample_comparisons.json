@@ -1,0 +1,45 @@
+{
+  "historical_members_byte_identical": {
+    "history": 35,
+    "mixed/results": 4,
+    "protection": 16,
+    "residual": 37,
+    "spectrum": 407,
+    "stress": 4,
+    "weights/results": 48
+  },
+  "mismatches": 0,
+  "paired_positions": 50176,
+  "target_sample_population_preserved": {
+    "amazon5": {
+      "sample_and_answer_sha256": "c7f9e1c01290d7703185d562f845ff019e45143964f9402e38b50a48bd1304bb",
+      "stratum_sample_positions": 7168
+    },
+    "astro10": {
+      "sample_and_answer_sha256": "2d0c194c20debab35c86016fd44c936030d51af1387453d3c10116f3edaa9ee1",
+      "stratum_sample_positions": 7168
+    },
+    "dblp10": {
+      "sample_and_answer_sha256": "dd3d25e9ff269a783d23feb3a6534c60854df2435094030f0773c0c835b46351",
+      "stratum_sample_positions": 7168
+    },
+    "pokec24": {
+      "sample_and_answer_sha256": "45973d0451a3a350d12f68840d10bf3c27fb6aef54a5eb4cf62be49b15407890",
+      "stratum_sample_positions": 7168
+    },
+    "pokec8": {
+      "sample_and_answer_sha256": "26060ff0ffb14efbe519ec3d5ecc1e83020ec2bd3c38b7128e20c4c90d33b058",
+      "stratum_sample_positions": 7168
+    },
+    "wiki10": {
+      "sample_and_answer_sha256": "f769dea3724fbd60f6546d84fe3a207e7aecca5ff997707c30d992208d83ed49",
+      "stratum_sample_positions": 7168
+    },
+    "youtube8": {
+      "sample_and_answer_sha256": "b28927643f22325950c59e769883320f1eef197a1926d11e6b1c381764429170",
+      "stratum_sample_positions": 7168
+    }
+  },
+  "timed_comparisons": 150528,
+  "v11_input_zip": "CorePair_PVLDB_V11_Artifact.zip"
+}

@@ -1,0 +1,32 @@
+{
+  "amazon": {
+    "compressed_sha256": "bb4b9fcf549c9174049e885e9a0a4057c9724846e7297c4a1ea299b8e92eec34",
+    "edge_file_sha256": "1e19010993a57505c49e898ce6d9a58fae3b9cfa8b500daa3d23871b193c8468",
+    "id_file_sha256": "b349a66b2455667cb8b6b8abecee8850f521b73ef876561c858597ec2bb496fa"
+  },
+  "astro": {
+    "compressed_sha256": "51bf1e2cace269b884481a8502474efa67c0fd01d998ff7f5a154d7d3e527f27",
+    "edge_file_sha256": "bb91653b40056b87c7f859a911e0f506109a0b1812e2b7df79caaf41447ee438",
+    "id_file_sha256": "0a215d09d08fd3b6390f6e9e8c3bf48dbfb96082f33680ef6484ecc03e35325d"
+  },
+  "dblp": {
+    "compressed_sha256": "9eb0bd30312ddd04e2624f7c36c0983a2e99b116f0385be5a7fce6d6170f4cb3",
+    "edge_file_sha256": "d25ed6a024aedc4010e9e55c4bae1bf34073de38911f17dc7da6395ab4876523",
+    "id_file_sha256": "28f6453ee8c2cb4336e2a1a3f9513b51aaebc7d4a4f75ffb4214f050f7a65b66"
+  },
+  "pokec": {
+    "compressed_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14",
+    "edge_file_sha256": "a12e173e859da5dfa726a6bbccefee5a9ccc0ab155e71134cfd2e3f574aa272a",
+    "id_file_sha256": "a80511024b38ac9d67e878407ed891b29d5db39642292ded347e2ef558f93463"
+  },
+  "wiki": {
+    "compressed_sha256": "2053b1f5bb3c46320f8e4da91aa6d7d79ec8d78e2c8cc99cede609c0c375f33e",
+    "edge_file_sha256": "10dc2510c659a68cbc6087c174af30b5fab78966b650dc609f221b4a8f0635d5",
+    "id_file_sha256": "98d72e74b2a86c4bd0ab04aa131b186cc574d122e12ec4243c882a1661d011d6"
+  },
+  "youtube": {
+    "compressed_sha256": "dff1b97ba7d2fa9c59884b67dcd2275e717ff9501f86ed82ce6582ed4971f3e0",
+    "edge_file_sha256": "8b524b6e0c1fe097d94f8d4874104d6cf287ab4d5866971acc365d33d8e5df11",
+    "id_file_sha256": "e1f044f9418dcddf45dad3ecc256ef0c5b38e2212fc8eed098b2fd76120ad66e"
+  }
+}
