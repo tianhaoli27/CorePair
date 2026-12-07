@@ -2,13 +2,13 @@
   "predecessor_files": [
     {
       "path": "history/CorePair_PVLDB_Artifact.zip",
-      "bytes": 25920901,
-      "sha256": "6481ff6979dd0a2273951557e9f882f27137a36e5613ef1e70c6afc649acf90e"
+      "bytes": 25920909,
+      "sha256": "50dc1acc6daa070c8e91ee6d05fe908049022cc99d4e8ec2bf695341d6aa834a"
     },
     {
       "path": "history/CorePair_Pokec_CrossPlatform_Data.zip",
-      "bytes": 38267252,
-      "sha256": "33633c38de2f6745b1deaa6e5238d11a3354a37965b6c6171901d711313d2bce"
+      "bytes": 37098288,
+      "sha256": "086c6803c5ff04013093b82a87b6ade362c1815eee74b535c67e4db2c458686d"
     }
   ],
   "frozen_solver_sources": [
@@ -32,5 +32,6 @@
       "bytes": 13229,
       "sha256": "94fb8dec5550f2b72e681aedf39d800f5a89528fbe57785d31eeb4d2bdb9cb1c"
     }
-  ]
+  ],
+  "historical_archive_manifests": 5
 }

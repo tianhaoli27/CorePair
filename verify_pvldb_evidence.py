@@ -116,9 +116,10 @@ def check_all(history,replay_history):
         if p.stat().st_size!=f['bytes'] or sha(p)!=f['sha256']:raise ValueError('Unexpected historical archive: '+p.name)
     nested = sum(verify_archived_manifest(history / Path(item['path']).name)
                  for item in config['predecessor_files'])
-    if nested != 7:
-        raise ValueError('Expected seven manifests inside the two historical archives')
-    print('Verified seven historical archive manifests', flush=True)
+    expected_manifests = config['historical_archive_manifests']
+    if nested != expected_manifests:
+        raise ValueError(f'Expected {expected_manifests} manifests inside the historical archives')
+    print(f'Verified {nested} historical archive manifests', flush=True)
     for f in config['frozen_solver_sources']:
         if sha(ROOT/f['path'])!=f['sha256']:raise ValueError('Unexpected frozen solver: '+f['path'])
     with tempfile.TemporaryDirectory(prefix='corepair-final-') as temp:

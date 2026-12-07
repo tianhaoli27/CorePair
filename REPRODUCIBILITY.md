@@ -1,16 +1,16 @@
 # CorePair reproducibility guide
 
-Start with `sh scripts/check_quick.sh` from the repository root. This verifies the public tree against `SHA256SUMS`, rebuilds the engines, and exercises independent point, residual, weighted, and index-identity fixtures. The full verifier command in the [README](README.md#reproduce-the-experiments) also authenticates seven nested manifests, reconstructs the archived evidence, and checks the complete wide-integer cycle. `--only-new` skips execution of the predecessor's full verifier while keeping the current-artifact checks and historical archive integrity checks.
+Start with `sh scripts/check_quick.sh` from the repository root. This verifies the public tree against `SHA256SUMS`, rebuilds the engines, and exercises independent point, residual, weighted, and index-identity fixtures. The full verifier command in the [README](README.md#reproduce-the-experiments) also authenticates the nested archive manifests, reconstructs the archived evidence, and checks the complete wide-integer cycle. `--only-new` skips execution of the predecessor's full verifier while keeping the current-artifact checks and historical archive integrity checks.
 
 Use a fresh scratch directory for each timing or rendering run. The archived `*_raw.csv`, gzip streams, and JSON receipts remain the observations of record. Peak RSS, wall clocks, and compiler fingerprints describe the environment in which each run was collected. Output times from a fresh host can differ. Compare input hashes, complete result sets, counters, and per-vertex digests for correctness. Use the original toolchain and workload settings for timing comparisons.
 
 ## Paper exhibits
 
-`prior/` below denotes the unpacked root of `history/CorePair_PVLDB_Artifact.zip`. `cross/` denotes the unpacked root of `history/CorePair_Pokec_CrossPlatform_Data.zip`. Both archives are in the repository. The manuscript source directory supplies the typeset exhibits. [LaTeX and vector figures](manuscript/latex/)
+`prior/` below denotes the unpacked root of `history/CorePair_PVLDB_Artifact.zip`. `cross/` denotes the unpacked root of `history/CorePair_Pokec_CrossPlatform_Data.zip`. Both archives are in the repository. The entries below identify the measurements, construction rules and scripts behind the reported exhibits.
 
 | Exhibit | Recorded inputs or construction | Regeneration and validation |
 | --- | --- | --- |
-| Figure 1 and Table 1 | Logical query plan and thirteen factor arrays. The shared array format and identity record are in `factors/index.hpp`, `factors/factor_writer.hpp`, and `factors/index_metadata.hpp`. Concrete sizes and hashes are in `factors/results/*.manifest.json`. | The manuscript directory contains [the vector figure](manuscript/latex/figures/architecture.pdf) and [the table source](manuscript/latex/theory.tex). `factors/verify_factors.py` checks the shipped layout and reference hashes. |
+| Figure 1 and Table 1 | Logical query plan and thirteen factor arrays. The shared array format and identity record are in `factors/index.hpp`, `factors/factor_writer.hpp`, and `factors/index_metadata.hpp`. Concrete sizes and hashes are in `factors/results/*.manifest.json`. | `factors/verify_factors.py` checks the shipped layout and reference hashes. |
 | Figure 2 | Four-vertex, two-round witness in `prior/theory/theory_evidence.json`. | `prior/theory/verify_theory.py` and `prior/theory/plot_motif.py`. |
 | Table 2 | Seven complete banks in `prior/legacy/results/full_census.csv`. Exact ledger sources and hashes are indexed by `prior/legacy/results/input_members.csv` and `matched_exports.csv`. | `prior/legacy/derive_frozen_evidence.py` reconstructs the census and hard-witness counters from the cross-platform archive. |
 | Figure 3 | Matched Pokec k=8 and k=24 Linux/Windows trials in `prior/legacy/results/platform_trials.csv`; the record of rounds and checks is in `cross/audit/paired_timings/results/`. | `prior/legacy/plot_platform.py`. `cross/audit/paired_timings/audit_paired_timings.py` reconstructs the original paired blocks. The four full vertex exports and their static native-build evidence are in `cross/evidence/windows/CorePair_Tier2_Windows_Receipts.zip`. |
@@ -45,9 +45,7 @@ python3 -B "$prior/utility/plot_utility.py" "$prior/utility/results" "$out/figur
 python3 -B paper/protection_table.py --out "$out/table08.tex"
 ```
 
-Figure 1 is supplied as the vector PDF `figures/architecture.pdf`. The manuscript sources contain the LaTeX for Tables 1–4.
-
-To reconstruct the inputs for Tables 2–4, use `legacy/derive_frozen_evidence.py FROZEN --out OUT` from the predecessor, `residual/verify_residual.py` from this repository, and `scale/verify_scale.py --write-capacity OUT.csv` from the predecessor. The relevant manuscript tables are in `evidence.tex`, `residual_results.tex`, and `capacity_results.tex`.
+To reconstruct the inputs for Tables 2–4, use `legacy/derive_frozen_evidence.py FROZEN --out OUT` from the predecessor, `residual/verify_residual.py` from this repository, and `scale/verify_scale.py --write-capacity OUT.csv` from the predecessor. The index layout for Table 1 is recorded in `factors/results/*.manifest.json`.
 
 ### Tie-breaking at the 5% pin budget
 
@@ -65,15 +63,6 @@ cmp protection/results/astro_tiebreak.csv "$case_dir/astro_tiebreak.csv"
 ```
 
 The score-level comparison for all 14 core–budget settings records how many zero-score slots remain, whether the two rules select the same vertices, and the total rescue lower bound on the pins. The exact network-wide total for the new rule is populated for the AstroPh 5% re-solve. Run `python3 -B protection/policy_scope.py --check` for an offline reconstruction from the recorded ledgers. [Core and budget counts](protection/results/policy_scope.csv)
-
-## Rebuild the manuscript
-
-From the repository root with TeX Live 2026, run the following commands. The manuscript build fixes the source date. The supplied PDF uses pdfTeX 1.40.29 and BibTeX 0.99e from TeX Live 2026. Both files have SHA-256 `d82b70cc1c9f837676ac1fda4aacad930bf89bfa148e7907b4413a03e069b8eb` with that toolchain.
-
-```sh
-sh manuscript/latex/build.sh
-sha256sum manuscript/CorePair.pdf manuscript/latex/build/CorePair_PVLDB.pdf
-```
 
 ## Datasets
 

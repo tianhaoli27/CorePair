@@ -8,7 +8,7 @@ Tianhao Li, Menglu Sun, and Yue Zhao are at Wenzhou-Kean University, Wenzhou, Ch
 
 CorePair answers exact queries about two edge failures on the same immutable graph snapshot. Given a simple undirected graph, a core threshold *k*, and two distinct eligible edges in the original *k*-core, a point query returns the sorted canonical IDs of the vertices that leave the core after both deletions. The input dictionary `graph.ids.u32` maps each canonical vertex ID to its source label. Aggregate queries count departures over an eligible edge bank and support per-edge weights and caller-supplied bank bitmaps.
 
-The manuscript, LaTeX sources and figures are included. The reproducibility guide maps the eight figures and eight tables to their measurements and scripts. [Manuscript PDF](manuscript/CorePair.pdf) · [LaTeX source](manuscript/latex/) · [Exhibit guide](REPRODUCIBILITY.md#paper-exhibits)
+The reproducibility guide maps the reported figures and tables to their measurements and scripts. [Exhibit guide](REPRODUCIBILITY.md#paper-exhibits)
 
 ## System architecture
 
@@ -109,7 +109,6 @@ See [dataset acquisition and sizes](REPRODUCIBILITY.md#datasets) for all inputs,
 | `factors/`, `mixed/`, `weights/` | Factor index, physical query plans, workload drivers, and recorded results |
 | `residual/`, `spectrum/`, `protection/` | Residual baselines, threshold sweeps, protection experiments, and verification |
 | `stress/`, `paper/` | Frozen solver sources and exhibit renderers |
-| `manuscript/` | Paper, rebuildable LaTeX sources and eight vector figures |
 | `point_lookup/` | External point-query driver, fixed trace, paired timings and answer checks |
 | `inputs/`, `scripts/`, `review/` | Dataset preparation and correctness checks |
 | `bin/`, `provenance/` | Measured executables, hashes, and environment receipts |
