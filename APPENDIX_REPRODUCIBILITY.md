@@ -18,7 +18,7 @@ For explicit directory-content verification use `.work/bin/point --verify-sha256
 
 ## Independent checks and exhibit regeneration
 
-Run the [quick and complete offline checks](README.md#quick-start) before regenerating timing summaries. They cover the point decoder, snapshot identity, residual baselines, restricted banks, and Atlas and wide-integer controls. The [exhibit commands](REPRODUCIBILITY.md#render-from-archived-measurements) write plots and table fragments to a separate directory.
+Run the [four verification entry points](REPRODUCIBILITY.md#verification-entry-points) before regenerating timing summaries. They cover the point decoder, external query trace, protection-policy scope, snapshot identity, residual baselines, restricted banks, and Atlas and wide-integer controls. The [exhibit commands](REPRODUCIBILITY.md#render-from-archived-measurements) write plots and table fragments to a separate directory.
 
 `paper/sharing.py` computes Q/K, B/V and the population of vertices with minimum deletion count one, two or above two. For the sparse positive-pair baseline it charges the shared node, degree, edge and singleton directories, 8 bytes per positive key, an 8-byte offset per key and one sentinel, and 4 bytes per excess incidence. The CorePair denominator is the sum of actual lengths of the 13 arrays. Both sizes exclude the identity sidecar.
 

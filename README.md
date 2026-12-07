@@ -8,11 +8,11 @@ Tianhao Li, Menglu Sun, and Yue Zhao are at Wenzhou-Kean University, Wenzhou, Ch
 
 CorePair answers exact queries about two edge failures on the same immutable graph snapshot. Given a simple undirected graph, a core threshold *k*, and two distinct eligible edges in the original *k*-core, a point query returns the sorted canonical IDs of the vertices that leave the core after both deletions. The input dictionary `graph.ids.u32` maps each canonical vertex ID to its source label. Aggregate queries count departures over an eligible edge bank and support per-edge weights and caller-supplied bank bitmaps.
 
-The reproducibility guide maps the reported figures and tables to their measurements and scripts. [Exhibit guide](REPRODUCIBILITY.md#paper-exhibits)
+The [reproducibility guide](REPRODUCIBILITY.md#paper-exhibits) maps Figures 1–8 and Tables 1–8 to archived measurements, construction rules and regeneration scripts.
 
 ## System architecture
 
-The implicit boundary join extracts the *k*-core, groups active edges by their degree-*k* corona, and identifies candidate interactions at surviving boundary vertices. The factor writer records singleton departures and joint corrections in 13 little-endian arrays. The manuscript compares guarded residual-corona aggregation (Plan A), an implicit CSR boundary join for direct aggregation and factor construction (Plan B), and a resident factor index for point decoding and weighted projection (Plan C). The session driver runs the plans against the same workloads.
+The implicit boundary join extracts the *k*-core, groups active edges by their degree-*k* corona, and identifies candidate interactions at surviving boundary vertices. The factor writer records singleton departures and joint corrections in 13 little-endian arrays. The experiments compare guarded residual-corona aggregation (Plan A), an implicit CSR boundary join for direct aggregation and factor construction (Plan B), and a resident factor index for point decoding and weighted projection (Plan C). The session driver runs the plans against the same workloads.
 
 | Component | Implementation |
 | --- | --- |
@@ -67,7 +67,7 @@ PAIRCORE_FACTORS="$work/index" .work/quick/bin/build_factors "$work/graph.u32" 2
 
 Each row begins with two zero-based core-edge IDs, followed by the sorted canonical vertex IDs of the departing vertices. All six rows in the example end in `0,1,2,3`. The `enumerate` command is bounded to small fixtures.
 
-The [GitHub Actions workflow](.github/workflows/quick-check.yml) calls the same offline check on Linux. The quick check uses the Python standard library.
+The [GitHub Actions workflow](.github/workflows/quick-check.yml) calls the same offline check on Linux. The quick check uses the Python standard library. The [reproducibility guide](REPRODUCIBILITY.md#verification-entry-points) lists all four verification entry points.
 
 ## Reproduce the experiments
 
@@ -77,6 +77,13 @@ Use Python 3.11–3.13 for the pinned verification and plotting dependencies:
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
+```
+
+The external point-query trace and protection-policy scope each have a focused offline check:
+
+```sh
+python3 -B point_lookup/verify.py
+python3 -B protection/policy_scope.py --check
 ```
 
 Run the full offline verifier to authenticate the source and result files, audit the archived runs, and replay the independent Atlas, weighted, point, and protection checks. Set `TMPDIR` to a writable disk-backed directory with several GiB free for the 4,194,304-vertex cycle and full ledger comparisons.

@@ -1,12 +1,38 @@
 # CorePair reproducibility guide
 
+Tianhao Li, Menglu Sun, Farhan Ullah, and Yue Zhao
+
 Start with `sh scripts/check_quick.sh` from the repository root. This verifies the public tree against `SHA256SUMS`, rebuilds the engines, and exercises independent point, residual, weighted, and index-identity fixtures. The full verifier command in the [README](README.md#reproduce-the-experiments) also authenticates the nested archive manifests, reconstructs the archived evidence, and checks the complete wide-integer cycle. `--only-new` skips execution of the predecessor's full verifier while keeping the current-artifact checks and historical archive integrity checks.
 
 Use a fresh scratch directory for each timing or rendering run. The archived `*_raw.csv`, gzip streams, and JSON receipts remain the observations of record. Peak RSS, wall clocks, and compiler fingerprints describe the environment in which each run was collected. Output times from a fresh host can differ. Compare input hashes, complete result sets, counters, and per-vertex digests for correctness. Use the original toolchain and workload settings for timing comparisons.
 
+## Verification entry points
+
+Run these commands from the repository root on little-endian Linux. Install the compiler, OpenSSL headers and pinned Python dependencies as described in the [README](README.md#reproduce-the-experiments). GCC/libstdc++ 14.2 matches the recorded bank-selection environment.
+
+| Check | Command | Scope |
+| --- | --- | --- |
+| Quick correctness | `sh scripts/check_quick.sh` | Authenticate repository files, rebuild the engines and replay the point, residual, weighted and index-identity fixtures. |
+| External point queries | `python3 -B point_lookup/verify.py` | Check 52 archived requests, sorted answers and 312 paired timing observations against the original trace. |
+| Protection-policy scope | `python3 -B protection/policy_scope.py --check` | Reconstruct all 14 core–budget comparisons, the seven-policy frontier and the hidden-score tie comparison. |
+| Complete offline evidence | `python3 -B verify_pvldb_evidence.py` | Authenticate the nested archives and replay all current and historical verification stages, including Atlas checks and the wide-integer cycle. |
+
+For the complete run, place temporary files on a writable disk with several GiB free:
+
+```sh
+mkdir -p .work/verify-tmp
+export TMPDIR="$PWD/.work/verify-tmp"
+sh scripts/check_quick.sh
+python3 -B point_lookup/verify.py
+python3 -B protection/policy_scope.py --check
+python3 -B verify_pvldb_evidence.py
+```
+
+The [GitHub Actions workflow](.github/workflows/quick-check.yml) runs the quick check on Linux for pushes and pull requests. The other three commands above can be run separately with the same checkout and dependency environment.
+
 ## Paper exhibits
 
-`prior/` below denotes the unpacked root of `history/CorePair_PVLDB_Artifact.zip`. `cross/` denotes the unpacked root of `history/CorePair_Pokec_CrossPlatform_Data.zip`. Both archives are in the repository. The entries below identify the measurements, construction rules and scripts behind the reported exhibits.
+This guide maps Figures 1–8 and Tables 1–8 to archived measurements, construction rules and regeneration scripts. `prior/` below denotes the unpacked root of `history/CorePair_PVLDB_Artifact.zip`. `cross/` denotes the unpacked root of `history/CorePair_Pokec_CrossPlatform_Data.zip`. Both archives are in the repository. Figure 1 and Table 1 describe the query plans and index layout; the remaining entries identify the empirical inputs and their regeneration commands.
 
 | Exhibit | Recorded inputs or construction | Regeneration and validation |
 | --- | --- | --- |
