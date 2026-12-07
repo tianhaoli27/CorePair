@@ -1,4 +1,4 @@
-"""Check the two resident readers, unchanged v1 arrays, V10 migration and transactional output."""
+"""Check the two resident readers, unchanged v1 arrays, legacy index migration and transactional output."""
 import argparse
 import hashlib
 import json
@@ -21,7 +21,7 @@ def main():
     for flag in ('builder','weighted-file','session','scratch'):
         ap.add_argument('--'+flag,type=Path,required=True)
     args=ap.parse_args()
-    ref=json.loads((ROOT/'review/v10_identity_fixture.json').read_text())
+    ref=json.loads((ROOT/'review/legacy_identity_fixture.json').read_text())
     with tempfile.TemporaryDirectory(dir=args.scratch) as folder:
         work=Path(folder); graph=work/'diamond.u32'; index=work/'index'
         graph.write_bytes(b''.join(struct.pack('<II',*e) for e in [(0,1),(0,2),(0,3),(1,2),(2,3)]))
@@ -30,7 +30,7 @@ def main():
         env.pop('PAIRCORE_EXPECT_SNAPSHOT_SHA256',None)
         subprocess.run([args.builder,graph,'2','0','71','indexstar','1'],env=env,capture_output=True,check=True)
         require({p.stem:file_hash(p) for p in index.glob('*.bin')}=={k:v['sha256'] for k,v in ref['files'].items()},
-                'one or more V10 arrays changed')
+                'one or more legacy arrays changed')
         original=(index/'index.meta').read_bytes()
         data=(work/'w.u32'); data.write_bytes(struct.pack('<5I',11,13,17,19,23))
         plan=work/'q.txt';plan.write_text('full unit 0 0 -\n')
@@ -68,7 +68,7 @@ def main():
         desc.write_bytes(legacy+b'\n'+hashlib.sha256(legacy).hexdigest().encode()+b'\n')
         readers(True);readers(True,strict=True)
         desc.unlink();readers(False)
-        bind(index,ROOT/'review/v10_identity_fixture.json',graph)
+        bind(index,ROOT/'review/legacy_identity_fixture.json',graph)
         require(desc.read_bytes()==original,'legacy import descriptor')
         readers(True)
         # A failed atomic commit preserves an existing target (including its contents).

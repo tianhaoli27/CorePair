@@ -20,7 +20,7 @@ def bind(root, manifest, snapshot=None):
     graph_hash = meta["original_graph_sha256"]
     if (not re.fullmatch("[0-9a-f]{64}", graph_hash) or type(meta["k"]) is not int or meta["k"] < 1
             or set(meta["files"]) != set(WIDTHS) or (snapshot and file_hash(snapshot) != graph_hash)):
-        raise ValueError("Invalid V10 manifest or wrong snapshot")
+        raise ValueError("Invalid legacy manifest or wrong snapshot")
     lock = root/".building"
     lock.mkdir()
     try:

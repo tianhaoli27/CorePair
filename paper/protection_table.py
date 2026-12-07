@@ -35,7 +35,7 @@ def render(path):
                  for r in csv.DictReader(source)}
     result=[r"""\begin{table*}[t]
 \centering
-\caption{Percentage of original vertex--pair exits prevented by pinning. All and Hidden count network-wide rescues over the original core and its single-immune members, respectively. Figure~\ref{fig:utility}(b) counts only rescues on the pins. Budgets and failure banks are fixed within each column pair.}
+\caption{For a fixed bank and budget, All and Hidden give network-wide rescues (\% of original exits) over all and single-immune vertices. Figure~\ref{fig:utility}(b) counts rescues on pins. The highest-degree pins shown already survive every pair, yielding 0 rescues. Prop.~\ref{th:interior} guarantees survival in $\mathcal C_{k+2}$, which is empty on Amazon~5.}
 \label{tab:objectives}
 \begin{tabular}{@{}l rr rr rr@{}}
 \toprule

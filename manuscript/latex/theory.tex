@@ -1,0 +1,256 @@
+\newtheorem{cptheorem}{Theorem}
+\newtheorem{cpproposition}[cptheorem]{Proposition}
+\newtheorem{cpcorollary}[cptheorem]{Corollary}
+
+\section{The virtual pair-exit relation}\label{sec:cert}
+For a finite simple undirected graph $G$ and threshold $k\geq1$, the snapshot for $\mathsf{PairExit}$ is the $k$-core $H=\mathcal C_k(G)$, the greatest induced subgraph of minimum degree at least $k$ (possibly empty). Each query deletes two distinct edges from a \emph{bank} $D\subseteq E(H)$ of size $m$ on that snapshot. Write
+\[
+  F_S=V(H)\setminus V(\mathcal C_k(H-S)),\qquad
+  X_{ef}=F_{ef}\setminus(F_e\cup F_f),
+\]
+where singleton and pair subscripts abbreviate edge sets.
+Monotonicity gives $F_e\cup F_f\subseteq F_{ef}$. We call $X_{ef}$
+the \emph{excess} and say the failures interact when it is nonempty.
+
+\paragraph{Logical schema.}
+The input $\mathsf{Edge}(\mathit{eid},u,v,\mathit{eligible},t_e)$ records each canonical edge ID, its endpoints, bank membership, and weight. The derived relation $\mathsf{SingleLoss}(\mathit{eid},v)$ records $v\in F_e$.
+For distinct core edges $e_1<e_2$ in $E(H)$, the virtual view
+$\mathsf{PairExit}(e_1,e_2,\allowbreak v,\mathit{kind})$ contains one row per $v\in F_{e_1e_2}$.
+Its kind is \emph{singleton-covered} on $F_{e_1}\cup F_{e_2}$ and \emph{excess} on $X_{e_1e_2}$.
+The predicate selects the bank $D$ from the full pair space. The weighted census groups the selected rows by vertex.
+\par\noindent{\ttfamily
+SELECT v, SUM(t(e1) * t(e2)) FROM PairExit\\
+WHERE eligible(e1) AND eligible(e2)\\
+GROUP BY v\par}
+Vertices absent from the group-by receive zero in the ledger.
+
+For every core vertex $v$, the output records its singleton exposure
+$a_v=|\{e\in D:v\in F_e\}|$, its excess exposure
+$b_v=|\{\{e,f\}\subseteq D:v\in X_{ef}\}|$ over distinct pairs,
+and its total pair exposure $N_v$.
+Counting pairs with a singleton cause by complement and adding the excess gives
+\begin{equation}
+  N_v=\binom{m}{2}-\binom{m-a_v}{2}+b_v .\label{eq:count}
+\end{equation}
+We take $\binom{x}{2}=0$ for $x<2$. For $m\geq2$,
+$N_v/\binom m2$ is the probability of losing $v$ under a uniform
+pair. A vertex with $a_v=0<b_v$ has \emph{hidden exposure}.
+Summing over vertices counts one incidence per lost vertex and pair.
+
+\subsection{A certificate on the single-failure boundary}
+Set $s_v=\deg_H(v)-k$, the number of neighbors $v$ can lose and still meet the threshold. For each singleton survivor $v\notin F_e$, define the
+neighbor IDs lost under $e$,
+\[
+  L_e(v)=\{u\in N_H(v):u\in F_e\ \text{or}\ \{u,v\}=e\}.
+\]
+$L_e(v)$ includes a severed adjacency even if both endpoints survive. Thus $|L_e(v)|\leq s_v$.
+
+\begin{cptheorem}[Boundary certificate]\label{th:cert}
+$X_{ef}\ne\varnothing$ exactly when some $v\notin F_e\cup F_f$
+satisfies $|L_e(v)\cup L_f(v)|>s_v$. Peeling from all such
+vertices in the residual graph returns $X_{ef}$.
+\end{cptheorem}
+\begin{proof}
+Delete $e,f$ and restrict the graph to $V(H)\setminus(F_e\cup F_f)$.
+Every feasible core after both failures lies in this residual graph.
+Its degree at $v$ is $\deg_H(v)-|L_e(v)\cup L_f(v)|$. If every
+degree meets $k$, the residual graph itself is the greatest
+feasible core. Otherwise its deficient vertices must exit, and
+peeling computes its unique core. The vertices this peel removes form $X_{ef}$.
+\end{proof}
+
+Take two triangles joined by a bridge at $k=2$. Fail a left-triangle edge at the bridge endpoint and also fail the bridge. At the right endpoint both singleton boundaries name the same lost neighbor. Adding their lengths would peel a vertex whose two triangle neighbors survive.
+
+\begin{cpproposition}[Substitution]\label{th:groups}
+An active edge ($F_e\ne\varnothing$) loses at least one endpoint.
+Active edges with equal singleton loss sets are interchangeable
+under any common additional deletions. If
+$\varnothing\ne F_e\subseteq F_f$, then $F_{ef}=F_f$.
+\end{cpproposition}
+\begin{proof}
+Only a degree-$k$ endpoint can be deficient immediately after one
+edge deletion. If peeling begins, that endpoint leaves and the
+failed edge disappears from the induced survivor graph. Equal loss
+sets therefore leave identical survivor graphs. Containment makes
+$e$ disappear already under $f$.
+\end{proof}
+
+The degree-$k$ vertices induce connected components called
+\emph{coronas}. Failing an edge incident to a corona peels every
+member. This single-edge equivalence is known~\cite{hossain}. Once the component leaves, the failed edge has disappeared with it. Peeling the remaining induced graph therefore gives the same $F_i$ for every incident edge. Proposition~\ref{th:groups} carries that equivalence through a second deletion. A group of multiplicity $w_i$ contributes $w_i$ to $a_v$ on $F_i$, and pairs within it have zero excess.
+
+\begin{cptheorem}[One closure per silent center]\label{th:star}
+Two individually silent edges interact exactly when they share a
+degree-$(k+1)$ endpoint $v$. Their final core is $\mathcal C_k(H-v)$.
+If $q_v$ eligible silent edges meet $v$, one closure represents all
+$\binom{q_v}{2}$ pairs there.
+\end{cptheorem}
+\begin{proof}
+Both endpoints of a silent edge have degree at least $k+1$.
+The only vertex that can become deficient immediately is a common
+endpoint, and precisely at degree $k+1$. Removing it eliminates both
+failed edges. A distinct edge pair in a simple graph has at most one
+such center.
+\end{proof}
+
+
+
+\begin{cpproposition}[Protected interior]\label{th:interior}
+Every vertex of $C=\mathcal C_{k+2}(G)$ survives every pair. If
+both endpoints of $e$ lie in $C$, then $F_{ef}=F_f$ for any
+other eligible edge $f$.
+\end{cpproposition}
+\begin{proof}
+Each vertex retains at least $k$ neighbors in $C$ after any two
+deletions. The core after $f$ contains $C$. Deleting $e$ from that
+core changes only its two endpoint degrees and both remain feasible.
+\end{proof}
+
+An explicit index can omit all edges internal to $C$ while keeping
+the original $m$ in Eq.~\eqref{eq:count}. An interior edge paired
+with a singleton cause still contributes to the latter's ordinary loss.
+
+\begin{cpcorollary}[Direct and propagated hidden loss]\label{th:direct}
+For $a_v=0$, let $d_D(v)$ count eligible incident edges. Exactly
+\[
+  J_v=\mathbf 1_{\{\deg_H(v)=k+1\}}\binom{d_D(v)}{2}
+\]
+pairs leave $v$ deficient immediately after deletion. In exactly
+$b_v-J_v$ pairs it exits only after a neighbor is peeled.
+\end{cpcorollary}
+\begin{proof}
+At degree $k$, singleton immunity implies $d_D(v)=0$. At degree
+$k+1$, immediate deficiency requires two incident failures. At
+degree at least $k+2$, any two deletions leave at least $k$
+neighbors initially. Every exit of this vertex counts toward $b_v$.
+\end{proof}
+
+Figure~\ref{fig:boundary-motif} illustrates propagation in $K_4$ minus $\{1,3\}$ at $k=2$. Vertex 0 has $a_0=0$, $b_0=8$, and $J_0=3$. Failing $\{1,2\}$ and $\{2,3\}$ preserves its initial degree, yet the loss of vertices 1, 2, and 3 in round one peels vertex 0 in round two. The initial witness and the eventual target can therefore be different vertices.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/boundary_motif.pdf}
+\caption{A nonincident target exits under two failures. Dashed lines
+mark the removed edges, filled circles the first peeling round, and
+the double circle the second. Each trial starts from the same graph.}
+\Description{Three copies of a four-vertex graph show singleton
+failures removing vertices 1 and 3 separately. Together the failures
+remove 1, 2, and 3 in the first round, then 0 in the second.}
+\label{fig:boundary-motif}
+\end{figure}
+
+\section{Certificate-driven physical plans}\label{sec:engine}
+The same certificate supplies keys for point lookups and admits second failures to a residual group-by.
+
+\begin{cpcorollary}[Implicit silent postings]\label{th:implicit}
+Let $I$ be the number of nonempty group--vertex boundary records in
+the fully explicit index, where each silent edge forms its own group. If $d$ eligible edges are silent, the
+boundary index need materialize only $I-2d$ records. A silent edge
+$\{v,u\}$ and an active record $L_i(v)$ witness excess at $v$
+exactly when $|L_i(v)|=s_v$ and $u\notin L_i(v)$.
+\end{cpcorollary}
+\begin{proof}
+A silent edge contributes only the other endpoint's ID at each end.
+Adjoining one ID to $L_i(v)$ can push its size above $s_v$ only
+from equality and only for a new ID. The graph provides both endpoint
+records. Active--active pairs use the stored records and silent--silent
+pairs use Theorem~\ref{th:star}, exhausting the possibilities.
+\end{proof}
+
+\begin{cpproposition}[Exact factor partition]\label{th:partition}
+For any bank $D\subseteq E(H)$, each unordered pair $\{e,f\}\subseteq D$ with $X_{ef}\ne\varnothing$ belongs to exactly one factor, identified by a key $\{i,j\}$ for two distinct active groups, a key $\{i,e\}$ for an active group and a silent edge, or a degree-$(k+1)$ silent center $v$.
+\end{cpproposition}
+\begin{proof}
+By Proposition~\ref{th:groups}, edges in one active group are interchangeable and have no within-group excess. With two active edges, Theorem~\ref{th:cert} witnesses their group key. With one, Corollary~\ref{th:implicit} witnesses the group--edge key at a saturated boundary. With none, Theorem~\ref{th:star} gives a unique center because distinct edges share at most one endpoint. Deduplication leaves one replay per key or center.
+\end{proof}
+
+Write $A\odot B=\{\{e,f\}:e\in A,\ f\in B,\ e\ne f\}$. For active banks $D_i$, silent banks $S_v$ at $v$, and closures $C_v$, the excess rows have supports
+\[
+\begin{aligned}
+ (D_i\odot D_j)\times X_{ij} &\quad \text{active--active }(i<j),\\
+ (D_i\odot\{e\})\times X_{ie} &\quad \text{active--silent},\\
+ \tbinom{S_v}{2}\times C_v &\quad \text{silent--silent}.
+\end{aligned}
+\]
+The first two columns of each row are $(\min(e,f),\max(e,f))$. Distinct keys cover disjoint pairs and may have identical exit lists. A vertex may occur in several support lists, so Eq.~\eqref{eq:weighted} credits it once per interacting pair that expels it.
+
+\paragraph{Executing the boundary join.}
+Algorithm~\ref{alg:boundary} stores a neighbor ID and an edge ID per CSR entry. In each active posting row, decreasing list length lets the join skip the suffix whose largest sum fits the slack. For the remaining pairs it counts distinct lost neighbors. A saturated posting needs the eligible silent neighbors, which the join reads once per row, applying the bank bitmap during the scan.
+
+\input{operator}
+No vertex in $\mathcal C_{k+2}(G)$ opens a silent-neighbor row (Proposition~\ref{th:interior}).
+After any singleton it retains at least $k+1$ neighbors in that
+interior. Its active records therefore fall strictly below saturation
+and its original degree exceeds $k+1$.
+
+\input{physical}
+
+\subsection{Structure-sensitive query costs}\label{sec:cost}
+Let $n=|V(H)|$, $M=|E(H)|$, $g=1+n+M$, and $m=|D|$. Table~\ref{tab:factor-access} and Proposition~\ref{prop:plan-cost} assume a resident core and bank bitmap. Cold loading and core extraction take linear time. Point queries return sorted canonical vertex IDs. The input dictionary maps them to source labels.
+
+\begin{table}[t]
+\centering
+\caption{Full-bank lookup arrays (top) and plan costs on resident inputs (bottom). Time and space bounds use big-$O$ notation unless marked $\Theta$. Space is in words.}
+\label{tab:factor-access}
+\begin{tabularx}{\columnwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Lookup key & Stored payload (number of arrays)\\
+\midrule
+Vertex / edge ID & Ordered IDs and degrees (2) / endpoints and active group or silent token (1, 12 bytes per edge)\\
+Active group & Singleton offsets and sorted losses (2)\\
+Corrected key & Ordered keys, excess offsets and vertices (3)\\
+Silent center & Centers, member and closure lists with offsets (5)\\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}l l l l@{}}
+\toprule
+Strategy & Aggregate & Sorted point & Space\\
+\midrule
+Rollback & $g+\sum_e u_e+\sum_{\mathcal P}u_{ef}$ & $D_{ef}$ & $g$\\
+Explicit & $P+2d+J_E+K\bar w$ & $D_{ef}$ & $B_0+2d+K$\\
+Plan A & $P+G_A+r\bar u$ & $D_{ef}$ & $B_0$\\
+Plan B & $P+J_B+K\bar w$ & $D_{ef}$ & $B_0+K$\\
+Plan C & $\Theta(L)$ per scan & $\log(2{+}K)+h$ & $L$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Peels and profiles.}
+A peel costs $O(u_S)$ for $u_S=1+\sum_{v\in F_S}\deg_H(v)$. Rollback peels every singleton. Its joint replays $\mathcal P$ cover each pair with an active edge and one per silent center. If all edges are active, $|\mathcal P|=\binom m2$. A direct point replay sorts $h=|F_{ef}|$ exits, giving $D_{ef}=u_{ef}+h\log(2+h)$.
+
+For $p$ active groups, $F=\sum_i|F_i|$ counts singleton IDs, $t_v$ counts postings at $v$, and $\ell_i$ counts boundary IDs for group $i$. Common profile space is $B_0=g+p+F+\sum_v t_v+\sum_i\ell_i$. Union--find, representative peels and sorting give
+\[
+ P=O\!\left(g\alpha(2+n)+\sum_i
+ [u_i+(|F_i|+\ell_i)\log(2+g)]\right).
+\]
+
+\paragraph{Boundary joins.}
+Let $d$ count silent bank edges. $J_E$ sums $1+z\log(2+z)$ per row of length $z$, $1+|L_i(v)|+|L_j(v)|$ per tested union, and a pass over each star. B pays these costs on active rows. For $\sigma_v$ saturated postings and $q_v$ eligible silent neighbors, $J_B$ also includes $O(\sum_v\sigma_vq_v\log(2+s_v))$ membership work and
+\begin{equation}
+ R=\sum_{v:\,\sigma_v>0\ \text{or}\ s_v=1}\deg_H(v)\le 2M
+ \label{eq:row-read}
+\end{equation}
+CSR probes. On Pokec~8, B stores 331,074 of 40,020,226 logical postings in 38,926 active groups. Its 38,860 opened rows contain 349,833 entries (0.87\% of 40,362,818). Across $K$ key and center representatives, $\bar w$ averages $u_{ef}+h\log(2+n)$. Hash operations take expected constant time.
+
+\paragraph{Residual aggregation.}
+$G_A$ charges row sorting, probes through the first failed length guard, $\sum_v\sigma_v\deg_H(v)$ adjacency visits, amortized $O(\alpha(2+n))$ per disjoint-set operation, $O(|F_j|)$ per admitted singleton deduction, and the center scan. For $r$ bucket and center peels, $\bar u$ averages one plus the degree sum of the conditional exits.
+
+\paragraph{Resident factors.}
+For C, $K$ counts full-bank keys including $c$ centers. Let $X,U,S$ count nonstar excess IDs, center member edges, and center closure IDs. The index uses $\Theta(L)$ words for $L=1+n+M+p+F+K+X+U+S$. A lookup merges up to three sorted lists in $O(\log(2+K)+h)$ time. For two silent edges the bound is $O(1)$ if disjoint, $O(\log(2+c)+h)$ if incident.
+
+\begin{cpproposition}[Space, replays and amortization]\label{prop:plan-cost}
+B saves $2d$ postings over Explicit with $R\le2M$. A drops the key directory, using $O(B_0)$ words. At most $K$ of its $r$ replays yield excess. B exports the index with no extra join or peel. With build, write and open cost $T_b$, C takes $T_b+\Theta(qL)$ time for $q\ge1$ aggregates.
+\end{cpproposition}
+\begin{proof}
+Each silent edge contributes two postings. B opens each qualifying row once, skipping $\mathcal C_{k+2}(G)$ without extracting it. Since $d\le M\le B_0$, both layouts use $O(B_0+K)$ words. A keeps buckets for one first group. Each corrected key has one owner and one bucket. Thus productive replays charge distinct keys or centers. Overlapping lists can pass the length guard with zero excess. B streams supports from its census peels. C scans all factors even for a sparse bitmap.
+\end{proof}
+
+\paragraph{Amortization.}
+C amortizes to $O(T_b/q+L)$ per aggregate. For direct cost $T_d$ per query and scan cost $c_1L<T_d$, C beats $qT_d$ exactly when $q>T_b/(T_d-c_1L)$. On AstroPh~10 it stays ahead of B from policy~13 of 16 (Section~\ref{sec:factor-weights}). For mixed queries, cumulative scan and lookup savings must exceed the startup difference (Table~\ref{tab:reweight}).
+
+\paragraph{Worst case and tightness.}
+Each candidate pair tests $O(g)$ neighbor IDs across all rows. There are at most $\binom m2$ distinct pairs or buckets, each with $O(g)$ peel cost. With ordered key sets the direct plans take $O((1+m^2)g\log(2+g))$, including B's $O(M)$ reconstruction. A full-bank $(k+1)$-regular graph attains $R=2M$. In $K_{k+1,k}$ (Section~\ref{sec:stress}) each degree-$k$ vertex is a corona. Losing two makes the opposite side deficient, so the full bank has $K=\binom{k+1}{2}=M/2$. With one edge per corona, $m=k+1$ and B has $K=m(m-1)/2$ keys. Each first failure leaves a single corona, $K_{k,k}$, so A makes exactly $r=m-1$ replays. In the two-path construction one key covers all $\lambda^2$ cross-path pairs. Writing the key directory takes $\Omega(K)$. Given the supports, sorting and writing the arrays takes $O(L\log(2+L))$ against an $\Omega(L)$ write bound. A census emits just $n$ totals.
+
+\paragraph{Integer width.}
+$b_v,N_v\le\binom m2$ require 53 bits at $m=10^8$ and 59 at $10^9$. Unsigned 64-bit counts cover $m\le6{,}074{,}001{,}000$. The engine widens $m$ before multiplication and uses 128-bit graph totals up to $n\binom m2$. Signed 32-bit CSR offsets cap inputs at 1,073,741,823 edges, giving $T(D)^2<2^{124}$ for weighted ledgers.

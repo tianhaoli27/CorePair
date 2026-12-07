@@ -1,0 +1,20 @@
+\subsection{Reweighting and mixed analytical sessions}\label{sec:factor-weights}
+A new policy makes A regroup residual failures and B repeat the boundary join. C evaluates Eq.~\eqref{eq:weighted} on the same 13 arrays. All three accept unsigned 32-bit edge weights, assign zero to excluded edges, and accumulate vertex totals in unsigned 128-bit integers.
+
+\paragraph{Independent answers.}
+The weighted Atlas oracle enumerates feasible induced subsets. Over 378 graph--threshold settings and four policies, its files match A and C byte for byte on 3,688 vertex triples, including 20 totals above $2^{64}-1$. Across seven real cores, all three plans agree on the unit, inverse-degree, and skewed-weight ledgers, four distinct half-bank ledgers, and sorted answers to 1,024 certified active-pair requests per core. For each core, the unit census, both nonuniform policies, and the seed-71 half bank match the reference SHA-256 checksums. LiveJournal 8 adds 1,553,753 vertices under five policies, including supplied 32-bit weights and a bitmap. Across seven networks, the three plans agree on 18,696,542 aggregate rows.
+
+\paragraph{The cost of successive weights.}
+The 16 requests in Figure~\ref{fig:weights-batches} alternate between inverse-degree and hash-skewed weights. A and B reuse the extracted core. C builds its arrays from graph input, closes them, and opens a fresh reader. Each plan generates weights and fingerprints every vertex ledger. Across three trials with rotated plan order, $q^*$ is the earliest prefix from which C's median stays below its rival through request 16.
+
+For Amazon 5, Pokec 8, and Pokec 24, the sustained crossings against A are 2, 5, and 9 policies, respectively. Against B they are 2, 4, and 3. AstroPh 10 crosses B at 13 but never crosses A through policy 16.
+
+\paragraph{A mixed session from graph input.}
+A session combines a census, four nonuniform group-bys, four half-bank slices, and 1,024 interacting-pair explanations. A and B replay points on resident cores. On Pokec~24, cold C stays ahead of B from operation 2 and A from operation 5 (Table~\ref{tab:reweight}). C takes 3.238\,s from graph input and 0.897\,s already open. In ten operations C overtakes neither rival on AstroPh~10 and only B on DBLP~10.
+
+\input{session_table}
+
+\paragraph{Restricted banks.}
+Boolean weights reproduce all 42 nested-bank ledgers (9,366,666 rows), including 30 cells checked against the explicit solver. At 50\%, fresh B over resident C is $23.2\times$, $24.9\times$, and $33.5\times$ on Amazon~5, Pokec~8, and Pokec~24 (Table~\ref{tab:banks}). With both plans resident and the identical seed-71 bitmap, the sixth mixed operation takes 62.81/4.75\,ms, 445.35/112.66\,ms, and 385.19/65.01\,ms for B/C, respectively. The ratios fall to $13.21\times$, $3.95\times$, and $5.92\times$ once B can reuse the core. At 100\%, fresh B skips bank selection (a stage median of 1.19\,s within the 2.73\,s full-pass median on Pokec~8 at 50\%). A smaller bank can cost more to prepare even when it reduces the work of joining. C instead charges every slice for one pass over the same full-bank arrays, as predicted in Section~\ref{sec:cost}.
+
+\input{bank_table}

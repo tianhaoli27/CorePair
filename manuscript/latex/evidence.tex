@@ -1,0 +1,66 @@
+\section{Full-bank census and layout evaluation}
+\label{sec:evidence}
+
+\begin{table*}[t]
+\centering
+\caption{Exact census of all eligible unordered pairs. $Q$ counts pairs that expel at least one vertex beyond their singleton union. $B=\sum_v b_v$ counts the corresponding vertex--pair incidences. $H_0$ counts distinct vertices with $a_v=0<b_v$. The hidden share divides their excess incidences by $B$. The propagated share divides their later-round incidences by their hidden incidences.}
+\label{tab:full-census}
+
+\begin{tabular}{@{}l r r r r r r r r@{}}
+\toprule
+Graph, $k$ & $|V(H)|$ & $m$ & Unordered pairs & $Q$ & $B$ & $H_0$ & Hidden (\%) & Propagated (\%)\\
+\midrule
+Amazon, 5     & 57,499 & 208,384 & 21,711,841,536 & 630,799 & 3,678,352 & 8,597 & 41.73 & 94.69\\
+AstroPh, 10   & 8,177 & 158,774 & 12,604,512,151 & 30,545 & 43,405 & 327 & 80.35 & 51.75\\
+DBLP, 10      & 17,849 & 180,276 & 16,249,627,950 & 507,447 & 1,528,781 & 1,750 & 42.37 & 86.36\\
+YouTube, 8    & 71,244 & 1,167,638 & 681,688,665,703 & 377,147 & 512,390 & 6,600 & 76.94 & 40.19\\
+Wiki-Talk, 10 & 30,786 & 921,932 & 424,978,845,346 & 151,739 & 163,133 & 2,420 & 93.02 & 12.32\\
+Pokec, 8      & 980,916 & 20,181,409 & 203,644,624,521,936 & 1,978,517 & 2,446,422 & 38,770 & 82.12 & 30.68\\
+Pokec, 24     & 394,640 & 11,722,411 & 68,707,453,965,255 & 17,094,172 & 42,495,471 & 12,446 & 44.11 & 80.44\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Each plan computes the same full-bank ledger. A fresh Linux pass on one pinned EPYC 9V74 logical CPU (GCC 14.2) reads normalized edges, builds CSR, extracts the core, and finalizes the counts.
+
+\paragraph{Graph inputs.} The six SNAP networks~\cite{snap,communities,pokec} cover purchases, coauthorship, social links, and temporal interactions. We use simple undirected projections. Pokec's 30,622,564 directed records yield 22,301,964 distinct undirected edges. Dense IDs preserve the original vertex order. The census uses $D=E(H)$. For rollback, we sample without replacement using seed~71.
+
+\subsection{Where two failures matter}
+
+A random Pokec 8-core pair triggers excess about once in 103 million draws, yet 2,008,927 of its 2,446,422 excess incidences hit members that survive every singleton (Table~\ref{tab:full-census}). The 24-core has fewer pairs and over 17 times as many excess incidences. None of the 38,770 single-immune, pair-vulnerable 8-core members belongs to the 24-core.
+
+Degree identifies many hidden vertices yet misses most of their causes on Pokec~24 (Corollary~\ref{th:direct}). In the Pokec 24-core the degree-25 screen finds 12,224 of the 12,446 hidden vertices (98.22\%). Each of those vertices has exactly $\binom{25}{2}=300$ immediate causes. Of the 18,746,822 hidden incidences, 3,667,200 are immediate and 15,079,622 (80.44\%) require a neighbor to leave first. Fully 13,200,573 of these later losses hit vertices already found by the screen. On Wiki-Talk the degree-11 screen finds 99.96\% of hidden vertices, yet only 12.32\% of hidden incidences require a neighbor to leave first.
+
+\paragraph{Degree-preserving control.}
+Three independently seeded runs each apply $2m$ accepted double-edge swaps per starting core, preserving every labeled degree. All three eliminate Amazon's 8,597 hidden vertices, yet median excess incidences rise from 3,678,352 to 27,767,905,557. Under the same rewiring, AstroPh's median excess falls from 43,405 to 25,402.
+
+\subsection{What the join and the layout each save}
+
+\paragraph{Against edge-pair replay.}
+Sparse rollback reuses a frontier, early exits, and the join's silent-center cache. On an 8,192-edge bank (33,550,336 pairs), five-trial medians after core extraction on Amazon~5 are 4,327.81\,ms for rollback, 640.01\,ms for a corona group-pair scan, and 7.97\,ms for the common-boundary join. The join is $543\times$ faster than rollback, with end-to-end times of 49.44 and 4,385.79\,ms including input, core extraction, and bank selection. On the same bank, sorting Amazon boundaries by length cuts union checks from 27,234 to 1,065, yet the sorted join takes 8.49\,ms against 7.97\,ms because few candidates remain. On YouTube, rollback and the common-boundary join take 222.74 and 4.34\,ms after extraction and 435.76 and 175.31\,ms end to end.
+
+Full-bank runs on the five smaller networks give the plain, slack-filtered, and center-grouped joins the same singleton profiles. On DBLP, slack filtering and silent-center grouping reduce replays from 98,265 to 7,601 and median full-pass time from 140.12 to 91.52\,ms.
+
+\paragraph{Against two explicit layouts.}
+Each Pokec layout runs in fresh CPU-pinned Linux processes after warm-up. At $k=8$ implicit storage reduces median full-pass time from 12.7132 to 1.9913\,s ($6.38\times$) and peak RSS from 5.728 to 1.131\,GiB ($5.06\times$). At $k=24$ the corresponding times are 8.0214 and 1.9169\,s, with 3.531 and 0.874\,GiB RSS. Medians cover three trials per engine at $k=8$ and five at $k=24$. A full pass includes graph input, graph and core construction, indexing, and the fingerprinted in-memory answer. CSV export runs separately.
+
+The pruned explicit pass computes the $(k+2)$-core and omits its internal edges from the index, keeping the original denominator. This removes 19,331,844 of 20,181,409 edges (95.79\%) at $k=8$. Of the explicit candidates, 849,565 remain at $k=8$ and 1,302,676 at $k=24$. The implicit join also avoids storing the fringe's silent endpoint records.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.98\columnwidth]{figures/platform.pdf}
+\caption{Pokec full-pass times. Each segment links one implicit and one pruned explicit process on the same host, CPU, and threshold. Three matched pairs follow one warm-up per engine. Markers show every formal trial, with CSV output disabled.}
+\Description{Twelve horizontal line segments compare complete solver passes on the two hosts. Every implicit endpoint lies to the left of its paired pruned explicit endpoint.}
+\label{fig:platform}
+\end{figure}
+
+\paragraph{Two independent builds.}
+In a separate paired cohort, Figure~\ref{fig:platform} pairs the two layouts on an EPYC 9V74 (Linux/GCC 14.2) and a Core i7-14700HX (Windows 11/MinGW-w64 GCC 16.2). All twelve paired full passes favor implicit storage. At $k=8$ its Linux and Windows medians are 1.888 and 1.697\,s at peaks of 1.131\,GiB RSS and 1.128\,GiB working set, respectively. Pruned explicit takes 2.259 and 1.994\,s. Summing the profile and query stage medians gives pruned-to-implicit ratios of $2.182$ and $2.782$ on Linux at $k=8,24$, versus $1.735$ and $2.341$ on Windows. Four Windows exports match Linux byte for byte after newline normalization across both layouts, both thresholds, and all 2,751,112 rows. All 20 Windows summaries match the logical counters and answer fingerprints.
+
+\input{residual_results}
+
+\subsection{Checks against independent answers}
+
+On all 1,253 nonisomorphic simple graphs of up to seven vertices in the Graph Atlas~\cite{atlas}, an oracle finds the greatest feasible core by enumerating induced subsets. Across 7,225 graph--threshold settings it checks 361,344 original edge-pair cases, including 157,886 inside the initial core. All 19,144 vertex triples agree. Independent synchronous peeling assigns 15,682 of the 43,167 hidden incidences to initial deficiency and 27,485 to later rounds, and verifies the restricted-bank formula on all 2,141 proper subbanks of three selected graphs. Synchronous deletion checks 268,541 pair observations in 15,993 Atlas graph, threshold, and bank settings.
+
+For each query on a public graph, we threshold core numbers maintained from the original input by Guo and Sekerinski's engine~\cite{guo}. On Amazon 5, AstroPh 10, DBLP and Wiki-Talk (both checked at $k=8$), and YouTube 8, 459 singleton deletions and 246 ordered two-deletion replays agree on all 381,054,727 vertex--query memberships.

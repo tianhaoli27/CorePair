@@ -1,0 +1,21 @@
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{figures/capacity_phases.pdf}
+\caption{Capacity runs on one logical CPU. Each bar is a fresh process. Trials 1--3 appear top to bottom per graph. The four intervals sum to the solver's full-pass time before rounding.}
+\Description{Across three LiveJournal and three Orkut runs, the read and CSR construction and core extraction intervals occupy most of the elapsed time.}
+\label{fig:capacity}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/spectrum}
+\caption{Five thresholds per real graph. Deep and active fractions use
+the current core edge count. Panel c divides CSR entries inspected for
+silent-post reconstruction by the $2M$ directed entries. Panels d and e
+show three-process medians. Panel f divides propagated incidences by all
+hidden incidences and leaves a gap when that denominator is zero.
+Panels b and c are linear to 0.5\% and logarithmic above it. Panels d and e use log scales.}
+\Description{Six panels compare deep and active edges, CSR probes,
+kernel time, peak resident memory, and hidden-loss propagation as the
+threshold increases to each graph's maximum coreness.}
+\label{fig:spectrum}
+\end{figure*}

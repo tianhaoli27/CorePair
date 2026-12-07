@@ -1,4 +1,4 @@
-"""Figure 4: measured cumulative latencies for three exact plans."""
+"""Figure 7 shows measured cumulative latencies for three exact plans."""
 import argparse, csv
 from pathlib import Path
 import matplotlib

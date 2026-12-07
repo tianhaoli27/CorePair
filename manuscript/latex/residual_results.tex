@@ -1,0 +1,25 @@
+\subsection{Choosing between conditional and boundary joins}
+\label{sec:residual}
+
+\begin{table}[t]
+\centering
+\caption{Full-bank plans on six paired runs per core. A uses guarded residual classes and B joins original boundaries. Ratios compare median full process time and peak RSS (A/B).}
+\label{tab:residual}
+
+\begin{tabular}{@{}lrrrr@{}}\toprule
+ & \multicolumn{2}{c}{Profile + query (ms)} & & \\
+Graph, $k$ & A & B & Full-pass A/B & RSS A/B \\\midrule
+Amazon, 5 & 36.7 & 86.8 & 0.62 & 0.98 \\
+AstroPh, 10 & 1.08 & 1.53 & 0.95 & 1.01 \\
+DBLP, 10 & 3.47 & 8.80 & 0.81 & 1.00 \\
+YouTube, 8 & 16.9 & 27.2 & 0.90 & 1.00 \\
+Wiki-Talk, 10 & 7.28 & 9.37 & 1.04 & 1.00 \\
+Pokec, 8 & 528.6 & 501.4 & 1.05 & 1.03 \\
+Pokec, 24 & 248.2 & 598.3 & 0.82 & 1.01 \\
+\bottomrule
+\end{tabular}
+\end{table}
+Plan A has the lower full-bank median kernel time on six of seven core configurations, by up to $2.54\times$ (DBLP) (Table~\ref{tab:residual}). On Pokec 24 it uses 5,975 residual classes for 144,385 nonstar keys. Restricted banks leave few corrections to amortize that setup. At $m=8{,}192$ and $65{,}536$, respectively, median A/B kernel times on Pokec 8 are 85.20/64.34\,ms ($1.32\times$) and 215.47/120.50\,ms ($1.79\times$). On Pokec 24 they are 31.77/23.49\,ms ($1.35\times$) and 67.91/49.80\,ms ($1.36\times$).
+
+\paragraph{Ablating the certificate guard.}
+With coarse shared-row reuse, Wiki-Talk takes 143.53\,ms for profile plus query against 8.64\,ms for the paired boundary join ($16.61\times$), a gap of $57.17\times$ on the query phase alone. YouTube takes 181.83 versus 31.37\,ms ($5.80\times$). Adding the scalar length guard reduces the respective residual kernels to 7.28 and 16.94\,ms, gains of $19.7\times$ and $10.7\times$ relative to coarse reuse. On Wiki-Talk the admitted classes fall from 994,139 to 178. The boundary times in this ablation come from the coarse run's own matched pairs. All seven full-bank ledgers match the reference SHA-256 checksums.

@@ -4,10 +4,10 @@ The four fixtures in `fixtures.json` exercise the boundary cases in the C++ expo
 
 | Path | Independent check |
 | --- | --- |
-| Point lookup | All 34 raw unordered pairs agree on the complete sorted list of original vertex IDs. Four same-edge requests and four out-of-range requests are rejected. Four partial binary export attempts are rejected by the full-bank materializer. |
+| Point lookup | All 34 raw unordered pairs agree on the complete sorted list of canonical vertex IDs. Four same-edge requests and four out-of-range requests are rejected. Four partial binary export attempts are rejected by the full-bank materializer. |
 | Residual coronas | The complete, common-boundary and length-filtered implementations agree on all 96 vertex rows across full and half banks. In the four-vertex diamond, one residual corona mixes an originally silent edge and an originally active group with different excess lists. |
 | Weighted reuse | Six profiles per graph cover unit weights, scaled inverse-degree weights, seeded skew, an empty bank, a half bank and half-bank skew. Independent reconstruction and direct weighted solving agree with the subset oracle on 192 vertex rows. |
-| IDs and group membership | A four-cycle has gaps in its original vertex IDs and a silent center at both ends of each edge. A triangle exposes two distinct failures in the same active group. Two triangles sharing a vertex expose a positive active–active correction. |
+| IDs and group membership | A four-cycle has gaps in the canonical vertex IDs retained by its core and a silent center at both ends of each edge. A triangle exposes two distinct failures in the same active group. Two triangles sharing a vertex expose a positive active–active correction. |
 
 From the repository root, `sh scripts/check_quick.sh` builds and runs these fixtures. The following command repeats just the four-fixture checker after a default quick run and compares its receipt with `review/fixtures.json`. The C++ enumerator used by the test is compiled from `review/enumerate_point.cpp` and the same `factors/index.hpp` as the point benchmark.
 

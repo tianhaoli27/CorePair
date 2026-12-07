@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\caption{For a fixed bank and budget, All and Hidden give network-wide rescues (\% of original exits) over all and single-immune vertices. Figure~\ref{fig:utility}(b) counts rescues on pins. The highest-degree pins shown already survive every pair, yielding 0 rescues. Prop.~\ref{th:interior} guarantees survival in $\mathcal C_{k+2}$, which is empty on Amazon~5.}
+\label{tab:objectives}
+\begin{tabular}{@{}l rr rr rr@{}}
+\toprule
+& \multicolumn{2}{c}{Amazon 5, 1\%} & \multicolumn{2}{c}{Pokec 24, 1\%} & \multicolumn{2}{c}{Pokec 24, 5\%}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Policy & All & Hidden & All & Hidden & All & Hidden\\
+\midrule
+First-order $a$ & 9.73 & 9.63 & 65.37 & 64.41 & 99.99995 & 80.64\\
+Highest degree & 0 & 0 & 0 & 0 & 0 & 0\\
+Lowest degree & 4.61 & 6.90 & 47.76 & 50.74 & 99.99998 & 91.04\\
+Degree-$(k{+}1)$ screen & 0.000253 & 8.57 & 0.000177 & 33.31 & 3.41 & 92.27\\
+Excess $b$ & 4.02 & 16.57 & 38.46 & 73.56 & 71.12 & 100\\
+Hidden mass $h$ & 0.00161 & 31.39 & 0.000450 & 84.23 & 3.27 & 100\\
+Propagated $c$ & 0.00161 & 31.35 & 0.000450 & 84.23 & 4.56 & 87.87\\
+\bottomrule
+\end{tabular}
+\end{table*}

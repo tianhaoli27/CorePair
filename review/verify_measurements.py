@@ -14,7 +14,7 @@ def table(p):
 def main():
     lock=data('provenance/build.json')
     for path,digest in lock['sources'].items():
-        source = 'provenance/build-v14.sh' if path == 'build.sh' else path
+        source = 'provenance/build-measured.sh' if path == 'build.sh' else path
         if sha(ROOT/source)!=digest:raise ValueError(source)
     bins=lock['binaries']
     for name,digest in bins.items():

@@ -2,11 +2,13 @@
 
 **CorePair: Factorized Query Processing for Exact Second-Order Graph Core Resilience**
 
-Tianhao Li, Menglu Sun, and Yue Zhao · Wenzhou-Kean University
+Tianhao Li, Menglu Sun, Farhan Ullah, and Yue Zhao
 
-Research artifact accompanying the V14 submission manuscript.
+Tianhao Li, Menglu Sun, and Yue Zhao are at Wenzhou-Kean University, Wenzhou, China. Farhan Ullah is at Prince Mohammad Bin Fahd University, Khobar, Saudi Arabia.
 
-CorePair answers exact queries about two edge failures on the same immutable graph snapshot. Given a simple undirected graph, a core threshold *k*, and two distinct eligible edges in the original *k*-core, a point query returns the original vertex IDs that leave the core after the two deletions. Aggregate queries count departures over an eligible edge bank and support per-edge weights and caller-supplied bank bitmaps.
+CorePair answers exact queries about two edge failures on the same immutable graph snapshot. Given a simple undirected graph, a core threshold *k*, and two distinct eligible edges in the original *k*-core, a point query returns the sorted canonical IDs of the vertices that leave the core after both deletions. The input dictionary `graph.ids.u32` maps each canonical vertex ID to its source label. Aggregate queries count departures over an eligible edge bank and support per-edge weights and caller-supplied bank bitmaps.
+
+The manuscript, LaTeX sources and figures are included. The reproducibility guide maps the eight figures and eight tables to their measurements and scripts. [Manuscript PDF](manuscript/CorePair.pdf) · [LaTeX source](manuscript/latex/) · [Exhibit guide](REPRODUCIBILITY.md#paper-exhibits)
 
 ## System architecture
 
@@ -63,7 +65,7 @@ PAIRCORE_FACTORS="$work/index" .work/quick/bin/build_factors "$work/graph.u32" 2
 .work/quick/bin/point enumerate "$work/index"
 ```
 
-Each row begins with two zero-based core-edge IDs, followed by the sorted IDs of the departing vertices. All six rows in the example end in `0,1,2,3`. The `enumerate` command is bounded to small fixtures.
+Each row begins with two zero-based core-edge IDs, followed by the sorted canonical vertex IDs of the departing vertices. All six rows in the example end in `0,1,2,3`. The `enumerate` command is bounded to small fixtures.
 
 The [GitHub Actions workflow](.github/workflows/quick-check.yml) calls the same offline check on Linux. The quick check uses the Python standard library.
 
@@ -86,7 +88,9 @@ TMPDIR="$PWD/.work/verify-tmp" python3 -B verify_pvldb_evidence.py --json .work/
 
 To inspect the checkout without a build, run `sha256sum --strict -c SHA256SUMS` from the repository root.
 
-Use [REPRODUCIBILITY.md](REPRODUCIBILITY.md) to locate each figure and table, render exhibits from archived measurements, and repeat the timing runs in a separate scratch tree. [APPENDIX_REPRODUCIBILITY.md](APPENDIX_REPRODUCIBILITY.md) describes the timed regions, binary provenance, and index format.
+The [reproducibility guide](REPRODUCIBILITY.md) maps all eight figures and eight tables to the recorded runs. Point lookups appear in Table 5, mixed sessions in Figure 7 and Table 6, and bank slices in Table 7. The guide gives commands for rendering the exhibits and repeating the timing runs in a separate scratch tree. [APPENDIX_REPRODUCIBILITY.md](APPENDIX_REPRODUCIBILITY.md) describes the timed regions, binary provenance, and index format.
+
+The seven-core protection comparison includes the 5% AstroPh tie-break re-solve. A separate single-CPU pilot records the Guo–Sekerinski and CorePair answers and timings for 52 ordered requests. [Protection comparison](REPRODUCIBILITY.md#tie-breaking-at-the-5-pin-budget) · [External point queries](point_lookup/README.md)
 
 ## Datasets
 
@@ -105,10 +109,14 @@ See [dataset acquisition and sizes](REPRODUCIBILITY.md#datasets) for all inputs,
 | `factors/`, `mixed/`, `weights/` | Factor index, physical query plans, workload drivers, and recorded results |
 | `residual/`, `spectrum/`, `protection/` | Residual baselines, threshold sweeps, protection experiments, and verification |
 | `stress/`, `paper/` | Frozen solver sources and exhibit renderers |
+| `manuscript/` | Paper, rebuildable LaTeX sources and eight vector figures |
+| `point_lookup/` | External point-query driver, fixed trace, paired timings and answer checks |
 | `inputs/`, `scripts/`, `review/` | Dataset preparation and correctness checks |
 | `bin/`, `provenance/` | Measured executables, hashes, and environment receipts |
 | `history/` | Predecessor census, capacity, stress, and Linux/Windows evidence |
 
+The historical archives are dependencies of dataset normalization and the full offline verifier. Their raw measurements, solver sources, binaries and per-vertex exports are retained. Superseded implementation copies, research proposals and unrelated candidate studies are omitted. See [historical evidence](history/README.md).
+
 ## Citation
 
-Cite Tianhao Li, Menglu Sun, and Yue Zhao, *CorePair: Factorized Query Processing for Exact Second-Order Graph Core Resilience*. Include the [repository URL](https://github.com/tianhaoli27/CorePair) and the Git commit you used. Citation metadata is available in [CITATION.cff](CITATION.cff).
+Cite Tianhao Li, Menglu Sun, Farhan Ullah, and Yue Zhao, *CorePair: Factorized Query Processing for Exact Second-Order Graph Core Resilience*. Include the [repository URL](https://github.com/tianhaoli27/CorePair) and the Git commit you used. Citation metadata is available in [CITATION.cff](CITATION.cff).

@@ -19,7 +19,7 @@ from zipfile import ZipFile
 CASES = (('amazon',5),('astro',10),('dblp',10),('youtube',8),('wiki',10),('pokec',8),('pokec',24))
 POLICIES = ('a','degree_high','degree_low','screen','b','hidden_b','hidden_prop')
 BUDGETS = (1,5)
-FROZEN = 'eb18944cac450a241fc0cfa8b1714b6c5a725048f0b9cba75ddee49198dae88d'
+FROZEN = '33633c38de2f6745b1deaa6e5238d11a3354a37965b6c6171901d711313d2bce'
 DO = ('vertices','immune_vertices','total_loss','hidden_loss','extra_loss')
 COUNTERS = ('k','vertices','edges','core_v','core_e','bank','total_pairs','base','extra','total','single_loss','a0_bpos_mass','answer_fingerprint')
 

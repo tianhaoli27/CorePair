@@ -1,0 +1,42 @@
+\section{Single-machine capacity across core thresholds}
+\label{sec:capacity}
+\input{capacity}
+We measure the cost of the join within a full pass at $k=8$ on two larger SNAP networks~\cite{communities}, LiveJournal (34,681,189 undirected edges) and Orkut (117,185,083). An external sort canonicalizes endpoints. Three fresh processes on one CPU run from input through ledger finalization. A separate export verifies the counts (Table~\ref{tab:capacity}).
+
+\begin{table}[t]
+\centering
+\caption{Larger inputs. All loss counts use every pair of distinct edges in the starting 8-core. Full-pass time, profile plus query, and peak RSS are medians of three fresh processes.}
+\label{tab:capacity}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & LiveJournal & Orkut \\
+\midrule
+Input vertices & 3,997,962 & 3,072,441\\
+Input edges & 34,681,189 & 117,185,083\\
+Core vertices & 1,553,753 & 2,767,105\\
+Eligible core edges & 27,800,192 & 116,065,583\\
+Pair space ($10^{12}$) & 386.43 & 6,735.61\\
+Interacting pairs & 5,143,128 & 1,479,233\\
+Excess incidences & 8,051,016 & 1,571,276\\
+Hidden vertices & 88,903 & 37,472\\
+Immediate hidden exits & 3,101,508 & 1,346,328\\
+Propagated hidden exits & 3,083,079 & 150,626\\
+\midrule
+Logical postings & 54,791,783 & 231,827,567\\
+Stored active postings & 729,073 & 297,397\\
+CSR reconstruction probes & 811,913 & 337,578\\
+Full pass (s) & 4.629 & 12.547\\
+Profile + query (s) & 1.141 & 0.947\\
+Peak RSS (GiB) & 1.701 & 5.867\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Posting and reconstruction cost.} Of Orkut's 6,735,609,720,532,153 eligible pairs, 1,479,233 cause excess loss. The join stores one active posting per 780 logical records and reconstructs silent neighbors in 337,578 of 232,131,166 directed entries. With 4.17 times as many core edges as LiveJournal, Orkut produces fewer postings and finishes the kernel sooner. The median external wall time is 12.702\,s. Logical counters and answer fingerprints agree in all four runs, including the export.
+
+\paragraph{When every input edge is eligible.}
+An edge outside the initial $k$-core can remove none of its members and cannot interact with a core edge. Thus an edge bank expanded from $E(H)$ to $E(G)$ adds $(|E(G)|-|E(H)|)a_v$ to the total exposure $N_v$ for each original core vertex. It leaves all excess, hidden, and propagated incidences unchanged. The expanded Orkut bank covers precisely 6,866,171,780,265,903 pairs. The all-vertex exit count rises from 37,080,400,305,673 to 37,438,055,926,673. For LiveJournal the totals are 31,100,491,081,941 and 38,798,365,640,796.
+
+On Orkut and LiveJournal, single-immune vertices account for 95.27\% and 76.82\% of excess incidences. Of their hidden incidences, 10.06\% and 49.85\% propagate from a neighbor, respectively.
+
+Orkut's 8-core retains over 99\% of its edges, so building the input and induced CSRs moves comparable volumes and dominates the full pass (Figure~\ref{fig:capacity}).

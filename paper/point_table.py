@@ -1,4 +1,4 @@
-"""Render Table 4 from the build, open, and positive active--active medians."""
+"""Render Table 5 from the build, open, and positive active--active medians."""
 import argparse
 import csv
 from pathlib import Path

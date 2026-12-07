@@ -135,7 +135,9 @@ def check_all(history,replay_history):
             ('weighted and restricted banks','weights/verify_weights.py',[]),
             ('residual and Atlas','residual/verify_residual.py',['--replay-oracle']),
             ('real graph thresholds','spectrum/verify_spectrum.py',['--history',history]),
-            ('global protection','protection/verify_protection.py',['--prior-artifact',old])]
+            ('global protection','protection/verify_protection.py',['--prior-artifact',old]),
+            ('protection policy scope','protection/policy_scope.py',['--check','--frozen',history/FROZEN]),
+            ('external point-query trace and timings','point_lookup/verify.py',['--frozen',history/FROZEN])]
         for label,script,args in steps:
             print('Checking '+label,flush=True)
             py(ROOT/script,*args)

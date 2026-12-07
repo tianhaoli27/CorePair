@@ -1,0 +1,42 @@
+{
+  "graph": "AstroPh",
+  "k": 10,
+  "core_vertices": 8177,
+  "core_edges": 158774,
+  "trace_rows": 52,
+  "distinct_unordered_pairs": 49,
+  "untimed_warmup_passes": 1,
+  "recorded_passes": 6,
+  "observations_per_route": 312,
+  "matched_both_routes_and_archived_sorted_answers": 312,
+  "cpu_affinity": [
+    0
+  ],
+  "OMP_NUM_THREADS": 1,
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "kernel": "Linux 6.18.64",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "clock": "std::chrono::steady_clock",
+  "compiler_flags": "-std=gnu++20 -O3 -DNDEBUG -fopenmp -fpermissive -ffunction-sections -fdata-sections -Wno-deprecated-declarations -Wl,--gc-sections -lcrypto",
+  "nearest_rank_ns": {
+    "decode_ns": {
+      "p50": 1101,
+      "p99": 28750
+    },
+    "maintenance_and_projection_ns": {
+      "p50": 9477,
+      "p99": 85567
+    }
+  },
+  "canonical_astro_graph_sha256": "bb91653b40056b87c7f859a911e0f506109a0b1812e2b7df79caaf41447ee438",
+  "corepair_index_edges_sha256": "88dfc6a578740da08f5ffc17c6d5a123e82ebcf18a24dc7d0a8949cdf2c16556",
+  "corepair_index_nodes_sha256": "0fefa6b52cb12474eea4ed850e0151e3c1bed8b0cd3c451ff17ba931356a35a3",
+  "source_queries_csv_sha256": "78ea759c5e5fda903aaa6c5e9a0687590f08931c53ed53512f9a63d4dabfbd11",
+  "paired_trace_sha256": "84860b848d02f6ff1f5dd643605cfe5294891fcbf3a5514d9e56c061b1426751",
+  "observations_sha256": "603458b8d7b2604175f242655f0684285669c0d1a0bb8cd95191f3e405b301ad",
+  "driver_sha256": "62a71d4efc8a8dbdfd29093779b7ca25785c54cded80cf19e5926c516c81cc59",
+  "upstream_sequential_unit_sha256": "408569d459406467b264c963867d2aba72e13c7604d075f742bf1848fa95b872",
+  "upstream_gadget_unit_sha256": "409277816877dfaf8adb8a7e183a8e2296e471e6f44aec41e51ad4f6d27cd8f1",
+  "corepair_commit": "596d7dd9fac5f512bdf1cbf8c585815182069528",
+  "external_commit": "cd488d838ddc31474242d0e3006aaaed08bbd57a"
+}
