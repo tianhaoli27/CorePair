@@ -1,17 +1,19 @@
-# Local builds, normalization, replay logs and virtual environments.
+# Local builds and experiment data
 /.work/
+/recursive/work/
 /.release/
 /dist/
 /build/
-/manuscript/
+/bin/exporter/
 /replay/
 /graphs/
 /sources/
 /index/
-/.venv/
-/.venv-*/
-/bin/exporter/
+/manuscript/
 *.u32
+*.partial
+
+# Compiler and profiling output
 *.o
 *.obj
 *.a
@@ -19,20 +21,23 @@
 *.dylib
 *.dll
 *.exe
+*.profraw
+*.gcda
+*.gcno
+
+# Python environments and caches
+/.venv/
+/.venv-*/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
 .cache/
+
+# Editors and local settings
 *.tmp
-*.profraw
-*.gcda
-*.gcno
-*.partial
 *.swp
 *~
-
-# Local tools and credentials.
 .DS_Store
 __MACOSX/
 ._*
