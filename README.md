@@ -1,26 +1,34 @@
 # CorePair
 
-[Technical and Reproducibility Notes (PDF)](docs/technical_notes.pdf) · [All figures and tables](EXHIBITS.md) · [Page index and PDF digests](checks/publication.json) · [Reproduction guide](REPRODUCIBILITY.md) · [Claim ledger](checks/claim-evidence.csv) · [Record index](provenance/record-identities.tsv) · [Input notices](THIRD_PARTY.md)
-
 **CorePair: Factorizing Pair Supports for Second-Order Deletion Queries**
 
 Tianhao Li, Menglu Sun, Qiutong Lyu, Bo Wu, Farhan Ullah and Yue Zhao
 
-CorePair answers exact two-deletion queries on a fixed graph. It inverts the support lost after each single deletion and identifies disjoint pair supports before joint evaluation. The same virtual relation serves weighted counts, restricted edge banks and sorted point explanations. The artifact also tests when singleton outcomes permit sharing in conjunctive recursive views.
+[Technical notes (PDF)](docs/technical_notes.pdf) · [Reproduction guide](REPRODUCIBILITY.md) · [Figures and tables](EXHIBITS.md) · [Experiments](experiments/README.md)
 
-## What the support tells us
+When two edges are deleted from a graph, which vertices or edges disappear only because the deletions occur together? CorePair uses the effects of each single deletion to identify pairs that need joint evaluation. The same index supports weighted counts, queries over a subset of edges and explanations for individual pairs.
 
-* **Discover.** On the DBLP 5-truss, seven of 2,096,128 pairs interact. Every positive key is distinct. [Triangle counts](experiments/truss/inventory.csv) and [matched rollback](experiments/truss/contrasts.csv) separate discovery from merging.
-* **Factorize.** On AstroPh 50 a cut engine transfers silent stars and reaches 44 keys. [The controlled implementations](experiments/cut/summary.csv) cover 48 triplets.
-* **Generalize.** Distinct lost triangle IDs determine deficits even when witnesses overlap. See [Table 8](EXHIBITS.md#t8).
-* **Certify.** The two-position condition concerns concrete row obligations per input block. The [verifier](experiments/equiv/verify.cpp) tests agreement under further deletions. For directed Pokec use the [paired executable](experiments/gate/pokec_cost/comparison.csv) for BIT versus no dictionary.
-* **Persist.** The compact [writer](directory/idx/sink.hpp) emits effective records directly. Compare [full session times](directory/results/paired.csv) and [resident GS requests](experiments/gs/results/summary.json) separately.
+## A small example
 
-The article has twelve pages of main text and two pages of references. It gives the query, its correctness arguments and the comparisons behind the execution plans. The [technical notes](docs/technical_notes.pdf) collect full measurements, calculation procedures and further derivations, including the complexity of finding a shortest distinguishing context on page 4. The [experiment guide](experiments/README.md) maps the comparisons to their implementations. Use [the publication map](checks/publication.json) for current page numbers and file digests and [the measurement table](checks/current.csv) for the recomputed values.
+Run this command from the repository root with Python 3. It reads the [DBLP truss results](experiments/truss/inventory.csv) without downloading the graph or compiling the solver.
 
-## Start here
+```bash
+python3 - <<'PY'
+import csv
+from math import comb
 
-Use little-endian x86-64 Linux, Bash, Python 3.12, GCC with C++20, OpenSSL 3 development headers, coreutils, gzip, unzip and util-linux. Install the [Python dependencies](REPRODUCIBILITY.md#environment) before disconnecting the host. Run from the checkout root. Use a fresh temporary directory outside the checkout for every build.
+with open("experiments/truss/inventory.csv") as f:
+    row = next(r for r in csv.DictReader(f)
+               if r["graph"] == "dblp" and r["k"] == "5" and r["bank"] == "2048")
+print(f"{comb(int(row['bank']), 2):,} edge pairs, {row['Q']} interacting pairs")
+PY
+```
+
+Expected output is `2,096,128 edge pairs, 7 interacting pairs`. For each of those seven pairs, deleting both edges removes at least one edge from the 5-truss that would survive either deletion alone. [Table 8](EXHIBITS.md#t8) compares the work needed to find these pairs with the cost of [rolling back each trial](experiments/truss/contrasts.csv).
+
+## Reproduce the experiments
+
+Use Linux on x86-64 with Python 3.12, GCC with C++20 support, OpenSSL 3 and zlib development headers. Follow the [environment setup](REPRODUCIBILITY.md#environment) to install the remaining dependencies. Run the checks below from the repository root. They use local inputs and write temporary files outside the checkout.
 
 ```bash
 sha256sum --strict --quiet -c SHA256SUMS
@@ -31,21 +39,19 @@ bash offline.sh examples
 bash offline.sh archives
 ```
 
-| Level | What the command establishes | What to inspect |
-| --- | --- | --- |
-| 1 · Integrity | `integrity` checks payloads, nested manifests, raw logs, cohorts, table cells and evidence links. | [Input mappings](checks/raw-sources.tsv), [table cells](checks/table-source-checks.tsv) and [rendering](REPRODUCIBILITY.md#rendering) |
-| 2 · Correctness | `correctness` builds fresh solvers and runs the independent oracles. `archives` rederives the census, capacity, rankings and recorded checks. | [Finite systems, minimal cuts and truss](validation/METHODS.md), [directed views](recursive/README.md) |
-| 3 · Performance | [Fresh campaigns](REPRODUCIBILITY.md#performance) obtain verified graph inputs and launch independent processes in new directories. | [Ordered sampling](sampling/README.md), [controlled comparisons](EXHIBITS.md#f4), [external maintainer](recursive/README.md#external-comparator) |
+| Command | What it checks |
+| --- | --- |
+| `integrity` | File digests, archived inputs, [table values](checks/table-source-checks.tsv) and [links between claims and records](checks/ledger-links.csv) |
+| `measurements` | Tables regenerated from recorded runs, including the [directory timings](directory/results/paired.csv) |
+| `correctness` | Newly compiled solvers against [independent checks](validation/METHODS.md) for small graphs and [recursive views](recursive/README.md) |
+| `examples` | Block propagation, substitution, both directory writers and weighted queries over 1,512 ledgers |
+| `archives` | Census counts, rankings, protection choices and capacity estimates from the [archived measurements](history/README.md) |
 
-`bash offline.sh all` combines the two levels, `integrity` and `correctness`. The larger archive and publication checks have separate entry points. Matching hashes confirm that the files agree with the recorded digests. Only a fresh campaign measures performance on the reader's host.
-
-The measurements command reads the process records and regenerates the tables for the technical notes. The examples command rebuilds the block propagator, the substitution verifier and the two directory writers. It also runs the independent weighted Plan A implementation against 1,512 ledgers. Both commands use local inputs.
+`bash offline.sh all` runs only `integrity` and `correctness`. To measure performance on your machine, follow the [benchmark instructions](REPRODUCIBILITY.md#performance). The [timing protocol](REPRODUCIBILITY.md#measurement-setup) defines which operations each measurement includes.
 
 ## Check the documents
 
-The repository includes the technical notes and the sources for the figures and tables. The article PDF and its LaTeX archive are distributed separately. Verification uses SHA-256 and accepts any local filename.
-
-Run `python3 -B scripts/verify_publication.py` to verify the local notes and every exhibit location. Supply the article PDF as the last argument to check its digest too. The [rendering instructions](REPRODUCIBILITY.md#rendering) rebuild the notes from [their TeX sources](docs/tex/technical_notes.tex), the measured tables and the vector figures. The [storage and timing protocol](REPRODUCIBILITY.md#measurement-setup) explains what each clock includes.
+Run `python3 -B scripts/verify_publication.py` to check the technical notes and the [page index](checks/publication.json). The article PDF and LaTeX archive are distributed separately. If you have both, run `python3 -B scripts/verify_publication.py ARTICLE.pdf --sources SOURCE.zip` with their local paths. The [rendering instructions](REPRODUCIBILITY.md#rendering) explain how to rebuild the notes from the [TeX sources](docs/tex/technical_notes.tex), tables and figures.
 
 ## Find a result
 
@@ -60,7 +66,7 @@ Run `python3 -B scripts/verify_publication.py` to verify the local notes and eve
 | How much work does the truss boundary remove? | [Table 8](EXHIBITS.md#t8) | [Triangle losses](experiments/truss/inventory.csv) and [rollback counts](experiments/truss/costs.csv) |
 | When is sharing safe in a recursive view? | [Fig. 8](EXHIBITS.md#f8), [Fig. 9](EXHIBITS.md#f9), [Table 9](EXHIBITS.md#t9) | [Counterexamples](validation/counterexamples/fixtures.json) |
 
-The [machine-readable exhibit index](checks/exhibits.csv) records commands, expected files, platforms and clock definitions. Join the ledger to [local paths](checks/ledger-links.csv) on `id`. The [source map](checks/README.md) explains manuscript references, shared files and exclusions.
+The [exhibit index](checks/exhibits.csv) lists commands and expected files for each figure and table. Match the `id` column in the [claim ledger](checks/claim-evidence.csv) to the same column in the [file index](checks/ledger-links.csv) to locate the supporting records. See the [source map](checks/README.md) for shared inputs and the [record index](provenance/record-identities.tsv) for file digests.
 
 ## Reuse
 
