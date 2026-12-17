@@ -10,6 +10,16 @@
     "weighted_file": "f862318931f8b80005b66cb85b044377830043c0367e4893984f9f6a8a66e880",
     "weighted_rca": "dba49141f6ee720da7cf7a8fe7c0e4e07607b47e6ab03f58e5ba02b3168ec250"
   },
+  "distributed_binaries": {
+    "build_factors": "46b221801cd487ba89c2ea19d4a32b3ee2bf288821f3fcdd6e0fe5a7c3883f3e",
+    "clock_control": "d4ff5081351392c72dbfbb11f0d80332d0b808b2723aef7a8dc0478431b29303",
+    "implicit": "5772ad9f069da6892a6caa0016c534faa18f059a8e2971e0d7dca9c4e9a41759",
+    "point": "9dba1f2256d3756557d0b095b815d912c296d351665a73e64afc14a1a176951f",
+    "session": "c7ca7cc6d704f6dfd7db96d88f6112f426417c5206131d43a32d10c977c01711",
+    "weighted": "629db5fe17dbbf1e5351e79141e7465882610aff7c8320219516c113b580e133",
+    "weighted_file": "a4c18832671658af0e4566ff6e819499a5923db465e23bd3c8e186fbf34e0cc7",
+    "weighted_rca": "5a7099bf00172395bb92c7c120e52ab21feeb677c201384c97a3f400ef69a8d3"
+  },
   "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
   "flags": [
     "-O3",

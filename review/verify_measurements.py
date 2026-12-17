@@ -11,14 +11,52 @@ def sha(p):
 def data(p):return json.loads((ROOT/p).read_text())
 def table(p):
     with (ROOT/p).open() as f:return list(csv.DictReader(f))
+def measured_message(lock):
+    """Identify the historical wording using the measured header's SHA-256."""
+    name = 'factors/index_metadata.hpp'
+    source = (ROOT / name).read_bytes()
+    template = b'Missing index.meta: attach the %s manifest with factors/bind_v1.py'
+    public = template % b'array'
+    if source.count(public) != 1:
+        raise ValueError('Expected one missing-index diagnostic')
+    # The recorded header used a letter followed by two decimal digits.
+    for number in range(100):
+        message = template % (b'V%02d' % number)
+        candidate = source.replace(public, message)
+        if hashlib.sha256(candidate).hexdigest() == lock['sources'][name]:
+            return message + b'\0'
+    raise ValueError('Cannot reconstruct the measured index header')
+
+
+def verify_binaries(lock):
+    measured = lock['binaries']
+    distributed = lock['distributed_binaries']
+    if len(measured) != 8 or measured.keys() != distributed.keys():
+        raise ValueError('Inconsistent binary inventory')
+    original = measured_message(lock)
+    public = b'Missing index.meta: attach a valid manifest with factors/bind_v1.py\0'
+    readers = {'point', 'session', 'weighted', 'weighted_file', 'weighted_rca'}
+    if len(original) != len(public) or not readers <= measured.keys():
+        raise ValueError('Invalid reader inventory or diagnostic length')
+    for name, digest in measured.items():
+        content = (ROOT / 'bin' / name).read_bytes()
+        if hashlib.sha256(content).hexdigest() != distributed[name]:
+            raise ValueError('Distributed binary mismatch: ' + name)
+        if name in readers:
+            if content.count(public) != 1 or original in content:
+                raise ValueError('Unexpected index diagnostic: ' + name)
+            content = content.replace(public, original)
+        if hashlib.sha256(content).hexdigest() != digest:
+            raise ValueError('Measured binary mismatch: ' + name)
+
+
 def main():
     lock=data('provenance/build.json')
     for path,digest in lock['distributed_sources'].items():
         source = 'provenance/build-measured.sh' if path == 'build.sh' else path
         if sha(ROOT/source)!=digest:raise ValueError(source)
     bins=lock['binaries']
-    for name,digest in bins.items():
-        if sha(ROOT/'bin'/name)!=digest:raise ValueError(name)
+    verify_binaries(lock)
     factors=ROOT/'factors/results'
     b=data('factors/results/build_environment.json');p=data('factors/results/point_environment.json');s=data('mixed/results/environment.json')
     assert b['solver_binary_sha256']==s['writer_binary']==bins['build_factors']
@@ -46,5 +84,5 @@ def main():
         count+=len(old['arrays'])
     sharing=subprocess.check_output([sys.executable,'-B',ROOT/'paper/sharing.py'])
     assert sharing==(factors/'sharing_summary.csv').read_bytes()
-    print('Verified',len(bins),'binary digests,',len(snapshots),'snapshots,',count,'v1 array identities and 150528 three-way point comparisons.')
+    print('Verified',len(bins),'distributed and measured binary pairs,',len(snapshots),'snapshots,',count,'v1 array identities and 150528 three-way point comparisons.')
 if __name__=='__main__':main()
