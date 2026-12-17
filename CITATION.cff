@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this artifact, please cite CorePair and record the Git commit you used."
 title: "CorePair: Factorizing Pair Supports for Second-Order Deletion Queries"
 type: software
+license: MIT
 repository-code: "https://github.com/tianhaoli27/CorePair"
 authors:
   - family-names: Li
