@@ -3,7 +3,7 @@
   "graph_thresholds": 25,
   "distinct_graphs": 5,
   "all_ledger_rows": 7072853,
-  "timed_frozen_processes": 75,
+  "timed_pinned_processes": 75,
   "independent_deep_core_checks": 25,
   "core_histogram_rows": 784,
   "paired_deep_shell_launches": 12,

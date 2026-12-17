@@ -6,7 +6,7 @@
   "stderr": "dblp_k10_nodes.stderr",
   "process": {
     "argv": [
-      "./bin/frozen",
+      "./bin/pinned",
       "./graphs/dblp/graph.u32",
       "10",
       "0",

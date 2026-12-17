@@ -36,7 +36,7 @@ def check_rounds(results):
         must(R['saved_all_on_pins']==R['all_exits'] and R['saved_hidden_on_pins']==R['hidden_exits'],'Each original exit covered by exactly one matching possible pin')
         must(R['saved_all']-R['immediate_all']==R['saved_propagated'] and R['saved_hidden']-R['immediate_hidden']==R['saved_propagated_hidden'],'First-wave attribution')
         must(R['bystander_immediate_rescues']==0,'An immediate bystander was saved')
-    must((atlas['graphs'],atlas['pairs'],atlas['hidden_exits'],atlas['immediate_hidden'],atlas['bystander_immediate_rescues'])==(1253,157886,43167,15682,0),'Atlas frozen count')
+    must((atlas['graphs'],atlas['pairs'],atlas['hidden_exits'],atlas['immediate_hidden'],atlas['bystander_immediate_rescues'])==(1253,157886,43167,15682,0),'Atlas pinned count')
     return atlas
 
 
@@ -51,7 +51,7 @@ def verify(results,prior=None):
                 must(hashlib.sha256(path.read_bytes()).hexdigest()==r[field+'_sha256'], 'Raw source '+str(path))
                 projected_sources+=1
     pops=defaultdict(list); sl=defaultdict(list)
-    for row in read(raw/'frozen_degree_totals.csv'): pops[case(row)].append(row)
+    for row in read(raw/'pinned_degree_totals.csv'): pops[case(row)].append(row)
     for row in read(raw/'selected_degree_totals.csv.gz'): sl[cell(row)].append(row)
     pool=defaultdict(list); saved=defaultdict(dict)
     for r in all_rows:

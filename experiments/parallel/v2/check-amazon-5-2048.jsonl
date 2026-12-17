@@ -1,0 +1,4 @@
+{"gate":"serial_vs_omp","threads":1,"sha256":"da7119a7473b875148e7bf019abe7d093a0e163a90dd5bf975a0de9f083993f5","rows":57499,"core_edges":208384,"bank":2048,"K":51,"Q":57,"B":262,"fnv":8393903093746320105,"mismatches":0}
+{"gate":"serial_vs_omp","threads":2,"sha256":"da7119a7473b875148e7bf019abe7d093a0e163a90dd5bf975a0de9f083993f5","rows":57499,"core_edges":208384,"bank":2048,"K":51,"Q":57,"B":262,"fnv":8393903093746320105,"mismatches":0}
+{"gate":"serial_vs_omp","threads":4,"sha256":"da7119a7473b875148e7bf019abe7d093a0e163a90dd5bf975a0de9f083993f5","rows":57499,"core_edges":208384,"bank":2048,"K":51,"Q":57,"B":262,"fnv":8393903093746320105,"mismatches":0}
+{"gate":"serial_vs_omp","threads":8,"sha256":"da7119a7473b875148e7bf019abe7d093a0e163a90dd5bf975a0de9f083993f5","rows":57499,"core_edges":208384,"bank":2048,"K":51,"Q":57,"B":262,"fnv":8393903093746320105,"mismatches":0}

@@ -1,0 +1,26 @@
+{
+  "residual/pinned/corepair_common.hpp": {
+    "measured": "593b186199543fabd2b7c30ec8305b8e0b63126151fdcdee48f914297800b9df",
+    "distributed": "273083b70b040b9b929f66f8815602990a900a4717946bdd18fdb0ed27df9157"
+  },
+  "residual/pinned/paircore_implicit.cpp": {
+    "measured": "94fb8dec5550f2b72e681aedf39d800f5a89528fbe57785d31eeb4d2bdb9cb1c",
+    "distributed": "94fb8dec5550f2b72e681aedf39d800f5a89528fbe57785d31eeb4d2bdb9cb1c"
+  },
+  "residual/measure.cpp": {
+    "measured": "a05463533eb0c5c002ea73af71632012bf6c343fd693e806a1d0e5ac0b4b8b45",
+    "distributed": "a05463533eb0c5c002ea73af71632012bf6c343fd693e806a1d0e5ac0b4b8b45"
+  },
+  "residual/residual_corona.cpp": {
+    "measured": "9b91175cf3bc0c6bef64b0d5c40e7984fe5ca28a67665e873e1e19a9126bd189",
+    "distributed": "c6e0806636af9f06ac4374830fd3c7bac1134270ae3216b6c56dac7dafa508d2"
+  },
+  "residual/residual_guarded.cpp": {
+    "measured": "1d04936a95e16d79cb6f2c4ee774119e7048e0926f1c1bf67d728f4552a76d48",
+    "distributed": "0e013adb067b14709cbbd194e8541033a9996e6c23c008d195d0ddbc72e1c038"
+  },
+  "point_lookup/point_check.cpp": {
+    "measured": "62a71d4efc8a8dbdfd29093779b7ca25785c54cded80cf19e5926c516c81cc59",
+    "distributed": "75463c8f363a99516a58124fe8c3ef71a4190cfab24cfa5d5d7927165ac3f842"
+  }
+}

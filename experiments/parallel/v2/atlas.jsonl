@@ -1,0 +1,4 @@
+{"graphs":1253,"threads":1,"bank_cases":14450,"pairs":190239,"vertex_counters":76576,"mismatches":0}
+{"graphs":1253,"threads":2,"bank_cases":14450,"pairs":190239,"vertex_counters":76576,"mismatches":0}
+{"graphs":1253,"threads":4,"bank_cases":14450,"pairs":190239,"vertex_counters":76576,"mismatches":0}
+{"graphs":1253,"threads":8,"bank_cases":14450,"pairs":190239,"vertex_counters":76576,"mismatches":0}

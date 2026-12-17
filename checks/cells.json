@@ -1,0 +1,66 @@
+{
+  "tables": {
+    "2": {
+      "rows": 7,
+      "inherited_value_cells": 56,
+      "added_value_cells": 0,
+      "display": 2
+    },
+    "3": {
+      "rows": 7,
+      "inherited_value_cells": 28,
+      "added_value_cells": 0,
+      "display": 3
+    },
+    "4": {
+      "rows": 16,
+      "inherited_value_cells": 32,
+      "added_value_cells": 0,
+      "display": 4
+    },
+    "5": {
+      "rows": 7,
+      "inherited_value_cells": 35,
+      "added_value_cells": 0,
+      "display": 5
+    },
+    "6": {
+      "rows": 7,
+      "inherited_value_cells": 35,
+      "added_value_cells": 0,
+      "display": 6
+    },
+    "S1": {
+      "rows": 6,
+      "inherited_value_cells": 36,
+      "added_value_cells": 0,
+      "display": "S1"
+    },
+    "7": {
+      "rows": 7,
+      "inherited_value_cells": 42,
+      "added_value_cells": 0,
+      "display": 7
+    },
+    "8": {
+      "rows": 4,
+      "inherited_value_cells": 20,
+      "added_value_cells": 0,
+      "display": 8
+    }
+  },
+  "compared_cells": 284,
+  "inherited": 284,
+  "new_arc_counts": 0,
+  "table1_identical_cost_rows": 5,
+  "table1_directory_numbers": [
+    2,
+    1,
+    12,
+    2,
+    3,
+    5
+  ],
+  "unchanged_algorithm_commands": 30,
+  "mismatches": 0
+}

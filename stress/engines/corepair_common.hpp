@@ -1,4 +1,4 @@
-// The following definitions are verbatim from the frozen CorePair R5 serial engine.
+// The following definitions are verbatim from the pinned CorePair SERIAL serial engine.
 #pragma once
 // Exact fixed-k resilience against two independent, distinct edge removals.
 // Edge format: pairs of little-endian uint32 in an undirected simple graph.

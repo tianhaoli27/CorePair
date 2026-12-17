@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering\small
+\caption{Orkut has the larger 8-core but fewer interacting pairs. Costs are medians of three fresh processes on AMD EPYC 9V74. Each bank contains the full core.}
+\label{tab:capacity}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+ & LiveJournal & Orkut \\
+\midrule
+Input vertices & 3,997,962 & 3,072,441\\
+Input edges & 34,681,189 & 117,185,083\\
+Core vertices & 1,553,753 & 2,767,105\\
+Eligible core edges & 27,800,192 & 116,065,583\\
+Pair space ($10^{12}$) & 386.43 & 6,735.61\\
+Interacting pairs & 5,143,128 & 1,479,233\\
+Excess incidences & 8,051,016 & 1,571,276\\
+Hidden vertices & 88,903 & 37,472\\
+Immediate hidden exits & 3,101,508 & 1,346,328\\
+Propagated hidden exits & 3,083,079 & 150,626\\
+\midrule
+Logical postings & 54,791,783 & 231,827,567\\
+Stored active postings & 729,073 & 297,397\\
+CSR reconstruction probes & 811,913 & 337,578\\
+Full pass (s) & 4.629 & 12.547\\
+Profile + query (s) & 1.141 & 0.947\\
+Peak RSS (GiB) & 1.701 & 5.867\\
+\bottomrule
+\end{tabular*}
+\end{table}

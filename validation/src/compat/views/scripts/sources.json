@@ -1,0 +1,91 @@
+{
+  "alpha": {
+    "url": "https://snap.stanford.edu/data/soc-sign-bitcoinalpha.csv.gz",
+    "bytes": 149480,
+    "sha256": "3a178611b9c2f39c9a0dc75936f28557317f1733319b49da4838232b3757cd76",
+    "file": "soc-sign-bitcoinalpha.csv.gz",
+    "derived": {
+      "graph.db": "81c73276f12996b20391a86e0f801c1f84f733d5b3502831b1ae6c48196d5e86",
+      "source-ids.u32": "9e5e059bab89a5e0a2ad936ae67e0bdae7f7efd4e197db9a45c87c006ea5f934",
+      "unit.w": "c8be300117008cd9f354e5599620f3741bcd9a258a38a9022b07719ffb09fa79",
+      "b24.w": "6b8d9b49f0e4bb06ab846ceaf28550fb4914e9d0795f1050b240dcad54bf2b45",
+      "b2048.w": "bb14c73b775a5403602c152ac5d6899cbfaf71d033fc92e4f04c5429ce995b31"
+    }
+  },
+  "otc": {
+    "url": "https://snap.stanford.edu/data/soc-sign-bitcoinotc.csv.gz",
+    "bytes": 397258,
+    "sha256": "6424ac981dad3a019f697fc1b9fcd85c19d8d9f039797758e9ffb6fea100c373",
+    "file": "soc-sign-bitcoinotc.csv.gz",
+    "derived": {
+      "graph.db": "bbe36fd11bb916f41f0aff2d3ab357791f8d81e21d000809522770ab005c5637",
+      "source-ids.u32": "ceedbc7a954535c1a71276fce93a7b5a2a6785e34e73f509ab05af803797928f",
+      "unit.w": "d614028913023800591a707320bfb499647b60d045535186706f9a7b0c7cf278",
+      "b24.w": "341c054a41eff9d2ce3736388ddb8ebe02641275df91c6ebecdb185a840dead9",
+      "b2048.w": "6140da4c28d663cd101b16f1cfd4e6906caf3e705667fd8eced950e610820030"
+    }
+  },
+  "epinions": {
+    "url": "https://snap.stanford.edu/data/soc-sign-epinions.txt.gz",
+    "file": "soc-sign-epinions.txt.gz",
+    "sha256": "214513a32f1375695ceab7d7581e463ebe44daa573492de699b0c5d1cf3dde60",
+    "bytes": 2972840,
+    "derived": {
+      "graph.db": "ae043750805332a1c463ce9adf512d479d3b6b8ee72693157f2aae86637d3728",
+      "source-ids.u32": "db81a392fa3124f66328d5b542412290a7510c85e16e3ad6ff5df7e982d25284",
+      "unit.w": "02860449387e2139fd9a2b9a0d7e5c71f1fd47d0eca2cca39e1411366851dbd5",
+      "b24.w": "ddaf340c80e1e39f63fd33a76fb61560210a66a195c6330b057366d3ef7f7592",
+      "b2048.w": "94bc695f8085fc5eae414b19119dfe03915f2679ca36650899dcc244acd65709"
+    }
+  },
+  "amazon": {
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-amazon.ungraph.txt.gz",
+    "file": "com-amazon.ungraph.txt.gz",
+    "sha256": "bb4b9fcf549c9174049e885e9a0a4057c9724846e7297c4a1ea299b8e92eec34",
+    "derived": {
+      "graph.u32": "1e19010993a57505c49e898ce6d9a58fae3b9cfa8b500daa3d23871b193c8468",
+      "source-ids.u32": "b349a66b2455667cb8b6b8abecee8850f521b73ef876561c858597ec2bb496fa"
+    }
+  },
+  "astro": {
+    "url": "https://snap.stanford.edu/data/ca-AstroPh.txt.gz",
+    "file": "ca-AstroPh.txt.gz",
+    "sha256": "51bf1e2cace269b884481a8502474efa67c0fd01d998ff7f5a154d7d3e527f27",
+    "derived": {
+      "graph.u32": "bb91653b40056b87c7f859a911e0f506109a0b1812e2b7df79caaf41447ee438",
+      "source-ids.u32": "0a215d09d08fd3b6390f6e9e8c3bf48dbfb96082f33680ef6484ecc03e35325d"
+    }
+  },
+  "dblp": {
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-dblp.ungraph.txt.gz",
+    "file": "com-dblp.ungraph.txt.gz",
+    "sha256": "9eb0bd30312ddd04e2624f7c36c0983a2e99b116f0385be5a7fce6d6170f4cb3",
+    "derived": {
+      "graph.u32": "d25ed6a024aedc4010e9e55c4bae1bf34073de38911f17dc7da6395ab4876523",
+      "source-ids.u32": "28f6453ee8c2cb4336e2a1a3f9513b51aaebc7d4a4f75ffb4214f050f7a65b66"
+    }
+  },
+  "grqc": {
+    "url": "https://snap.stanford.edu/data/ca-GrQc.txt.gz",
+    "file": "ca-GrQc.txt.gz",
+    "sha256": "a254442cdf5d684712578b630c2e0d7543518ab154ef2341cabb607572ce7230",
+    "derived": {
+      "graph.u32": "ef58a860fae73d31ac01ddbac1c8fb8f6e1c05554c8db665595811ade5d19a12",
+      "source-ids.u32": "b5ab44c8ccd403652be4b1285f064241776c88bff14cb30ae48d063215a17da0"
+    }
+  },
+  "pokec": {
+    "file": "soc-pokec-relationships.txt.gz",
+    "url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz",
+    "sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14",
+    "derived": {
+      "b153112.w": "a5e04edd626eeddb90cb3d0f9c717f588902a4a4b6500b8355c8c863c90144ed",
+      "b2048.w": "f867a910b8342286eb0bb815b3c9df8616b3b040051fd6fc3273d37e73e28bed",
+      "b24.w": "bea39bd30e8ba50ad4761d035b40f2761563a46a7a51134b4772471459338422",
+      "b32768.w": "ae551d66377202fa27e4efb23e118c00ae806f69aa606ed63b9f0fcab7c24553",
+      "graph.db": "f0cee7b1de150c9e39514af260d105896fd424ebd51fbd2f2089d902e57be165",
+      "source-ids.u32": "a80511024b38ac9d67e878407ed891b29d5db39642292ded347e2ef558f93463",
+      "unit.w": "01a3e3283992c2261875fce008acec05b44154d676dc96f62c09d52212920c49"
+    }
+  }
+}

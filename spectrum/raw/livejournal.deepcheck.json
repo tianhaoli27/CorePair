@@ -22,7 +22,7 @@
   "peak_rss_bytes": 1532092416,
   "user_s": 3.167721,
   "system_s": 1.139967,
-  "verification": "Unchanged frozen induced_core(full,k+2) matches bucket decomposition",
+  "verification": "Unchanged pinned induced_core(full,k+2) matches bucket decomposition",
   "checked_thresholds": [
     10,
     92,

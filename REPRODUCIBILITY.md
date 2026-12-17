@@ -1,81 +1,88 @@
-# CorePair reproducibility guide
+# Reproducing CorePair
 
-Tianhao Li, Menglu Sun, Farhan Ullah, and Yue Zhao
+## Environment
 
-Start with `sh scripts/check_quick.sh` from the repository root. This verifies the public tree against `SHA256SUMS`, rebuilds the engines, and exercises independent point, residual, weighted, and index-identity fixtures. The full verifier command in the [README](README.md#reproduce-the-experiments) also authenticates the nested archive manifests, reconstructs the archived evidence, and checks the complete wide-integer cycle. `--only-new` skips execution of the predecessor's full verifier while keeping the current-artifact checks and historical archive integrity checks.
+Use a Linux x86-64 host with a local, executable temporary filesystem. The reference toolchain uses GCC 14, libstdc++, OpenSSL 3, Bash, GNU coreutils and Python 3.12. Support for C++20, OpenMP and zlib is required for the full build. On a Debian host the corresponding build packages include `g++ libssl-dev zlib1g-dev python3 python3-venv coreutils diffutils gzip unzip util-linux git`. Use a virtual environment outside the checkout.
 
-Use a fresh scratch directory for each timing or rendering run. The archived `*_raw.csv`, gzip streams, and JSON receipts remain the observations of record. Peak RSS, wall clocks, and compiler fingerprints describe the environment in which each run was collected. Output times from a fresh host can differ. Compare input hashes, complete result sets, counters, and per-vertex digests for correctness. Use the original toolchain and workload settings for timing comparisons.
+```bash
+W=$(mktemp -d)
+python3 -m venv "$W/venv"
+. "$W/venv/bin/activate"
+python3 -m pip install -r requirements-artifact.txt
+export PYTHONDONTWRITEBYTECODE=1
+unset PYTHONOPTIMIZE
+```
+
+The artifact environment pins the Python versions exercised for integration. The original `requirements.txt` remains available for the core-only pipeline. The default graph generator uses the standard library. NetworkX is optional for a second Atlas generator. Install the rendering stack only for PDF production. Use a fresh destination for every command that builds binaries or runs a campaign. All commands start at the repository root unless indicated.
 
 ## Verification entry points
 
-Run these commands from the repository root on little-endian Linux. Install the compiler, OpenSSL headers and pinned Python dependencies as described in the [README](README.md#reproduce-the-experiments). GCC/libstdc++ 14.2 matches the recorded bank-selection environment.
-
-| Check | Command | Scope |
+| Command | Scope | Acceptance |
 | --- | --- | --- |
-| Quick correctness | `sh scripts/check_quick.sh` | Authenticate repository files, rebuild the engines and replay the point, residual, weighted and index-identity fixtures. |
-| External point queries | `python3 -B point_lookup/verify.py` | Check 52 archived requests, sorted answers and 312 paired timing observations against the original trace. |
-| Protection-policy scope | `python3 -B protection/policy_scope.py --check` | Reconstruct all 14 core–budget comparisons, the seven-policy frontier and the hidden-score tie comparison. |
-| Complete offline evidence | `python3 -B verify_pvldb_evidence.py` | Authenticate the nested archives and replay all current and historical verification stages, including Atlas checks and the wide-integer cycle. |
+| `bash offline.sh integrity` | Level 1 | Check payload hashes, nested manifests, all ledger IDs and exhibit paths. The [record index](provenance/record-identities.tsv) identifies members with an exclamation mark between archive levels. It hashes gzip files before expansion. Recompute summaries and tables, reject an invalid block or mixed cohort. |
+| `bash offline.sh correctness` | Level 2 | Rebuild the core solvers, check index identity, replay finite systems, minimal cuts, signed graphs, truss, controlled counters and examples. Match the JSON receipts. |
+| `bash offline.sh all` | Levels 1 and 2 | Run the two preceding default gates in order. No graph downloads. |
+| **bash offline.sh measurements** | Comparisons and paired clocks | Check the [measurement sources](experiments/README.md), rebuild the additional tables and compare current values. |
+| **bash offline.sh examples** | Independent finite tests | Recompile the block propagator, verifier and compact writers. Recheck the Plan A ledgers. |
+| `bash offline.sh archives` | Historical data and independent checks | Rederive the original census, rankings, interventions, thresholds, capacity and layout controls. Verify the stored weighted rows and full point sets. |
+| `bash offline.sh extended` | Additional historical stress tests | Execute the full verifier, including the wide weighted cycle and embedded predecessor replay. Reserve several GiB of temporary storage. |
+| `python3 -B scripts/refresh_checksums.py --check` | Git checkout only | Ensure the index covers exactly the payload files named by both manifests. |
 
-For the complete run, place temporary files on a writable disk with several GiB free:
+A zero exit code means the specified checks passed. A nonzero exit terminates the run. Inspect the first failed record, confirm the interpreter, permissions and hash list, then retry in a clean checkout. Keep failing output. Never refresh the expected values to clear a failure. None of these commands establishes a new timing result.
 
-```sh
-mkdir -p .work/verify-tmp
-export TMPDIR="$PWD/.work/verify-tmp"
-sh scripts/check_quick.sh
-python3 -B point_lookup/verify.py
-python3 -B protection/policy_scope.py --check
-python3 -B verify_pvldb_evidence.py
+### Clean builds
+
+```bash
+sh build.sh "$W/core-bin"
+bash scripts/build_additions.sh "$W/extensions"
 ```
 
-The [GitHub Actions workflow](.github/workflows/quick-check.yml) runs the quick check on Linux for pushes and pull requests. The other three commands above can be run separately with the same checkout and dependency environment.
+The first command preserves measured files under `bin/`. The second builds the recursive solvers, controlled drivers, truss and ordered sampler with local sources. It verifies all 19 pinned inputs for the native comparator. The original notice in THIRD_PARTY.md ends just before the additional input section. The local build verifies the distributed source digests, including the notice prefix. The independent Git build verifies the original digests. The root checksums cover the full notice. The external GS implementation has an independent [build procedure](recursive/README.md#external-comparator). The pinned C++ entry points embedded in test programs can produce compiler diagnostics for renamed, unused main functions.
 
-## Paper exhibits
+## Rendering
 
-This guide maps Figures 1–8 and Tables 1–8 to archived measurements, construction rules and regeneration scripts. `prior/` below denotes the unpacked root of `history/CorePair_PVLDB_Artifact.zip`. `cross/` denotes the unpacked root of `history/CorePair_Pokec_CrossPlatform_Data.zip`. Both archives are in the repository. Figure 1 and Table 1 describe the query plans and index layout; the remaining entries identify the empirical inputs and their regeneration commands.
+Install ReportLab, the regular and bold Liberation Sans TTF faces, Poppler tools and pdfLaTeX with the ACM dependencies, Libertine and TikZ. Set `LIBERATION_DIR` if needed. The reference build uses TeX Live 2025. Point `TPL` at the directory containing the two class files from the manuscript, or fetch these files once online using the first command below. The renderer verifies both hashes before use.
 
-| Exhibit | Recorded inputs or construction | Regeneration and validation |
-| --- | --- | --- |
-| Figure 1 and Table 1 | Logical query plan and thirteen factor arrays. The shared array format and identity record are in `factors/index.hpp`, `factors/factor_writer.hpp`, and `factors/index_metadata.hpp`. Concrete sizes and hashes are in `factors/results/*.manifest.json`. | `factors/verify_factors.py` checks the shipped layout and reference hashes. |
-| Figure 2 | Four-vertex, two-round witness in `prior/theory/theory_evidence.json`. | `prior/theory/verify_theory.py` and `prior/theory/plot_motif.py`. |
-| Table 2 | Seven complete banks in `prior/legacy/results/full_census.csv`. Exact ledger sources and hashes are indexed by `prior/legacy/results/input_members.csv` and `matched_exports.csv`. | `prior/legacy/derive_frozen_evidence.py` reconstructs the census and hard-witness counters from the cross-platform archive. |
-| Figure 3 | Matched Pokec k=8 and k=24 Linux/Windows trials in `prior/legacy/results/platform_trials.csv`; the record of rounds and checks is in `cross/audit/paired_timings/results/`. | `prior/legacy/plot_platform.py`. `cross/audit/paired_timings/audit_paired_timings.py` reconstructs the original paired blocks. The four full vertex exports and their static native-build evidence are in `cross/evidence/windows/CorePair_Tier2_Windows_Receipts.zip`. |
-| Table 3 | Six paired guarded residual and frozen implicit jobs per full-bank core in `residual/guarded_results/jobs.jsonl.gz`. Use `variant=guarded` and `requested_bank=0` in `residual/comparisons.csv`. `environment.json` identifies inputs and executables and `nodes.json` records full export hashes. | `residual/run_pairs.py --variant guarded --hash-only` runs new jobs. `residual/verify_residual.py` recomputes the summaries and checks the shipped receipts. `--replay-oracle` adds exhaustive Atlas checks. |
-| Table 5 | Seven configurations, 21 index builds and 21 fresh reader opens in `factors/results/{build_raw,reader_raw}.csv`; 150,528 three-way observations in `*.points.csv.gz`. The table uses the positive active–active stratum. | `factors/build_cases.py`, `factors/point_cases.py`, `factors/summarize.py`, `paper/point_table.py`, and `factors/verify_factors.py`. `clock_control.csv` records timer overhead. |
-| Figure 7 and Table 6 | `mixed/results/*_curve.csv`, `*_mixed.csv`, `*_writers.csv`, and `*_ledgers.csv`. Derived prefixes and session totals are in `prefix_medians.csv` and `session_summary.csv`. | `mixed/run_sessions.py`, `mixed/summarize.py`, `paper/plot_sessions.py`, and `paper/mixed_table.py`. The archived crossover is the first sustained strict crossing. |
-| Table 7 | `mixed/results/*_banks.csv`, `*_bank_timing.csv`, and `*_fresh_b.csv`; summaries in `bank_projection.csv` and the same-bitmap measurement at mixed step six. | `mixed/run_sessions.py`, `mixed/summarize.py`, and `paper/bank_table.py`. The table distinguishes fresh B, resident C, and the resident same-bitmap comparison. |
-| Figure 4 | Controlled layout kernels, CSR visits and rollbacks in `prior/stress/results/`, including retained superseded measurements. | `prior/stress/run_stress.py`, `count_csr.py`, `measure.cpp`, `verify_stress.py`, and `plot_stress.py`. The frozen sources used by the root builds are in `stress/engines/`. |
-| Figure 5 and Table 4 | LiveJournal and Orkut capacity processes and node exports in `prior/scale/raw/`; `capacity_claims.csv` records the exact two-row capacity summary. | `prior/scale/capacity.py`, `scale/verify_scale.py`, and `scale/plot_capacity.py`. The [capacity protocol](#large-network-and-historical-runs) identifies memory and measurement boundaries. |
-| Figure 6 | Five thresholds per network in `spectrum/raw/spectrum.csv`; all 25 cases have process receipts. Nineteen vertex tables are stored directly and six are referenced by `ledger_references.json`. | `spectrum/run_spectrum.py`, `check_deep.py`, `max_shell.py`, `verify_spectrum.py`, and `plot_spectrum.py`. |
-| Figure 8 | Seven top-100 ranking comparisons and endpoint rescues in `prior/utility/results/` and `prior/anchors/results/`. | `prior/utility/query_utility.py`, `utility/plot_utility.py`, `anchors/verify_anchors.py`, and `anchors/plot_rescues.py`. |
-| Table 8 | All-target and hidden-target rescues for 98 whole-network interventions in `protection/results/policy_outcomes.csv`. The manuscript displays Amazon k=5 at 1%, and Pokec k=24 at 1% and 5%. `protection/results/raw/` links solver counters, vertex selections and deltas to primary records. | `prior/anchors/anchor_replay.py` produces the underlying physical solves. `protection/global_protection.py rebuild`, `protection/verify_protection.py`, and `paper/protection_table.py` reconstruct and check the table. |
-
-## Render from archived measurements
-
-Activate the environment described in the [README](README.md#reproduce-the-experiments). From the repository root:
-
-```sh
-out=$(mktemp -d)
-unzip -q history/CorePair_PVLDB_Artifact.zip -d "$out"
-prior="$out/CorePair_PVLDB_Artifact"
-python3 -B "$prior/theory/plot_motif.py" "$prior/theory/theory_evidence.json" "$out/figure02.pdf"
-python3 -B "$prior/legacy/plot_platform.py" "$prior/legacy/results/platform_trials.csv" "$out/figure03.pdf"
-python3 -B paper/point_table.py --out "$out/table05.tex"
-python3 -B paper/plot_sessions.py --out "$out/figure07.pdf"
-python3 -B paper/mixed_table.py --out "$out/table06.tex"
-python3 -B paper/bank_table.py --out "$out/table07.tex"
-python3 -B "$prior/stress/plot_stress.py" --out "$out/figure04.pdf"
-python3 -B "$prior/scale/plot_capacity.py" "$prior/scale/raw" "$out/capacity_stages.csv" "$out/figure05.pdf"
-python3 -B spectrum/plot_spectrum.py spectrum/raw/spectrum.csv "$out/figure06.pdf"
-python3 -B "$prior/utility/plot_utility.py" "$prior/utility/results" "$out/figure08.pdf"
-python3 -B paper/protection_table.py --out "$out/table08.tex"
+```bash
+bash scripts/get_template.sh "$W/template"
+TPL="$W/template"
+python3 -B scripts/tables.py
+python3 -B scripts/render.py "$W/render" "$TPL"
 ```
 
-To reconstruct the inputs for Tables 2–4, use `legacy/derive_frozen_evidence.py FROZEN --out OUT` from the predecessor, `residual/verify_residual.py` from this repository, and `scale/verify_scale.py --write-capacity OUT.csv` from the predecessor. The index layout for Table 1 is recorded in `factors/results/*.manifest.json`.
+`render.json` reports byte equality for nine plots and the technical notes. Both serialized plot inputs and the timing fragment must match exactly. The standalone example sheet is `diagrams/diagrams.pdf`. Its three TikZ inputs must match the manuscript hashes. Inspect `add/technical_notes.pdf` and compare it with [the reference PDF](docs/technical_notes.pdf). Set `STRICT_PDF=1` to require identical PDF bytes on a matching toolchain. A renderer or font change can affect bytes without changing the values. The checks include page counts, embedded fonts, raster objects and TeX overflows. The [exhibit index](EXHIBITS.md) maps the manuscript numbers to asset names.
+
+## Performance
+
+Use an otherwise idle machine with CPU affinity available. Run one campaign at a time. The recorded controls and sampler use CPU 2. The directed suites use logical CPUs 0 through 8 across experiments. Reserve at least 10 GiB RAM for large jobs and a separate volume with space for graph inputs, sorted runs, request files and indexes. Several campaigns require tens of GiB of working storage. Start with the signed example or a single normalized graph. Keep the recorded caps even if a run times out. The driver refuses to reuse a destination. If a command stops, inspect its output and choose another directory.
+
+```bash
+python3 -B scripts/benchmark.py epinions "$W/trace"
+python3 -B scripts/benchmark.py graphs "$W/data"
+G="$W/data/graphs"
+python3 -B scripts/benchmark.py controls "$W/controls" --graphs "$G"
+python3 -B scripts/benchmark.py ordered "$W/ordered" --graphs "$G"
+python3 -B scripts/benchmark.py sessions "$W/sessions" --graphs "$G"
+python3 -B scripts/benchmark.py spectrum "$W/spectrum" --graphs "$G"
+```
+
+An existing directory with authenticated `graph.u32` and `graph.ids.u32` per dataset may replace the download step. For the controls use Amazon, AstroPh and DBLP. Ordered sampling additionally needs Pokec and LiveJournal. The graph preparer accepts `--cache` with the original SNAP files. Fresh measurements live under the specified work root with a separate `run.json`. The driver checks deterministic fields for controls, ordered replay, the signed trace and GS probes. Compare clocks only within one campaign and hardware configuration. Do not compare a native external engine with a controlled executor unless the support rules and clock have been aligned.
+
+| Other campaign | Command | Outputs and prerequisites |
+| --- | --- | --- |
+| Signed roles, path rewrites, repeat requests | `python3 -B scripts/benchmark.py roles "$W/roles"` | Directed receipts and reductions under `results/` |
+| Native directed Pokec | `python3 -B scripts/benchmark.py pokec "$W/pokec"` | Stress, signature and point records with fixed CPU caps |
+| External trace and bank sweeps | `python3 -B scripts/benchmark.py core "$W/gs"` | Requires both Git source objects, as described in [the comparator guide](recursive/README.md) |
+| All three preceding suites in one new directory | `python3 -B scripts/benchmark.py recursive "$W/views"` | Alternative to separate campaigns. The raw cache can be shared. |
+| Full controls and secondary validation cohorts | `python3 -B scripts/benchmark.py validation "$W/validation"` | Includes the earlier comparison series. Only the ordered campaign supplies Figure 3 and Table S2. |
+
+The [historical protocols](#large-network-and-historical-runs) cover capacity, synthetic sweeps, Windows and intervention replay. For the stress driver use [Figure S1](EXHIBITS.md#fs1). The [paper index](checks/exhibits.csv) identifies the expected reference file for each result. A fresh run may yield different latency or peak RSS. Compare exact digests, row counts, rank tie sets and point projections first. The main core campaigns use AMD EPYC 9V74. The directed, external comparison, controlled and ordered receipt families use Intel Xeon Platinum 8573C. Windows receipts form an independent paired block. Cold wall, resident service, preparation, joint loop and reset are distinct measurements.
+
+## Additional core protocols
 
 ### Tie-breaking at the 5% pin budget
 
-The AstroPh 10 comparison in Section 8.2 uses the same 409 pins and the same 12,604,512,151 eligible edge pairs for each policy. The pre-intervention denominators are 1,600,468,084 total exits and 34,878 hidden exits. The three policies save 265,172,508 total exits with excess exposure, 24,804,492 with hidden exposure and canonical-ID ties, and 660,432,589 with hidden exposure and total exposure as the secondary score. Each saves all 34,878 hidden exits. [Integer counts and hashes](protection/results/astro_tiebreak.csv)
+The AstroPh 10 comparison in Section 8 uses the same 409 pins and the same 12,604,512,151 eligible edge pairs for each policy. The pre-intervention denominators are 1,600,468,084 total exits and 34,878 hidden exits. The three policies save 265,172,508 total exits with excess exposure, 24,804,492 with hidden exposure and canonical-ID ties, and 660,432,589 with hidden exposure and total exposure as the secondary score. Each saves all 34,878 hidden exits. [Integer counts and hashes](protection/results/astro_tiebreak.csv)
 
 From the repository root, prepare AstroPh, extract the original census solver and compare its new results with the recorded CSV.
 
@@ -113,13 +120,13 @@ python3 -B inputs/prepare_graphs.py --work "$work" \
   amazon astro dblp youtube wiki pokec livejournal orkut
 ```
 
-The downloader checks the source gzip's SHA-256 before moving it into the cache, compiles the frozen sorter, and verifies both normalized files before publishing `graphs/DATASET/`. A previously downloaded source must have the exact upstream filename and bytes. Pass `--sources /path/to/cache` to use that copy. Delete or replace a corrupted local cache entry before retrying. If SNAP changes a source file, recover the matching version through an authorized source verified against the published checksum. The repository distributes Graph Atlas fixtures and derived results under the notices described in [THIRD_PARTY.md](THIRD_PARTY.md). Pokec, LiveJournal, and Orkut compressed inputs exceed GitHub's 100 MiB per-file limit. The other raw SNAP downloads use the same upstream workflow. See [GitHub's file-size limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
+The downloader checks the source gzip's SHA-256 before moving it into the cache, compiles the pinned sorter, and verifies both normalized files before publishing `graphs/DATASET/`. A previously downloaded source must have the exact upstream filename and bytes. Pass `--sources /path/to/cache` to use that copy. Delete or replace a corrupted local cache entry before retrying. If SNAP changes a source file, recover the matching version through an authorized source verified against the published checksum. The repository distributes Graph Atlas fixtures and derived results under the notices described in [THIRD_PARTY.md](THIRD_PARTY.md). Pokec, LiveJournal, and Orkut compressed inputs exceed GitHub's 100 MiB per-file limit. The other raw SNAP downloads use the same upstream workflow. See [GitHub's file-size limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
 
 ## Repeat the main measurements
 
-Run these commands in a separate writable copy of the repository. The factor and mixed drivers share the copy's `factors/results` for the regenerated index manifests and point selection order. The commands replace result files in that copy. Keep the case ordering and three matched rounds when comparing with the archived runs. The archived timings used an AMD EPYC 9V74, GCC 14.2 and CPU 1. Select an eligible logical CPU on your host. The point and session drivers use an 8 GiB address-space cap.
+Run these commands in a separate writable copy of the repository. The factor and mixed drivers share the copy's `factors/results` for the regenerated index manifests and point selection order. The commands replace result files in that copy. Keep the case ordering and three matched rounds when comparing with the recorded runs. The recorded timings used an AMD EPYC 9V74, GCC 14.2 and CPU 1. Select an eligible logical CPU on your host. The point and session drivers use an 8 GiB address-space cap.
 
-For an initial real-network check, prepare only `astro` and run `mixed/run_sessions.py` with `--cases astro10 --trials 3` and a fresh output directory. This uses the archived point selection and reproduces the weighted, bitmap, and point ledger comparisons on one core.
+For an initial real-network check, prepare only `astro` and run `mixed/run_sessions.py` with `--cases astro10 --trials 3` and a fresh output directory. This uses the recorded point selection and reproduces the weighted, bitmap, and point ledger comparisons on one core.
 
 ```sh
 mkdir -p .work
@@ -164,15 +171,37 @@ python3 -B residual/run_pairs.py --graphs "$work/graphs.json" --build "$work/res
   --all-lock --large-lock "$work/memory.lock"
 ```
 
-`factors/verify_factors.py` also accepts `--frozen-census` with the full census from the predecessor. The measured point route order is D/S/R and the session plan order rotates ABC/BCA/CAB. Keep the same seeds, compiler and libstdc++ implementation for restricted-bank selection. The clock control covers 100,000 back-to-back reads. Summary scripts that accept `--write`, `--write-derived` or an output path under `results/` can replace archived tables. Run those commands only against a scratch copy.
+`factors/verify_factors.py` also accepts `--pinned-census` with the full census from the predecessor. The measured point route order is D/S/R and the session plan order rotates ABC/BCA/CAB. Keep the same seeds, compiler and libstdc++ implementation for restricted-bank selection. The clock control covers 100,000 back-to-back reads. Summary scripts that accept `--write`, `--write-derived` or an output path under `results/` can replace recorded tables. Run those commands only against a scratch copy.
 
 ## Large network and historical runs
 
-- **Capacity and Figure 5.** Use the extracted [capacity protocol](history/README.md) under `scale/README.md` in the predecessor. Run LiveJournal before Orkut. The protocol retains the page cache, runs one full node export separately, and measures three time-only processes per graph. Its memory cap accounts for current host or cgroup limits and reserved headroom. Run the large-graph workloads sequentially on a host with ample available memory. The Orkut run can cross the 512 MiB reserve on an 8 GiB guest. Use a guest with more headroom and keep the guard enabled. The OpenMP appendix is a separate run and assumes eight eligible CPUs for its full schedule.
+- **Capacity and Figure S2.** Use the extracted [capacity protocol](history/README.md) under `scale/README.md` in the predecessor. Run LiveJournal before Orkut. The protocol retains the page cache, runs one full node export separately, and measures three time-only processes per graph. Its memory cap accounts for current host or cgroup limits and reserved headroom. Run the large-graph workloads sequentially on a host with ample available memory. The Orkut run can cross the 512 MiB reserve on an 8 GiB guest. Use a guest with more headroom and keep the guard enabled. The OpenMP comparison is a separate run and assumes eight eligible CPUs for its full schedule.
 - **Threshold spectrum.** Prepare Amazon, DBLP, Pokec, LiveJournal and Orkut through the dataset command above. Pass the same `graphs/` directory to `--small-graphs` and `--large-graphs` in [spectrum/README.md](spectrum/README.md). Both directory arguments are explicit. Point all capacity-related drivers at the same `--lock` path and leave the historical process timeouts and memory caps in effect for comparable runs.
-- **Cross-platform.** The archived Windows receipts can be verified without executing the included PE binaries. Fresh Windows measurements use native 64-bit Python and MSYS2 MinGW-w64, a compatible compiler path passed explicitly, and the same normalized Pokec snapshot. The run notes in the cross-platform archive describe the Windows Job Object caps and matched order. Linux RSS and Windows working set or commit are different measurements.
-- **Protection.** Run `protection/verify_protection.py --prior-artifact "$prior"` to validate the recorded raw sources. To rebuild the deterministic derived tables, run `protection/global_protection.py rebuild --frozen history/CorePair_Pokec_CrossPlatform_Data.zip --prior-artifact "$prior" --output "$out/protection"`. See [protection/README.md](protection/README.md) for the independent Atlas first-round check and the whole-network re-solve inputs.
+- **Cross-platform.** The recorded Windows receipts can be verified without executing the included PE binaries. Fresh Windows measurements use native 64-bit Python and MSYS2 MinGW-w64, a compatible compiler path passed explicitly, and the same normalized Pokec snapshot. The run notes in the cross-platform archive describe the Windows Job Object caps and matched order. Linux RSS and Windows working set or commit are different measurements.
+- **Protection.** Run `protection/verify_protection.py --prior-artifact "$prior"` to validate the recorded raw sources. To rebuild the deterministic derived tables, run `protection/global_protection.py rebuild --pinned history/CorePair_Pokec_CrossPlatform_Data.zip --prior-artifact "$prior" --output "$out/protection"`. See [protection/README.md](protection/README.md) for the independent Atlas first-round check and the whole-network re-solve inputs.
 
 ## Integrity and provenance
 
-`SHA256SUMS` covers all tracked payloads except the two checksum lists. `MANIFEST.sha256` is an identical compatibility copy. Verify with `sha256sum --strict -c SHA256SUMS`. After editing repository payloads, stage all payload changes, run `python3 -B scripts/refresh_checksums.py`, and stage both refreshed lists. `python3 -B scripts/refresh_checksums.py --check` checks coverage against the Git index. The nested archives carry their own original-format manifests. `provenance/build.json` binds the measured binaries in `bin/` to their source fingerprints. The [archived build recipe](provenance/build-measured.sh) supplies the fingerprinted build entry point from the original delivery. The supported root `build.sh` writes to a separate working directory. `provenance/baselines.json` binds the two distributed historical archives used by the verifiers. [Historical archive notes](history/README.md) explain the public packaging changes. Original timing and measurement receipts remain the source for the paper's numbers. The historical ranking replay compares two derived floating-point columns with absolute tolerances (`2e-11` for the tie-averaged intersection and `1e-14` for Spearman correlation). It checks every other column, row order, and shortlists exactly.
+`SHA256SUMS` covers all tracked payloads except the two checksum lists. `MANIFEST.sha256` is an identical compatibility copy. Verify with `sha256sum --strict -c SHA256SUMS`. After editing repository payloads, stage all payload changes, run `python3 -B scripts/refresh_checksums.py`, and stage both refreshed lists. `python3 -B scripts/refresh_checksums.py --check` checks coverage against the Git index. The nested archives carry their own original-format manifests. `provenance/build.json` binds the measured binaries in `bin/` to their source fingerprints. The [recorded build recipe](provenance/build-measured.sh) supplies the fingerprinted build entry point from the original delivery. The supported root `build.sh` writes to a separate working directory. `provenance/baselines.json` binds the two distributed historical archives used by the verifiers. [Historical archive notes](history/README.md) explain the public packaging changes. Original timing and measurement receipts remain the source for the paper's numbers. The historical ranking replay compares two derived floating-point columns with absolute tolerances (`2e-11` for the tie-averaged intersection and `1e-14` for Spearman correlation). It checks every other column, row order, and shortlists exactly.
+
+## Measurement setup
+
+`provenance/build.json` records the source fingerprints, compiler, flags, and linked OpenSSL library for the recorded executables in `bin/`. The builder and point and session receipts identify each timed executable. The seven configurations use six networks. `provenance/inputs.json` records their compressed inputs, canonical edge arrays and dense ID maps. `inputs/datasets.json` adds official download URLs and the two capacity graphs. Linux x86-64 and GCC/libstdc++ 14.2 match the recorded timing and bank-selection environment.
+
+The index builder rotates the order of the seven cases over three fresh-process repetitions. Its wall clock charges graph input, snapshot digest, core extraction, array serialization, digest finalization and metadata publication. Each open starts a new reader with the OS page cache retained. The point driver draws 1,024 pairs per configuration and stratum, gives all routes a warm-up pass, shuffles the pairs in each pass and rotates a seeded permutation of decode, singleton cache and sparse rollback. Each route runs first once per pair in the three recorded repetitions. All routes produce sorted canonical vertex IDs. The input dictionary `graph.ids.u32` maps them to source labels. Vector equality is checked outside the clock, and all three digests, times, edge IDs, order and counts are exported. The nearest-rank P50/P99 uses all 3,072 observations per cell. `clock_control.csv` measures 100,000 back-to-back clock reads.
+
+Cold session clocks include either graph/core setup or index build, write, close and open. Each prefix ends after its request and ledger fingerprint. The final cold wall value includes process exit. Resident C starts after open. Plans rotate ABC/BCA/CAB. Each mask/trace is supplied to every plan. Table S1's fresh B starts from normalized input, selects its bank with seed 71 and charges the full in-process pass, including finalization. Resident C includes reading the supplied bitmap. The same-bitmap comparison uses individual operation clocks at step six of the mixed session for both B and C. `*_ledgers.csv` binds the three answers to their SHA-256 digests. `*_standalone.csv` adds byte-checked unit exports from the two standalone weighted interfaces.
+
+## Index format and integrity
+
+The index uses the little-endian v1 arrays. The two-line `index.meta` sidecar records the layout, threshold, dimensions, canonical input digest, node and edge directory SHA-256 digests, and the thirteen file lengths. The second line authenticates the first. These fixed-size checks cost O(1) in index cardinality. Opening also materializes the arrays, verifies offset endpoints and scans the offset arrays for monotonicity. Those scans are linear in the number of offsets. Construction uses OpenSSL EVP and hashes the directory bytes while writing them; the graph digest consumes the already-read input buffer. A writer holds the `.building` lock and publishes the descriptor by rename after all streams close.
+
+For explicit directory-content verification use `.work/bin/point --verify-sha256 INDEX` after `sh build.sh`, the public `Index::verify_integrity()` method, or set `PAIRCORE_VERIFY_SHA256=1` for an open. To require a specific input, supply the snapshot to the reader or set `PAIRCORE_EXPECT_SNAPSHOT_SHA256`. Older short v1 descriptors are accepted. For unbound older arrays use `python3 factors/bind_v1.py INDEX MANIFEST --snapshot GRAPH`; the binder checks every array first. For whole-index content verification compare all thirteen array hashes against the case manifest with `factors/verify_factors.py --indices`.
+
+## Independent checks and exhibit regeneration
+
+Run the [verification entry points](#verification-entry-points) before regenerating timing summaries. They cover the point decoder, external query trace, protection-policy scope, snapshot identity, residual baselines, restricted banks, and Atlas and wide-integer controls. The [exhibit commands](#rendering) write plots and table fragments to a separate directory.
+
+`paper/sharing.py` computes Q/K, B/V and the population of vertices with minimum deletion count one, two or above two. For the sparse positive-pair baseline it charges the shared node, degree, edge and singleton directories, 8 bytes per positive key, an 8-byte offset per key and one sentinel, and 4 bytes per excess incidence. The CorePair denominator is the sum of actual lengths of the 13 arrays. Both sizes exclude the identity sidecar.
+
+The full verifier covers all independent small-graph, Atlas, static census, cross-platform, external-engine, real-threshold, and protection data. The 4,194,304-vertex cycle checks all exported rows from the direct and resident paths against an independent 129-bit global target. The two packages under `history/` retain the earlier input normalization, original census, capacity, stress, downstream and cross-platform receipts. The LiveJournal point-in-time validation and older weighted component series keep their original measurement scope. Table 5(a) and the standard mixed-session clocks in Table 6 use the stored measurement binaries. The direct writer and GS comparisons have separate drivers under directory/ and experiments/gs/.

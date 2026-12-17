@@ -1,0 +1,24 @@
+alpha-positive full matched 1207 35 0 0
+alpha-positive 18 timed calls complete
+alpha-signed full matched 1283 36 0 0
+alpha-signed 18 timed calls complete
+alpha-outcycle full matched 1190 35 0 0
+alpha-outcycle 18 timed calls complete
+otc-positive full matched 1866 44 0 0
+otc-positive 18 timed calls complete
+otc-signed full matched 1986 45 0 0
+otc-signed 18 timed calls complete
+otc-outcycle full matched 1809 43 0 0
+otc-outcycle 18 timed calls complete
+hold0-nested full matched 384 20 0 0
+hold0-nested 18 timed calls complete
+hold2-nested full matched 384 20 0 0
+hold2-nested 18 timed calls complete
+hold32-nested full matched 384 18 0 1
+hold32-nested 18 timed calls complete
+epinions-positive full matched 40827 203 0 0
+epinions-positive 18 timed calls complete
+epinions-signed full matched 28978 171 0 0
+epinions-signed 18 timed calls complete
+epinions-outcycle full matched 44723 212 0 0
+epinions-outcycle 18 timed calls complete

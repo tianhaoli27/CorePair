@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Enumerate first-wave loss and every possible one-pin counterfactual on the frozen Atlas."""
+"""Enumerate first-wave loss and every possible one-pin counterfactual on the pinned Atlas."""
 import argparse
 import csv
 import gzip
@@ -15,8 +15,8 @@ from zipfile import ZipFile
 ATLAS_GZ_SHA='73fc416df0164923607751cb759f4ae81deb5f6550bf25be59c86de3b747e41d'
 
 
-def graphs(frozen):
-    with ZipFile(frozen) as z:
+def graphs(pinned):
+    with ZipFile(pinned) as z:
         member,=(name for name in z.namelist() if name.endswith('/analysis/atlas/input/atlas.dat.gz'))
         b=z.read(member)
     if hashlib.sha256(b).hexdigest()!=ATLAS_GZ_SHA: raise ValueError('Unexpected Atlas data')
@@ -53,8 +53,8 @@ def scaffold_survivors(adj, v, k):
     return live&((1<<n)-1)
 
 
-def run(frozen,out):
-    all_graphs=graphs(frozen); rows=[]; totals=Counter(); fields=('nonempty','vertices','pairs','all_exits','immediate_all',
+def run(pinned,out):
+    all_graphs=graphs(pinned); rows=[]; totals=Counter(); fields=('nonempty','vertices','pairs','all_exits','immediate_all',
         'hidden_exits','immediate_hidden','pin_pair_replays','saved_all','saved_all_on_pins','saved_propagated',
         'saved_hidden','saved_hidden_on_pins','saved_propagated_hidden','bystander_immediate_rescues','explicit_scaffold_replays')
     for graph,adj in enumerate(all_graphs):
@@ -102,4 +102,4 @@ def run(frozen,out):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('frozen',type=Path);p.add_argument('output',type=Path);args=p.parse_args();run(args.frozen,args.output)
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('pinned',type=Path);p.add_argument('output',type=Path);args=p.parse_args();run(args.pinned,args.output)

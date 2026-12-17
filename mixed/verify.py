@@ -34,9 +34,9 @@ def verify_records():
             require(all(len({x[col] for x in group})==1 for col in
                         ('bytes','rows','sha256','single','excess','total','fingerprint')),case+' full rows')
             require(int(r['rows'])==(1024 if key=='points' else n),case+' row count')
-            frozen_key='u50' if key=='u50_71' else key
-            if frozen_key in old:
-                require(r['sha256']==r['frozen_sha256']==old[frozen_key],case+' frozen ledger')
+            pinned_key='u50' if key=='u50_71' else key
+            if pinned_key in old:
+                require(r['sha256']==r['pinned_sha256']==old[pinned_key],case+' pinned ledger')
             byid[key]=r
         ledger_rows+=(len(expected)-1)*n
         with gzip.open(ROOT/'factors/results'/f'{case}.points.csv.gz','rt') as source:
@@ -83,16 +83,16 @@ def verify_records():
                 writers=read(RAW/f'{case}_{protocol}_writers.csv')
                 require(len(writers)==3 and all(r['answer_fingerprint']==manifest['unit_weight_fingerprint'] for r in writers),case+' cold writer output')
                 require([int(r['wall_ns']) for r in writers]==[int(r['build_ns']) for r in rows if r['plan']=='C' and r['step']=='1'],case+' builder clocks')
-    from check_livejournal import frozen_hash
+    from check_livejournal import pinned_hash
     lj=json.loads((RAW/'livejournal8.json').read_text())
-    require(lj['frozen_unit_sha256']==frozen_hash(),'LiveJournal frozen census')
+    require(lj['pinned_unit_sha256']==pinned_hash(),'LiveJournal pinned census')
     receipts=read(RAW/'livejournal8_ledgers.csv')
     require(len(receipts)==15 and lj['n']==1553753 and lj['m']==27800192,'LiveJournal coverage')
     for policy in ('unit','inverse','skew','half','custom_u32_bitmap'):
         group=[r for r in receipts if r['policy']==policy]
         require({r['plan'] for r in group}==set('ABC') and len({r['sha256'] for r in group})==1 and
                 all(int(r['rows'])==lj['n'] for r in group) and len({r['bytes'] for r in group})==1,'LiveJournal '+policy)
-        if policy=='unit':require(group[0]['sha256']==lj['frozen_unit_sha256'],'LiveJournal unit reference')
+        if policy=='unit':require(group[0]['sha256']==lj['pinned_unit_sha256'],'LiveJournal unit reference')
     specs={r['dataset']:r for r in json.loads((ROOT/'inputs/datasets.json').read_text())}
     snapshots=read(RAW/'snapshot_checks.csv')
     require({r['dataset'] for r in snapshots}=={'amazon','astro','dblp','youtube','wiki','pokec','livejournal'},'real topology coverage')
@@ -123,9 +123,9 @@ def main():
     for name in ('builder','weighted','rca','session','scratch'):p.add_argument('--'+name,type=Path,required=True)
     a=p.parse_args()
     a.scratch.mkdir(exist_ok=True,parents=True)
-    require(source()==(ROOT/'mixed/factor_projection.hpp').read_text(),'projector diverged from frozen source')
-    frozen=(ROOT/'residual/residual_guarded.cpp').read_text()
-    require((ROOT/'mixed/guarded_primitives.hpp').read_text().split('\n',1)[1]==frozen[frozen.index('struct SparseDSU {'):frozen.index('struct Class {')],'residual primitives')
+    require(source()==(ROOT/'mixed/factor_projection.hpp').read_text(),'projector diverged from pinned source')
+    pinned=(ROOT/'residual/residual_guarded.cpp').read_text()
+    require((ROOT/'mixed/guarded_primitives.hpp').read_text().split('\n',1)[1]==pinned[pinned.index('struct SparseDSU {'):pinned.index('struct Class {')],'residual primitives')
     evidence=verify_records()
     for name,rows in zip(('session_summary','prefix_medians','bank_projection'),calculate(RAW)):
         f=a.scratch/(name+'.csv');save(f,rows)

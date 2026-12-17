@@ -32,7 +32,7 @@ def render(archive):
     cases = read_csv(RESULTS / "raw" / "cases.csv")
     sources = {
         (row["graph"], int(row["k"])): {
-            "node_table": row["frozen_table_member"], "node_sha256": row["node_csv_sha256"]
+            "node_table": row["pinned_table_member"], "node_sha256": row["node_csv_sha256"]
         } for row in cases
     }
     published = read_csv(RESULTS / "policy_outcomes.csv")
@@ -57,7 +57,7 @@ def render(archive):
                 raise ValueError(f"Policy set differs on {graph} {k}, budget {budget}")
             seats = (len(vertex) * budget + 99) // 100
             if any(int(r["seats"]) != seats for r in policies.values()):
-                raise ValueError("Budget differs from the frozen counts")
+                raise ValueError("Budget differs from the pinned counts")
             b = policies["b"]
             b_point = outcome(b)
             frontier = not any(dominates(outcome(row), b_point) for row in policies.values())
@@ -83,10 +83,10 @@ def render(archive):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Compare with the supplied CSV")
-    parser.add_argument("--frozen", type=Path, default=ROOT / "history" / "CorePair_Pokec_CrossPlatform_Data.zip",
+    parser.add_argument("--pinned", type=Path, default=ROOT / "history" / "CorePair_Pokec_CrossPlatform_Data.zip",
                         help="Cross-platform data archive containing the original ledgers")
     args = parser.parse_args()
-    csv_data = render(args.frozen)
+    csv_data = render(args.pinned)
     if args.check:
         if csv_data != (RESULTS / "policy_scope.csv").read_bytes():
             raise SystemExit("Reconstructed policy counts differ from policy_scope.csv")

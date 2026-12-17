@@ -1,6 +1,6 @@
 // Plan A. Every call profiles the eligible edges and regroups conditional coronas.
 // The original weight parser, projection and ledger definitions stay shared.
-#define main corepair_frozen_weight_driver
+#define main corepair_pinned_weight_driver
 #include "../weights/weighted.cpp"
 #undef main
 #include "guarded_primitives.hpp"

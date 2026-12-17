@@ -1,0 +1,71 @@
+{
+  "records": 1505,
+  "by_group": {
+    "ancillary": 72,
+    "cuts-blocks": 90,
+    "cuts-fast": 270,
+    "cuts-stream": 234,
+    "gs-bank": 42,
+    "gs-passive": 18,
+    "gs-points": 27,
+    "index": 48,
+    "truss-measure": 104,
+    "truss-profile": 12,
+    "truss-small": 48,
+    "views-cost-logs": 216,
+    "views-early-logs": 234,
+    "views-logs": 81,
+    "views-pokec_cost": 9
+  },
+  "clock_types": {
+    "elapsed only": 18,
+    "clock": 1436,
+    "notice": 51
+  },
+  "incomplete": [
+    [
+      "gate/pokec_cost/records.jsonl",
+      14
+    ]
+  ],
+  "intersection_clock": [],
+  "intersection_with_notices": [
+    [
+      "gs/results/grqc.bank.jsonl",
+      12,
+      "parallel/v2/pokec-8.timed.jsonl",
+      6,
+      335757
+    ]
+  ],
+  "guards": 45,
+  "session_guards": 39,
+  "guard_nonzero": [
+    [
+      "cut-block-test",
+      1,
+      ""
+    ],
+    [
+      "cut-bounded",
+      -9,
+      "available memory floor"
+    ],
+    [
+      "gs-idle",
+      1,
+      ""
+    ],
+    [
+      "pokec_cost-directed",
+      -9,
+      "available memory floor"
+    ]
+  ],
+  "host_kib": 10206444,
+  "min_available_kib": 2004420,
+  "max_session_sample_kib": 4122340,
+  "max_child_kib": 4108352,
+  "max_session_over_initial": 0.5853044013640525,
+  "min_available_complete_kib": 3446216
+}

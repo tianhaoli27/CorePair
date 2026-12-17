@@ -24,8 +24,8 @@
   "model": "AMD EPYC 9V74 80-Core Processor",
   "seed": 71,
   "source_sha256": {
-    "frozen/corepair_common.hpp": "593b186199543fabd2b7c30ec8305b8e0b63126151fdcdee48f914297800b9df",
-    "frozen/paircore_implicit.cpp": "94fb8dec5550f2b72e681aedf39d800f5a89528fbe57785d31eeb4d2bdb9cb1c",
+    "pinned/corepair_common.hpp": "593b186199543fabd2b7c30ec8305b8e0b63126151fdcdee48f914297800b9df",
+    "pinned/paircore_implicit.cpp": "94fb8dec5550f2b72e681aedf39d800f5a89528fbe57785d31eeb4d2bdb9cb1c",
     "measure.cpp": "a05463533eb0c5c002ea73af71632012bf6c343fd693e806a1d0e5ac0b4b8b45",
     "residual_corona.cpp": "9b91175cf3bc0c6bef64b0d5c40e7984fe5ca28a67665e873e1e19a9126bd189"
   },

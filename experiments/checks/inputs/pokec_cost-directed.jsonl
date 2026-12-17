@@ -1,0 +1,6 @@
+{"dataset": "directed", "epoch": 1797164179.5784338, "caller": "pokec_cost-directed", "download": 1, "bytes": 132454730, "code": 0}
+{"dataset": "directed", "epoch": 1797164179.9858754, "caller": "pokec_cost-directed", "url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz", "source_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14"}
+{"dataset": "directed", "epoch": 1797164497.5933492, "caller": "pokec_cost-directed", "exit": -9}
+{"dataset": "directed", "epoch": 1797164556.2356455, "caller": "pokec_cost-directed", "download": 1, "bytes": 132454730, "code": 0}
+{"dataset": "directed", "epoch": 1797164556.6222765, "caller": "pokec_cost-directed", "url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz", "source_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14"}
+{"dataset": "directed", "epoch": 1797164664.210583, "caller": "pokec_cost-directed", "exit": 0}

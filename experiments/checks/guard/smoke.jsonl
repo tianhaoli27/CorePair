@@ -1,0 +1,1 @@
+{"label": "smoke", "cwd": "exp_upgrade", "epoch": 1797162625.975039, "total_kib": 10206444, "start_free_kib": 8301944, "as_limit_kib": 6227887, "affinity": [0, 1, 2, 3, 4, 5, 6, 7, 8], "sample_interval_ms": 100, "end": 1797162626.1830232, "samples": 2, "max_sampled_tree_kib": 6520, "min_available_kib": 8288436, "max_child_rss_kib": 6528, "stop": "", "exit": 0}

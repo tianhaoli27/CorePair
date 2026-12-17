@@ -1,0 +1,7 @@
+# Ordered stratified replay
+
+Figure 3 and Table S2 use [the ordered log](results/raw/V.jsonl). Each of six cores has a deterministic screen and four fractions (1, 10, 50 and 100 percent) at seven seeds (7117 through 7723 in steps of 101). The 168 sampled trials and six screens account for 174 accuracy and tie observations. The driver fixes logical CPU 2.
+
+[significance.cpp](src/significance.cpp) selects indices within strata and restores key order before replay. The [patch](ordered.patch) records the change to the comparison implementation. Record preparation, selection and ordering, replay, correction and total marginal cost separately. Read the paired total from each run before taking a median. The history under `validation/` supplies reference answers and the controlled experiment, with no timing values passed into Figure 3.
+
+From the repository root run `bash offline.sh integrity` to stage a private reference directory, reduce the logs and reproduce [Table S2](table-s2.tex). [stage_sampling.py](../scripts/stage_sampling.py) resolves nine shared inputs via [the source map](../checks/raw-sources.tsv). The distribution stores each shared input once. Use `python3 -B scripts/benchmark.py ordered "$W/ordered" --graphs "$G"` for a new run. The [reproduction guide](../REPRODUCIBILITY.md#performance) specifies the required graph layout. Do not run the low-level measurement script against the recorded results.

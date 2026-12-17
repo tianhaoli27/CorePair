@@ -79,7 +79,7 @@ int main(int argc, char** argv) {
             if (decode_first) { dc = elapsed(decode); mc = elapsed(maintain); }
             else { mc = elapsed(maintain); dc = elapsed(decode); }
             if (decoded != q.expected || maintained != q.expected)
-                throw std::runtime_error("sorted canonical IDs differ from the archived answer");
+                throw std::runtime_error("sorted canonical IDs differ from the recorded answer");
             if (pass >= 0)
                 std::cout << pass+1 << ',' << q.row << ',' << q.first << ',' << q.second << ','
                           << (decode_first ? "decode" : "maintenance") << ',' << decoded.size()

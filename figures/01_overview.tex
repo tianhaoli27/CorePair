@@ -1,0 +1,95 @@
+% H is K_{2,4} on {v,x} and {a,w,y,b}, with the path a--w--y--b.
+% The two degree-3 vertices have disjoint active groups. Edge e is vy.
+% The displayed products are individual examples, not totals over all keys.
+% The graph, postings, and supports can be checked with checks/figure1.py.
+\begin{tikzpicture}[x=1bp,y=-1bp,inner sep=0pt,outer sep=0pt,
+    text=black!93,font=\small,
+    coltitle/.style={font=\bfseries},
+    minor/.style={font=\small\sffamily},
+    rule/.style={draw=black!73,line width=.65pt},
+    link/.style={rule,-{Stealth[length=3.9bp,width=3.7bp]}},
+    live/.style={draw=CPblue,line width=.8pt},
+    quiet/.style={draw=black!77,line width=.72pt,dash pattern=on 2.2pt off 1.5pt},
+    vertex/.style={circle,fill=white,draw=black!80,line width=.7pt,
+                    minimum size=11.2bp,font=\normalsize},
+    ve/.style={vertex,draw=CPblue,text=CPblue}]
+\path[use as bounding box] (0,0) rectangle (504,131);
+% Shared headings follow the objects that are represented at each step.
+\node[coltitle] at (46,6){3-core $H$, $D=E(H)$};
+\node[coltitle] at (161,6){Inverted postings};
+\node[coltitle] at (288,6){Disjoint $\pairview$ supports};
+\node[coltitle] at (442,6){Access plans};
+\foreach \lft/\rgt in {1/91,113/209,232/344,380/503}
+  \draw[rule] (\lft,14)--(\rgt,14);
+% Active edges touch a or b. All five remaining edges are silent.
+\coordinate (v) at (46,27);
+\coordinate (x) at (46,77);
+\coordinate (a) at (8,52);
+\coordinate (w) at (33,52);
+\coordinate (y) at (59,52);
+\coordinate (b) at (84,52);
+\draw[quiet] (v)--(w)--(x)--(y)--cycle (w)--(y);
+\draw[live] (v)--(a)--(x) (a)--(w) (v)--(b)--(x) (b)--(y);
+\foreach \p in {a,b} \node[ve] at (\p){$\p$};
+\foreach \p in {v,x,w,y} \node[vertex] at (\p){$\p$};
+\node[text=CPblue] at (13,34){$D_i$};
+\node[text=CPblue] at (79,34){$D_j$};
+\node at (56.5,39){$e$};
+\node at (72,23){$s_v=1$};
+\draw[live] (2,95)--(13,95);
+\node[minor,anchor=west] at (16,95){active};
+\draw[quiet] (51,95)--(62,95);
+\node[minor,anchor=west] at (65,95){silent};
+\draw[link] (94,52)--(110,52);
+% Only the two rows that yield the same AA key are shown.
+\node at (119,24){$u$};
+\node at (143,24){$L_i(u)$};
+\node at (174,24){$L_j(u)$};
+\node at (202,24){$s_u$};
+\draw[rule] (113,31)--(209,31);
+\foreach \u/\cy in {v/40,x/55}{
+  \node at (119,\cy){$\u$};
+  \node[text=CPblue] at (143,\cy){$\{a\}$};
+  \node[text=CPblue] at (174,\cy){$\{b\}$};
+  \node at (202,\cy){$1$};
+  \draw[rule] (209,\cy)--(218,\cy);}
+\draw[link] (218,55)--(218,40)--(230,40);
+\draw[rule] (113,63)--(209,63);
+\node at (161,76){$\lvert L_i(v)\cup L_j(v)\rvert={\color{CPred}2>s_v}$};
+\node at (161,94){Two hits, one key $(i,j)$};
+% A size is associated with one factor and counts input pairs.
+\node[minor] at (241,24){Type};
+\node[minor] at (285,24){Example factor};
+\node[minor] at (335,24){Pairs};
+\draw[rule] (232,31)--(344,31);
+\foreach \kind/\cy/\ct in {AA/40/9,AS/55/3,SS/71/1}{
+  \node[minor] at (241,\cy){\kind};
+  \node at (335,\cy){$\ct$};}
+\node at (277,40){$({\color{CPblue}D_i}\odot{\color{CPblue}D_j})$};
+\node at (277,55){$({\color{CPblue}D_i}\odot\{e\})$};
+\node at (277,71){$\binom{S_v}{2}$};
+\foreach \cy/\outset in {40/X_{ij},55/X_{ie},71/C_v}
+  \node[anchor=west] at (299,\cy){$\times\;{\color{CPred}\outset}$};
+\draw[rule] (232,81)--(344,81);
+\draw[rule,densely dashed] (288,81)--(288,88);
+\node at (288,96){\S\ref{sec:views}\enspace Conjunctive witnesses $(F_e,D_e)$};
+% A single relation serves three access paths. Only B exports to C.
+\draw[rule] (348,34)--(352,34)--(352,77)--(348,77)
+            (352,55.5)--(365,55.5) (365,29)--(365,85);
+\foreach \cy in {29,55.5,85}
+  \draw[link] (365,\cy)--(378,\cy);
+\foreach \plan/\liney/\desc/\task in
+ {A/29/Residual aggregation/Weighted census,
+  B/55.5/Implicit CSR join/Restricted bank,
+  C/85/Persistent index/Reweight and explain}{
+  \node[anchor=west,font=\small\bfseries] at (381,\liney){Plan \plan};
+  \node[anchor=west] at (413,\liney-3.8){\desc};
+  \node[anchor=west,font=\small\itshape] at (413,\liney+6.5){\task};}
+\draw[link,densely dashed] (477,52)--(501,52)--(501,81)--(474,81);
+\node[minor,anchor=east] at (497,68){export};
+\draw[CPslate,line width=.55pt] (1,105)--(503,105);
+\foreach \px/\stage/\desc in {47/Discover/First deficits,143/Factorize/Products and stars,244/Generalize/Witness unions,348/Certify/Safe substitution,452/Persist/Effective edge IDs}{
+  \node[font=\small\sffamily\bfseries,text=CPblue] at (\px,113){\stage};
+  \node[font=\small] at (\px,124){\desc};}
+\foreach \px in {95,193,295,401} \draw[CPslate!65,line width=.45pt] (\px,110)--(\px,128);
+\end{tikzpicture}

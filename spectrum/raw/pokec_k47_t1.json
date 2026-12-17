@@ -6,7 +6,7 @@
   "stderr": "pokec_k47_t1.stderr",
   "process": {
     "argv": [
-      "./bin/frozen",
+      "./bin/pinned",
       "./graphs/pokec/graph.u32",
       "47",
       "0",

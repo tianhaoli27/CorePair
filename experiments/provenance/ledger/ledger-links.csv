@@ -1,0 +1,1037 @@
+id,kind,page,local_files,scope
+CP0001,Theory,1–2,checks/source-code.sha256|checks/figure1.py|validation/src/decouple_atlas.cpp,Manuscript reference with local supporting evidence
+CP0002,Theory,2,checks/source-code.sha256|checks/figure1.py|validation/src/decouple_atlas.cpp,Manuscript reference with local supporting evidence
+CP0003,Theory,2,checks/source-code.sha256|checks/figure1.py|validation/src/decouple_atlas.cpp,Manuscript reference with local supporting evidence
+CP0004,Theory,2,checks/source-code.sha256|checks/figure1.py|validation/src/decouple_atlas.cpp,Manuscript reference with local supporting evidence
+CP0005,Theory,3,checks/source-code.sha256|checks/figure1.py|validation/src/decouple_atlas.cpp,Manuscript reference with local supporting evidence
+CP0006,Theory,3,checks/source-code.sha256|checks/figure1.py|validation/src/decouple_atlas.cpp,Manuscript reference with local supporting evidence
+CP0007,Theory,3,checks/source-code.sha256|checks/figure1.py|validation/src/decouple_atlas.cpp,Manuscript reference with local supporting evidence
+CP0008,Theory,3,checks/source-code.sha256|factors/index.hpp|residual/residual_guarded.cpp,Manuscript reference with local supporting evidence
+CP0009,Theory,3,checks/source-code.sha256|factors/index.hpp|residual/residual_guarded.cpp,Manuscript reference with local supporting evidence
+CP0010,Theory,4,checks/source-code.sha256|factors/index.hpp|residual/residual_guarded.cpp,Manuscript reference with local supporting evidence
+CP0011,Theory,4,checks/source-code.sha256|factors/index.hpp|residual/residual_guarded.cpp,Manuscript reference with local supporting evidence
+CP0012,Theory,3–4,checks/source-code.sha256|checks/figure1.py|validation/src/decouple_atlas.cpp|factors/index.hpp|residual/residual_guarded.cpp,Manuscript reference with local supporting evidence
+CP0013,Theory,4,checks/source-code.sha256|checks/figure1.py|validation/src/decouple_atlas.cpp|factors/index.hpp|residual/residual_guarded.cpp,Manuscript reference with local supporting evidence
+CP0014,Theory,4,checks/source-code.sha256|factors/index.hpp|residual/residual_guarded.cpp,Manuscript reference with local supporting evidence
+CP0015,Theory,4,tables/table1.tex|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0016,Theory,5,checks/source-code.sha256|factors/index.hpp|residual/residual_guarded.cpp,Manuscript reference with local supporting evidence
+CP0017,Theory,5,checks/source-code.sha256|factors/index.hpp|residual/residual_guarded.cpp,Manuscript reference with local supporting evidence
+CP0018,Theory,5,checks/source-code.sha256|factors/index.hpp|residual/residual_guarded.cpp,Manuscript reference with local supporting evidence
+CP0019,Theory,5,checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0020,Theory,5,sampling/results/raw/V.jsonl|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0021,Theory,8,checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0022,Theory,9,checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0023,Theory,10,checks/source-code.sha256|validation/scripts/logic.py|validation/scripts/certificates.py|validation/scripts/cuts.py,Manuscript reference with local supporting evidence
+CP0024,Theory,10,checks/source-code.sha256|validation/scripts/logic.py|validation/scripts/certificates.py|validation/scripts/cuts.py,Manuscript reference with local supporting evidence
+CP0025,Theory,11,checks/source-code.sha256|validation/scripts/logic.py|validation/scripts/certificates.py|validation/scripts/cuts.py,Manuscript reference with local supporting evidence
+CP0026,Theory,11,checks/source-code.sha256|validation/scripts/logic.py|validation/scripts/certificates.py|validation/scripts/cuts.py,Manuscript reference with local supporting evidence
+CP0027,Theory,11,validation/results/raw/truss-oracle.json|checks/source-code.sha256|validation/scripts/logic.py|validation/scripts/certificates.py|validation/scripts/cuts.py,Manuscript reference with local supporting evidence
+CP0028,Theory,11,checks/source-code.sha256|validation/scripts/logic.py|validation/scripts/certificates.py|validation/scripts/cuts.py,Manuscript reference with local supporting evidence
+CP0029,Theory,11,checks/source-code.sha256|validation/scripts/logic.py|validation/scripts/certificates.py|validation/scripts/cuts.py,Manuscript reference with local supporting evidence
+CP0030,Theory,12,validation/results/raw/cuts.json|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0031,Theory,12,checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0032,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0033,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0034,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0035,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0036,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0037,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0038,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0039,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0040,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0041,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0042,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0043,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0044,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0045,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0046,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0047,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0048,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0049,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0050,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0051,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0052,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0053,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0054,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0055,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0056,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0057,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0058,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0059,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0060,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0061,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0062,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0063,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0064,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0065,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0066,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0067,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0068,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0069,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0070,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0071,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0072,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0073,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0074,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0075,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0076,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0077,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0078,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0079,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0080,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0081,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0082,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0083,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0084,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0085,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0086,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0087,Table,6,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0088,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0089,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0090,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0091,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0092,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0093,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0094,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0095,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0096,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0097,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0098,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0099,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0100,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0101,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0102,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0103,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0104,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0105,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0106,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0107,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0108,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0109,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0110,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0111,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0112,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0113,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0114,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0115,Table,6,residual/comparisons.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0116,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0117,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0118,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0119,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0120,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0121,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0122,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0123,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0124,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0125,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0126,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0127,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0128,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0129,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0130,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0131,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0132,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0133,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0134,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0135,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0136,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0137,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0138,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0139,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0140,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0141,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0142,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0143,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0144,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0145,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0146,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0147,Table,7,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0148,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0149,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0150,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0151,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0152,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0153,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0154,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0155,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0156,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0157,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0158,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0159,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0160,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0161,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0162,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0163,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0164,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0165,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0166,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0167,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0168,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0169,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0170,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0171,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0172,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0173,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0174,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0175,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0176,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0177,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0178,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0179,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0180,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0181,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0182,Table,8,paper/point_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0183,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0184,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0185,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0186,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0187,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0188,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0189,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0190,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0191,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0192,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0193,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0194,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0195,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0196,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0197,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0198,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0199,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0200,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0201,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0202,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0203,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0204,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0205,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0206,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0207,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0208,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0209,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0210,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0211,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0212,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0213,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0214,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0215,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0216,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0217,Table,9,paper/mixed_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0218,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0219,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0220,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0221,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0222,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0223,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0224,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0225,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0226,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0227,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0228,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0229,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0230,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0231,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0232,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0233,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0234,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0235,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0236,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0237,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0238,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0239,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0240,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0241,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0242,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0243,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0244,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0245,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0246,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0247,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0248,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0249,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0250,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0251,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0252,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0253,Table,Supp. 1,paper/bank_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0254,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0255,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0256,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0257,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0258,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0259,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0260,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0261,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0262,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0263,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0264,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0265,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0266,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0267,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0268,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0269,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0270,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0271,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0272,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0273,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0274,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0275,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0276,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0277,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0278,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0279,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0280,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0281,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0282,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0283,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0284,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0285,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0286,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0287,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0288,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0289,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0290,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0291,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0292,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0293,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0294,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0295,Table,9,paper/protection_table.py|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0296,Table,11,recursive/scripts/sources.json|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0297,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0298,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0299,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0300,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0301,Table,11,recursive/scripts/sources.json|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0302,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0303,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0304,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0305,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0306,Table,11,recursive/results/density-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0307,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0308,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0309,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0310,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0311,Table,11,recursive/results/pokec-graph.json|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0312,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0313,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0314,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0315,Table,11,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py,Source map
+CP0316,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0317,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0318,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0319,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0320,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0321,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0322,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0323,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0324,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0325,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0326,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0327,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0328,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0329,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0330,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0331,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0332,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0333,Measurement,8,recursive/results/core-summary.csv|checks/measurements.tsv,Source map
+CP0334,Measurement,8,recursive/results/archive52.txt|checks/measurements.tsv|point_lookup/queries.txt|recursive/results/corepoints-callback.csv|recursive/results/corepoints-original.csv,Source map
+CP0335,Measurement,8,recursive/results/corepoints-callback.csv|checks/measurements.tsv,Source map
+CP0336,Measurement,8,recursive/results/corepoints-callback.csv|checks/measurements.tsv,Source map
+CP0337,Measurement,8,recursive/results/corepoints-callback.csv|checks/measurements.tsv,Source map
+CP0338,Measurement,8,recursive/results/corepoints-callback.csv|checks/measurements.tsv,Source map
+CP0339,Measurement,8,recursive/results/corepoints-callback.csv|checks/measurements.tsv,Source map
+CP0340,Measurement,8,recursive/results/corepoints-callback.csv|checks/measurements.tsv,Source map
+CP0341,Measurement,8,recursive/results/corepoints-callback.csv|checks/measurements.tsv,Source map
+CP0342,Measurement,8,recursive/results/corepoints-callback.csv|checks/measurements.tsv,Source map
+CP0343,Measurement,8,recursive/results/corepoints-callback.csv|checks/measurements.tsv,Source map
+CP0344,Measurement,8,recursive/results/corepoints-callback.csv|checks/measurements.tsv,Source map
+CP0345,Measurement,8,recursive/results/corepoints-original.csv|checks/measurements.tsv,Source map
+CP0346,Measurement,11,validation/results/raw/logic.json|checks/measurements.tsv,Source map
+CP0347,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0348,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0349,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0350,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0351,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0352,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0353,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0354,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0355,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0356,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0357,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0358,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0359,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0360,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0361,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0362,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0363,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0364,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0365,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0366,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0367,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0368,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0369,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0370,Measurement,11,recursive/results/ablation-summary.csv|checks/measurements.tsv,Source map
+CP0371,Measurement,11,recursive/results/signature-audit.jsonl|checks/measurements.tsv,Source map
+CP0372,Measurement,11,recursive/results/signature-audit.jsonl|checks/measurements.tsv,Source map
+CP0373,Measurement,11,recursive/results/signature-audit.jsonl|checks/measurements.tsv,Source map
+CP0374,Measurement,11,recursive/results/signature-audit.jsonl|checks/measurements.tsv,Source map
+CP0375,Measurement,11,recursive/results/pokec-graph.json|checks/measurements.tsv,Source map
+CP0376,Measurement,11,recursive/results/pokec-graph.json|checks/measurements.tsv,Source map
+CP0377,Measurement,11,recursive/results/stress-summary.csv|checks/measurements.tsv,Source map
+CP0378,Measurement,11,recursive/results/main-summary.csv|checks/measurements.tsv,Source map
+CP0379,Measurement,11,recursive/results/main-summary.csv|checks/measurements.tsv,Source map
+CP0380,Measurement,11,recursive/results/stress-summary.csv|checks/measurements.tsv,Source map
+CP0381,Measurement,11,recursive/results/density-summary.csv|checks/measurements.tsv,Source map
+CP0382,Measurement,11,recursive/results/density-summary.csv|checks/measurements.tsv,Source map
+CP0383,Measurement,11,recursive/results/density-summary.csv|checks/measurements.tsv,Source map
+CP0384,Measurement,11,recursive/results/density-summary.csv|checks/measurements.tsv,Source map
+CP0385,Measurement,11,recursive/results/phase-brackets.jsonl|checks/measurements.tsv|recursive/results/density.jsonl|recursive/results/density-extra.jsonl|recursive/results/phase-confirm.jsonl|recursive/results/phase-confirm-medians.jsonl|recursive/results/phase-validation.jsonl|recursive/results/phase-validation-metrics.jsonl|recursive/results/phase-envelope.jsonl|scripts/verify_grid.py,Source map
+CP0386,Measurement,11,recursive/results/phase-brackets.jsonl|checks/measurements.tsv|recursive/results/density.jsonl|recursive/results/density-extra.jsonl|recursive/results/phase-confirm.jsonl|recursive/results/phase-confirm-medians.jsonl|recursive/results/phase-validation.jsonl|recursive/results/phase-validation-metrics.jsonl|recursive/results/phase-envelope.jsonl|scripts/verify_grid.py,Source map
+CP0387,Measurement,11,recursive/results/phase-envelope.jsonl|checks/measurements.tsv|recursive/results/density.jsonl|recursive/results/density-extra.jsonl|recursive/results/phase-confirm.jsonl|recursive/results/phase-confirm-medians.jsonl|recursive/results/phase-validation.jsonl|recursive/results/phase-validation-metrics.jsonl|recursive/results/phase-brackets.jsonl|scripts/verify_grid.py,Source map
+CP0388,Measurement,11,recursive/results/phase-envelope.jsonl|checks/measurements.tsv|recursive/results/density.jsonl|recursive/results/density-extra.jsonl|recursive/results/phase-confirm.jsonl|recursive/results/phase-confirm-medians.jsonl|recursive/results/phase-validation.jsonl|recursive/results/phase-validation-metrics.jsonl|recursive/results/phase-brackets.jsonl|scripts/verify_grid.py,Source map
+CP0389,Measurement,11,recursive/results/innovation-summary.csv|checks/measurements.tsv,Source map
+CP0390,Measurement,11,recursive/results/innovation-summary.csv|checks/measurements.tsv,Source map
+CP0391,Measurement,11,recursive/results/guard-checks.jsonl|checks/measurements.tsv,Source map
+CP0392,Measurement,11,recursive/results/path-summary.csv|checks/measurements.tsv,Source map
+CP0393,Measurement,11,recursive/results/path-summary.csv|checks/measurements.tsv,Source map
+CP0394,Measurement,11,recursive/results/path-summary.csv|checks/measurements.tsv,Source map
+CP0395,Measurement,11,recursive/results/path-summary.csv|checks/measurements.tsv,Source map
+CP0396,Measurement,11,recursive/results/path-summary.csv|checks/measurements.tsv,Source map
+CP0397,Measurement,11,recursive/results/path-summary.csv|checks/measurements.tsv,Source map
+CP0398,Measurement,11,recursive/results/fan-summary.csv|checks/measurements.tsv,Source map
+CP0399,Measurement,11,recursive/results/fan-summary.csv|checks/measurements.tsv,Source map
+CP0400,Measurement,11,recursive/results/fan-summary.csv|checks/measurements.tsv,Source map
+CP0401,Measurement,11,recursive/results/fan-summary.csv|checks/measurements.tsv,Source map
+CP0402,Measurement,11,recursive/results/point-sim-checks.jsonl|checks/measurements.tsv,Source map
+CP0403,Measurement,12,recursive/results/point-sim-checks.jsonl|checks/measurements.tsv,Source map
+CP0404,Measurement,12,recursive/results/point-sim-checks.jsonl|checks/measurements.tsv,Source map
+CP0405,Measurement,12,recursive/results/session-summary.csv|checks/measurements.tsv,Source map
+CP0406,Measurement,12,recursive/results/session-summary.csv|checks/measurements.tsv,Source map
+CP0407,Measurement,12,recursive/results/session-summary.csv|checks/measurements.tsv,Source map
+CP0408,Measurement,12,recursive/results/session-after-compile-crossing.csv|checks/measurements.tsv,Source map
+CP0409,Measurement,12,recursive/results/session-break-even.csv|checks/measurements.tsv,Source map
+CP0410,Measurement,12,recursive/results/point-summary.csv|checks/measurements.tsv,Source map
+CP0411,Measurement,12,recursive/results/point-summary.csv|checks/measurements.tsv,Source map
+CP0412,Measurement,12,recursive/results/point-summary.csv|checks/measurements.tsv,Source map
+CP0413,Measurement,12,recursive/results/point-summary.csv|checks/measurements.tsv,Source map
+CP0414,Measurement,12,recursive/results/raw-point-checks.jsonl|checks/measurements.tsv,Source map
+CP0415,Measurement,12,recursive/results/independent-session-checks.jsonl|checks/measurements.tsv,Source map
+CP0416,Measurement,10,recursive/results/fig-a-trace.csv|checks/measurements.tsv,Source map
+CP0417,Measurement,10,recursive/results/fig-a-trace.csv|checks/measurements.tsv,Source map
+CP0418,Measurement,10,recursive/results/fig-a-trace.csv|checks/measurements.tsv,Source map
+CP0419,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0420,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0421,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0422,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0423,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0424,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0425,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0426,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0427,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0428,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0429,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0430,Measurement,6,checks/pairs.csv|checks/measurements.tsv,Source map
+CP0431,Measurement,11,recursive/scripts/sources.json|checks/measurements.tsv,Source map
+CP0432,Measurement,11,recursive/scripts/sources.json|checks/measurements.tsv,Source map
+CP0433,Measurement,11,recursive/results/innovation-oracle.json|checks/measurements.tsv,Source map
+CP0434,Measurement,11,recursive/results/innovation-oracle.json|checks/measurements.tsv,Source map
+CP0435,Measurement,11,recursive/results/innovation-oracle.json|checks/measurements.tsv,Source map
+CP0436,Measurement,11,recursive/results/innovation-oracle.json|checks/measurements.tsv,Source map
+CP0437,Measurement,11,recursive/results/density-summary.csv|checks/measurements.tsv,Source map
+CP0438,Measurement,11,recursive/results/density-summary.csv|checks/measurements.tsv,Source map
+CP0439,Measurement,Derived,recursive/results/density.jsonl|checks/measurements.tsv,Source map
+CP0440,Measurement,1,history/CorePair_PVLDB_Artifact.zip|tables/table4.tex|checks/measurements.tsv,Source map
+CP0441,Measurement,1,history/CorePair_PVLDB_Artifact.zip|tables/table4.tex|checks/measurements.tsv,Source map
+CP0442,Core,1,history/CorePair_Pokec_CrossPlatform_Data.zip,Source map
+CP0443,Core,1,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0444,Core,2,figures/01_overview.tex|checks/figure1.py,Source map
+CP0445,Core,3,figures/02_cascade.tex,Source map
+CP0446,Core,5,spectrum/raw/spectrum.csv,Source map
+CP0447,Core,5,recursive/results/pokec-graph.json|spectrum/raw/spectrum.csv,Source map
+CP0448,Core,5,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0449,Core,5,history/CorePair_Pokec_CrossPlatform_Data.zip|spectrum/raw/spectrum.csv,Source map
+CP0450,Core,5,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0451,Core,6,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0452,Core,6,history/CorePair_PVLDB_Artifact.zip|checks/pairs.csv,Source map
+CP0453,Core,6,residual/summary.csv,Source map
+CP0454,Core,6,residual/comparisons.csv|residual/guarded_results/jobs.jsonl.gz,Source map
+CP0455,Core,6,residual/summary.csv,Source map
+CP0456,Core,7,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0457,Core,7,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0458,Core,7,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0459,Core,7,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0460,Core,7,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0461,Core,7,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0462,Core,7,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0463,Core,7,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0464,Core,8,spectrum/raw/spectrum.csv,Source map
+CP0465,Core,8,spectrum/raw/max_shell/summary.csv,Source map
+CP0466,Core,8,spectrum/raw/dblp.cores.csv,Source map
+CP0467,Core,8,factors/results/sharing_summary.csv,Source map
+CP0468,Core,8,factors/results/sharing_summary.csv,Source map
+CP0469,Core,8,factors/results/layout_summary.csv,Source map
+CP0470,Core,8,factors/results/point_summary.csv,Source map
+CP0471,Core,8,mixed/results/atlas.json,Source map
+CP0472,Core,9,mixed/results/amazon5_ledgers.csv|mixed/results/astro10_ledgers.csv|mixed/results/dblp10_ledgers.csv|mixed/results/livejournal8_ledgers.csv|mixed/results/pokec24_ledgers.csv|mixed/results/pokec8_ledgers.csv|mixed/results/wiki10_ledgers.csv|mixed/results/youtube8_ledgers.csv|weights/results/weighted_rows_amazon5.csv|weights/results/weighted_rows_astro10.csv|weights/results/weighted_rows_dblp10.csv|weights/results/weighted_rows_pokec24.csv|weights/results/weighted_rows_pokec8.csv|weights/results/weighted_rows_wiki10.csv|weights/results/weighted_rows_youtube8.csv|weights/results/bank_rows_amazon5.csv|weights/results/bank_rows_astro10.csv|weights/results/bank_rows_dblp10.csv|weights/results/bank_rows_pokec24.csv|weights/results/bank_rows_pokec8.csv|weights/results/bank_rows_wiki10.csv|weights/results/bank_rows_youtube8.csv|mixed/verify.py|scripts/verify_controls.py,Source map
+CP0473,Core,9,mixed/results/session_summary.csv,Source map
+CP0474,Core,9,mixed/results/session_summary.csv,Source map
+CP0475,Core,9,mixed/results/bank_projection.csv,Source map
+CP0476,Core,9,history/CorePair_PVLDB_Artifact.zip,Source map
+CP0477,Core,9,protection/results/policy_scope.csv,Source map
+CP0478,Core,9,protection/results/policy_outcomes.csv,Source map
+CP0479,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0480,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0481,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0482,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0483,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0484,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0485,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0486,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0487,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0488,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0489,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0490,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0491,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0492,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0493,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0494,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0495,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0496,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0497,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0498,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0499,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0500,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0501,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0502,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0503,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0504,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0505,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0506,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0507,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0508,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0509,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0510,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0511,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0512,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0513,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0514,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0515,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0516,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0517,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0518,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0519,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0520,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0521,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0522,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0523,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0524,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0525,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0526,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0527,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0528,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0529,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0530,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0531,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0532,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0533,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0534,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0535,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0536,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0537,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0538,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0539,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0540,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0541,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0542,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0543,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0544,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0545,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0546,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0547,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0548,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0549,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0550,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0551,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0552,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0553,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0554,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0555,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0556,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0557,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0558,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0559,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0560,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0561,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0562,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0563,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0564,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0565,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0566,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0567,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0568,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0569,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0570,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0571,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0572,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0573,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0574,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0575,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0576,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0577,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0578,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0579,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0580,Plot,Supp. 1,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0581,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0582,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0583,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0584,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0585,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0586,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0587,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0588,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0589,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0590,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0591,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0592,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0593,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0594,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0595,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0596,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0597,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0598,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0599,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0600,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0601,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0602,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0603,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0604,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0605,Plot,8,spectrum/raw/spectrum.csv|plots/values.json|plots/collect.py,Source map
+CP0606,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0607,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0608,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0609,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0610,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0611,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0612,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0613,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0614,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0615,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0616,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0617,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0618,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0619,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0620,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0621,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0622,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0623,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0624,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0625,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0626,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0627,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0628,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0629,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0630,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0631,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0632,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0633,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0634,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0635,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0636,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0637,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0638,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0639,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0640,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0641,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0642,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0643,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0644,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0645,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0646,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0647,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0648,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0649,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0650,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0651,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0652,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0653,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0654,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0655,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0656,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0657,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0658,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0659,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0660,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0661,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0662,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0663,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0664,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0665,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0666,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0667,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0668,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0669,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0670,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0671,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0672,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0673,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0674,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0675,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0676,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0677,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0678,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0679,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0680,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0681,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0682,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0683,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0684,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0685,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0686,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0687,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0688,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0689,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0690,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0691,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0692,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0693,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0694,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0695,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0696,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0697,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0698,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0699,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0700,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0701,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0702,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0703,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0704,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0705,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0706,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0707,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0708,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0709,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0710,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0711,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0712,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0713,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0714,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0715,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0716,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0717,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0718,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0719,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0720,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0721,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0722,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0723,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0724,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0725,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0726,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0727,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0728,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0729,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0730,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0731,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0732,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0733,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0734,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0735,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0736,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0737,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0738,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0739,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0740,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0741,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0742,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0743,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0744,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0745,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0746,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0747,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0748,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0749,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0750,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0751,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0752,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0753,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0754,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0755,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0756,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0757,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0758,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0759,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0760,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0761,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0762,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0763,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0764,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0765,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0766,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0767,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0768,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0769,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0770,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0771,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0772,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0773,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0774,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0775,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0776,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0777,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0778,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0779,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0780,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0781,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0782,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0783,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0784,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0785,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0786,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0787,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0788,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0789,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0790,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0791,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0792,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0793,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0794,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0795,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0796,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0797,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0798,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0799,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0800,Plot,9,mixed/results/prefix_medians.csv|plots/values.json|plots/collect.py,Source map
+CP0801,Plot,10,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0802,Plot,10,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0803,Plot,10,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0804,Plot,10,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0805,Plot,10,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0806,Plot,10,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0807,Plot,10,history/CorePair_PVLDB_Artifact.zip|plots/values.json|plots/collect.py,Source map
+CP0808,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0809,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0810,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0811,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0812,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0813,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0814,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0815,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0816,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0817,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0818,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0819,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0820,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0821,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0822,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0823,Plot,12,recursive/results/density-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0824,Plot,12,recursive/results/phase-brackets.jsonl|plots/values.json|plots/collect.py|recursive/results/density.jsonl|recursive/results/density-extra.jsonl|recursive/results/phase-confirm.jsonl|recursive/results/phase-confirm-medians.jsonl|recursive/results/phase-validation.jsonl|recursive/results/phase-validation-metrics.jsonl|recursive/results/phase-envelope.jsonl|scripts/verify_grid.py,Source map
+CP0825,Plot,12,recursive/results/phase-brackets.jsonl|plots/values.json|plots/collect.py|recursive/results/density.jsonl|recursive/results/density-extra.jsonl|recursive/results/phase-confirm.jsonl|recursive/results/phase-confirm-medians.jsonl|recursive/results/phase-validation.jsonl|recursive/results/phase-validation-metrics.jsonl|recursive/results/phase-envelope.jsonl|scripts/verify_grid.py,Source map
+CP0826,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0827,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0828,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0829,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0830,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0831,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0832,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0833,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0834,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0835,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0836,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0837,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0838,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0839,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0840,Plot,12,recursive/results/fan-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0841,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0842,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0843,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0844,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0845,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0846,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0847,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0848,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0849,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0850,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0851,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0852,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0853,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0854,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0855,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0856,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0857,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0858,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0859,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0860,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0861,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0862,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0863,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0864,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0865,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0866,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0867,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0868,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0869,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0870,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0871,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0872,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0873,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0874,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0875,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0876,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0877,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0878,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0879,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0880,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0881,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0882,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0883,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0884,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0885,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0886,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0887,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0888,Plot,12,recursive/results/session-summary.csv|plots/values.json|plots/collect.py,Source map
+CP0889,Screen,6,sampling/results/raw/V.jsonl|sampling/results/processed/V.csv|sampling/scripts/process.py,Source map
+CP0890,Screen,6,sampling/results/raw/V.jsonl|sampling/results/processed/V.csv|sampling/scripts/process.py,Source map
+CP0891,Screen,6,sampling/results/raw/V.jsonl|sampling/results/processed/V.csv|sampling/scripts/process.py,Source map
+CP0892,Screen,6,sampling/results/raw/V.jsonl|sampling/results/processed/V.csv|sampling/scripts/process.py,Source map
+CP0893,Screen,6,sampling/results/raw/V.jsonl|sampling/results/processed/V.csv|sampling/scripts/process.py,Source map
+CP0894,Screen,6,sampling/results/raw/V.jsonl|sampling/results/processed/V.csv|sampling/scripts/process.py,Source map
+CP0895,Screen,6,sampling/results/raw/V.jsonl|sampling/results/processed/V.csv|sampling/scripts/process.py,Source map
+CP0896,Screen,6,sampling/results/raw/V.jsonl|sampling/results/processed/V.csv|sampling/scripts/process.py,Source map
+CP0897,Screen,6,sampling/results/raw/V.jsonl|sampling/results/processed/V.csv|sampling/scripts/process.py,Source map
+CP0898,Screen,6,sampling/results/raw/V.jsonl|sampling/results/processed/V.csv|sampling/scripts/process.py,Source map
+CP0899,Screen,6,sampling/results/raw/V.jsonl|sampling/results/processed/V.csv|sampling/scripts/process.py,Source map
+CP0900,Controlled,7,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0901,Controlled,7,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0902,Controlled,7,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0903,Controlled,7,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0904,Controlled,7,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0905,Controlled,7,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0906,Controlled,7,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0907,Controlled,7,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0908,Controlled,7,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0909,Controlled,7,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0910,Controlled,7,validation/results/processed/D_gaps.csv|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0911,Controlled,7,validation/results/processed/D_gaps.csv|validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0912,Controlled,6–7,validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0913,Controlled,"1,6–7",validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0914,Controlled,6–7,validation/results/processed/D_cells.csv|plots/supports.json,Source map
+CP0915,Oracle,11,validation/results/raw/truss-oracle.json,Source map
+CP0916,Oracle,7,validation/results/raw/decouple-oracle.json,Source map
+CP0917,Oracle,11,validation/results/raw/cuts.json,Source map
+CP0918,Oracle,11,validation/results/raw/logic.json,Source map
+CP0919,Trace,10,recursive/results/fig-a-trace.csv|validation/results/raw/triple.csv,Source map
+CP0920,Trace,10,recursive/results/fig-a-trace.csv|validation/results/raw/triple.csv,Source map
+CP0921,Trace,10,recursive/results/fig-a-trace.csv|validation/results/raw/triple.csv,Source map
+CP0922,Trace,10,recursive/results/fig-a-trace.csv|validation/results/raw/triple.csv,Source map
+CP0923,Trace,10,recursive/results/fig-a-trace.csv|validation/results/raw/triple.csv,Source map
+CP0924,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0925,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0926,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0927,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0928,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0929,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0930,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0931,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0932,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0933,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0934,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0935,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0936,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0937,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0938,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0939,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0940,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0941,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0942,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0943,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0944,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0945,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0946,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0947,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0948,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0949,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0950,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0951,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0952,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0953,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0954,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0955,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0956,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0957,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0958,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0959,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0960,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0961,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0962,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0963,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0964,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0965,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0966,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0967,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0968,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0969,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0970,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0971,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0972,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0973,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0974,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0975,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0976,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0977,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0978,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0979,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0980,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0981,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0982,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0983,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0984,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0985,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0986,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0987,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0988,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0989,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0990,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0991,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0992,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0993,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0994,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0995,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0996,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0997,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0998,Phase,Supp. 2,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP0999,Phase,Supp. 2,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1000,Phase,Supp. 2,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1001,Phase,Supp. 2,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1002,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1003,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1004,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1005,Phase,Source data,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1006,Phase,Supp. 2,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1007,Phase,Supp. 2,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1008,Phase,Supp. 2,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1009,Phase,Supp. 2,sampling/results/processed/phase-medians.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1010,Screen,Supp. 2,sampling/results/processed/V.csv|sampling/results/raw/V.jsonl|sampling/scripts/process.py,Source map
+CP1011,Timing,6,sampling/src/significance.cpp|sampling/ordered.patch|sampling/scripts/make_cv.py,Source map
+CP1012,Theory,5,validation/results/processed/B_census.csv|sampling/results/processed/V.csv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP1013,Validation,6 / Supp. 2,sampling/results/checks.json,Source map
+CP1014,Validation,6,sampling/results/processed/V.csv|plots/supports.json,Source map
+CP1015,Theory,"1,12",history/CorePair_Pokec_CrossPlatform_Data.zip|checks/additional.json|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP1016,Abstract,1,history/CorePair_PVLDB_Artifact.zip|tables/table4.tex|checks/measurements.tsv|checks/table-source-checks.tsv|scripts/tables.py|checks/abstract-evidence.tsv,Source map
+CP1017,Abstract,1,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json|checks/abstract-evidence.tsv,Source map
+CP1018,Abstract,1,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json|checks/abstract-evidence.tsv,Source map
+CP1019,Abstract,1,validation/results/processed/D_cells.csv|plots/supports.json|checks/abstract-evidence.tsv,Source map
+CP1020,Abstract,1,history/CorePair_PVLDB_Artifact.zip|checks/table-source-checks.tsv|scripts/tables.py|checks/abstract-evidence.tsv,Source map
+CP1021,Abstract,1,history/CorePair_PVLDB_Artifact.zip|tables/table4.tex|checks/measurements.tsv|checks/table-source-checks.tsv|scripts/tables.py|checks/abstract-evidence.tsv,Source map
+CP1022,Abstract,1,recursive/results/ablation-summary.csv|checks/table-source-checks.tsv|scripts/tables.py|checks/measurements.tsv|checks/abstract-evidence.tsv,Source map
+CP1023,Abstract,1,recursive/results/pokec-graph.json|checks/measurements.tsv|checks/table-source-checks.tsv|scripts/tables.py|checks/abstract-evidence.tsv,Source map
+CP1024,Abstract,1,recursive/results/main-summary.csv|checks/measurements.tsv|checks/abstract-evidence.tsv,Source map
+CP1025,Abstract,1,recursive/results/main-summary.csv|checks/measurements.tsv|checks/abstract-evidence.tsv,Source map
+CP1026,Measurement,11,recursive/results/point-sim-checks.jsonl|checks/measurements.tsv,Source map
+CP1027,Abstract,1,recursive/results/session-after-compile-crossing.csv|checks/measurements.tsv|checks/abstract-evidence.tsv,Source map
+CP1028,Abstract,1,checks/source-code.sha256|checks/figure1.py|validation/src/decouple_atlas.cpp|factors/index.hpp|residual/residual_guarded.cpp|checks/abstract-evidence.tsv,Source map
+CP1029,Abstract,1,checks/source-code.sha256|checks/figure1.py|validation/src/decouple_atlas.cpp|factors/index.hpp|residual/residual_guarded.cpp|checks/abstract-evidence.tsv,Source map
+CP1030,Abstract,1,checks/source-code.sha256|validation/scripts/logic.py|validation/scripts/certificates.py|validation/scripts/cuts.py|checks/abstract-evidence.tsv,Source map
+CP1031,Abstract,1,checks/source-code.sha256|validation/scripts/logic.py|validation/scripts/certificates.py|validation/scripts/cuts.py|recursive/results/ablation-summary.csv|checks/measurements.tsv|checks/abstract-evidence.tsv,Source map
+CP1032,Example,2,checks/figure1.py|checks/figure1.json,Source map
+CP1033,Example,2,checks/figure1.py|checks/figure1.json,Source map
+CP1034,Example,2,checks/figure1.py|checks/figure1.json,Source map
+CP1035,Example,2,checks/figure1.py|checks/figure1.json,Source map
+CP1036,Example,2,checks/figure1.py|checks/figure1.json,Source map

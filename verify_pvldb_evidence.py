@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the final CorePair package offline, including its frozen predecessor by default."""
+"""Verify the final CorePair package offline, including its pinned predecessor by default."""
 import argparse
 import io
 import hashlib
@@ -13,7 +13,7 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent
 PREVIOUS = 'CorePair_PVLDB_Artifact.zip'
-FROZEN = 'CorePair_Pokec_CrossPlatform_Data.zip'
+PINNED = 'CorePair_Pokec_CrossPlatform_Data.zip'
 
 def sha(path):
     with path.open('rb') as f:
@@ -32,7 +32,7 @@ def verify_manifest():
         indexed.add(name)
     return len(indexed)
 
-def verify_archived_manifest(archive):
+def verify_recorded_manifest(archive):
     """Authenticate every member, including manifests inside embedded ZIP files."""
     with ZipFile(archive) as z:
         entries = [e for e in z.infolist() if not e.is_dir()]
@@ -58,7 +58,7 @@ def verify_archived_manifest(archive):
             if actual != expected:
                 raise ValueError('Archive digest mismatch: ' + name)
             if name.lower().endswith('.zip'):
-                count += verify_archived_manifest(io.BytesIO(z.read(name)))
+                count += verify_recorded_manifest(io.BytesIO(z.read(name)))
         return count
 
 
@@ -92,7 +92,7 @@ def build_check(scratch):
     mixed={}
     for name in ('weighted_rca','session'):
         binary=scratch/(name+'.exe')
-        run(['g++','-O3','-DNDEBUG','-std=c++20','-I',ROOT/'residual/frozen',ROOT/'mixed'/(name+'.cpp'),'-o',binary,'-lcrypto'])
+        run(['g++','-O3','-DNDEBUG','-std=c++20','-I',ROOT/'residual/pinned',ROOT/'mixed'/(name+'.cpp'),'-o',binary,'-lcrypto'])
         mixed[name]=binary
     session_report=json.loads(py(ROOT/'mixed/verify.py','--builder',executables['exporter'],'--weighted',executables['weights'],
         '--rca',mixed['weighted_rca'],'--session',mixed['session'],'--scratch',scratch/'mixed-check'))
@@ -105,7 +105,7 @@ def build_check(scratch):
                            '--weighted-file',weighted_file,'--session',mixed['session'],'--scratch',scratch))
     for name,actual in [('wide_cycle',wide),('index_identity',identity)]:
         if actual!=json.loads((ROOT/'review'/(name+'.json')).read_text()):
-            raise ValueError(name+' regression differs from the archived release')
+            raise ValueError(name+' regression differs from the recorded release')
     return len(json.loads(out.read_text())['fixtures']),session_report,wide,identity
 
 def check_all(history,replay_history):
@@ -114,14 +114,14 @@ def check_all(history,replay_history):
     for f in config['predecessor_files']:
         p=history/Path(f['path']).name
         if p.stat().st_size!=f['bytes'] or sha(p)!=f['sha256']:raise ValueError('Unexpected historical archive: '+p.name)
-    nested = sum(verify_archived_manifest(history / Path(item['path']).name)
+    nested = sum(verify_recorded_manifest(history / Path(item['path']).name)
                  for item in config['predecessor_files'])
     expected_manifests = config['historical_archive_manifests']
     if nested != expected_manifests:
         raise ValueError(f'Expected {expected_manifests} manifests inside the historical archives')
     print(f'Verified {nested} historical archive manifests', flush=True)
-    for f in config['frozen_solver_sources']:
-        if sha(ROOT/f['path'])!=f['sha256']:raise ValueError('Unexpected frozen solver: '+f['path'])
+    for f in config['pinned_solver_sources']:
+        if sha(ROOT/f['path'])!=f['sha256']:raise ValueError('Unexpected pinned solver: '+f['path'])
     with tempfile.TemporaryDirectory(prefix='corepair-final-') as temp:
         scratch=Path(temp).resolve()
         prior=history/PREVIOUS
@@ -132,13 +132,13 @@ def check_all(history,replay_history):
         old=scratch/'CorePair_PVLDB_Artifact'
         steps=[
             ('Measured source, binary and input identities','review/verify_measurements.py',[]),
-            ('point query and index','factors/verify_factors.py',['--frozen-census',old/'legacy/results/full_census.csv']),
+            ('point query and index','factors/verify_factors.py',['--pinned-census',old/'legacy/results/full_census.csv']),
             ('weighted and restricted banks','weights/verify_weights.py',[]),
             ('residual and Atlas','residual/verify_residual.py',['--replay-oracle']),
             ('real graph thresholds','spectrum/verify_spectrum.py',['--history',history]),
             ('global protection','protection/verify_protection.py',['--prior-artifact',old]),
-            ('protection policy scope','protection/policy_scope.py',['--check','--frozen',history/FROZEN]),
-            ('external point-query trace and timings','point_lookup/verify.py',['--frozen',history/FROZEN])]
+            ('protection policy scope','protection/policy_scope.py',['--check','--pinned',history/PINNED]),
+            ('external point-query trace and timings','point_lookup/verify.py',['--pinned',history/PINNED])]
         for label,script,args in steps:
             print('Checking '+label,flush=True)
             py(ROOT/script,*args)
@@ -149,7 +149,7 @@ def check_all(history,replay_history):
         if replay_history:
             print('Replaying historical cross-platform checks, Atlas, external membership and seven ledgers',flush=True)
             old_report=scratch/'historical_report.json'
-            py(old/'verify_pvldb_evidence.py','--frozen',history/FROZEN,'--json',old_report)
+            py(old/'verify_pvldb_evidence.py','--pinned',history/PINNED,'--json',old_report)
             evidence['historical_report']=json.loads(old_report.read_text())
     return evidence
 

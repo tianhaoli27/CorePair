@@ -41,5 +41,5 @@
     }
   },
   "timed_comparisons": 150528,
-  "v11_input_zip": "CorePair_PVLDB_V11_Artifact.zip"
+  "reference_archive_sha256": "ec8f5563964d2e6e25092a0705a57adbf9fb8b5d445035762dddc8769fa80a7a"
 }

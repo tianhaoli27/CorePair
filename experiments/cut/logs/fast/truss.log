@@ -1,0 +1,12 @@
+passed truss-grqc-2048 2048 [416, 1226, 4682]
+measured truss-grqc-2048 6
+passed truss-grqc-0 9756 [8830, 24699, 22341]
+measured truss-grqc-0 6
+passed truss-astro-2048 2048 [35, 161, 4707]
+measured truss-astro-2048 3
+passed truss-amazon-2048 2048 [67, 290, 12857]
+measured truss-amazon-2048 3
+passed truss-amazon-0 214596 [667475, 3202083, 1334451]
+measured truss-amazon-0 3
+passed truss-astro-0 155283 [232061, 1584278, 328275]
+measured truss-astro-0 3

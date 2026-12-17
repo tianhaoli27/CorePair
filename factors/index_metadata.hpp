@@ -32,7 +32,7 @@ struct Identity {
     static Identity read(const fs::path& root,int expected_k=0,const std::string& expected_snapshot={}) {
         if (fs::exists(root/".building")) throw std::runtime_error("Index build in progress");
         std::ifstream in(root/"index.meta",std::ios::binary);
-        if (!in) throw std::runtime_error("Missing index.meta: attach the V10 manifest with factors/bind_v1.py");
+        if (!in) throw std::runtime_error("Missing index.meta: attach the array manifest with factors/bind_v1.py");
         std::string line,checksum,extra,magic;
         int layout=0;
         Identity id{};

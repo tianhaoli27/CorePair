@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\small
+\caption{Plan A has the lower kernel time on six full banks. The ratios compare median process times and peak RSS over six paired runs per core on AMD EPYC 9V74.}
+\label{tab:residual}
+
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+ & \multicolumn{2}{c}{Profile + query (ms)} & \multicolumn{2}{c}{Process ratio A/B}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Core & A & B & Time & Peak RSS \\\midrule
+Amazon, 5 & 36.7 & 86.8 & 0.62 & 0.98 \\
+AstroPh, 10 & 1.08 & 1.53 & 0.95 & 1.01 \\
+DBLP, 10 & 3.47 & 8.80 & 0.81 & 1.00 \\
+YouTube, 8 & 16.9 & 27.2 & 0.90 & 1.00 \\
+Wiki-Talk, 10 & 7.28 & 9.37 & 1.04 & 1.00 \\
+Pokec, 8 & 528.6 & 501.4 & 1.05 & 1.03 \\
+Pokec, 24 & 248.2 & 598.3 & 0.82 & 1.01 \\
+\bottomrule
+\end{tabular*}
+\end{table}

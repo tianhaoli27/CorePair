@@ -1,0 +1,6 @@
+{"graph":"alpha","view":"nested","sha256":"5edc84635790a377bb396e085042f05289606cbd804521904803a6278fdcfa5b","methods":["ROLE","NONE","SAFE","BIT"],"rows":2025}
+{"graph":"alpha","view":"alt","sha256":"3a34d9fd6b07846a90cb732959e0419273647d2d3c1a3b8a86cd3e8b7ce26d50","methods":["ROLE","NONE","SAFE","BIT"],"rows":1891}
+{"graph":"otc","view":"nested","sha256":"3f9f9f041531a8df42318f07f59e060d5aa9639a4f128836124a68535879bec7","methods":["ROLE","NONE","SAFE","BIT"],"rows":3132}
+{"graph":"otc","view":"alt","sha256":"fdaea0dd3f006bfefd8fee5007cac608de2e53e8c3b5aec3e6a124c795ea059e","methods":["ROLE","NONE","SAFE","BIT"],"rows":2871}
+{"graph":"epinions","view":"nested","sha256":"e8254019967cdf2efa225338538973ade163632df0024203f25b5229b018d4ff","methods":["ROLE","NONE","SAFE","BIT"],"rows":56972}
+{"graph":"epinions","view":"alt","sha256":"423cde6547f1cccee281df64f1c64767043b34cf80e699f668cc697a77b7ea8d","methods":["ROLE","NONE","SAFE","BIT"],"rows":44461}

@@ -1,0 +1,12 @@
+43 manifest-verified inputs. 12 directed + 12 core + 40 focus timings, 6 instrumented timings.
+Directed output digest: ae1d1093c4f4ab0421074e6dcc2b7f9e3c08cd94c7b11a6e689335814eb79971
+Core output digest: e982e411184a2e0ff7c1df17ea6699629f1c67a34a58478db3e3a32486e01792
+DBLP reference keys: [17097666133739610501, 5219, 132, 17227042751110833169]
+Aggregate, pairing, clock closure and receipt checks passed.
+Input 1 matches the supplied CSV files.
+43 manifest-verified inputs. 12 directed + 12 core + 40 focus timings, 6 instrumented timings.
+Directed output digest: ae1d1093c4f4ab0421074e6dcc2b7f9e3c08cd94c7b11a6e689335814eb79971
+Core output digest: e982e411184a2e0ff7c1df17ea6699629f1c67a34a58478db3e3a32486e01792
+DBLP reference keys: [17097666133739610501, 5219, 132, 17227042751110833169]
+Aggregate, pairing, clock closure and receipt checks passed.
+Input 2 produces byte-identical CSV files.

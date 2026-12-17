@@ -1,0 +1,24 @@
+{"args": ["build/planB", "check", "../data/grqc.u32", "8", "90", "7117", "8"], "begin_ns": 1797163327926337254, "check": true, "end_ns": 1797163327939584758, "threads": 8}
+{"args": ["build/planB", "check", "../data/grqc.u32", "8", "90", "7118", "8"], "begin_ns": 1797163327940136214, "check": true, "end_ns": 1797163327954435150, "threads": 8}
+{"args": ["build/bench", "seq", "../data/grqc.u32", "8", "90", "7118", "1", "1"], "begin_ns": 1797163327954758382, "check": true, "end_ns": 1797163327976488592, "threads": 1}
+{"args": ["build/bench", "seq", "../data/grqc.u32", "8", "90", "7118", "8", "1"], "begin_ns": 1797163349249123610, "check": true, "end_ns": 1797163349264640095, "threads": 8}
+{"args": ["build/bench", "par", "../data/grqc.u32", "8", "90", "7118", "1", "1"], "begin_ns": 1797163371256802515, "check": true, "end_ns": 1797163373809831164, "threads": 1}
+{"args": ["build/bench", "par", "../data/grqc.u32", "8", "90", "7118", "8", "1"], "begin_ns": 1797163373810323556, "check": true, "end_ns": 1797163375735781531, "threads": 8}
+{"args": ["build/planB", "bench", "../data/grqc.u32", "8", "90", "7118", "1"], "begin_ns": 1797163398112290451, "check": false, "end_ns": 1797163398120324034, "threads": 1, "wall_ns": 7906213}
+{"args": ["build/bench", "seq", "../data/grqc.u32", "8", "90", "7118", "1", "0"], "begin_ns": 1797163398120597452, "check": false, "end_ns": 1797163398143882413, "threads": 1, "wall_ns": 23204047}
+{"args": ["build/bench", "par", "../data/grqc.u32", "8", "90", "7118", "1", "0"], "begin_ns": 1797163398144182597, "check": false, "end_ns": 1797163400774364452, "threads": 1, "wall_ns": 2630100965}
+{"args": ["build/planB", "bench", "../data/grqc.u32", "8", "90", "7118", "8"], "begin_ns": 1797163438042137346, "check": false, "end_ns": 1797163438054645620, "threads": 8, "wall_ns": 12376210}
+{"args": ["build/bench", "seq", "../data/grqc.u32", "8", "90", "7118", "8", "0"], "begin_ns": 1797163438055027900, "check": false, "end_ns": 1797163438068036168, "threads": 8, "wall_ns": 12925785}
+{"args": ["build/bench", "par", "../data/grqc.u32", "8", "90", "7118", "8", "0"], "begin_ns": 1797163438068233535, "check": false, "end_ns": 1797163439878548225, "threads": 8, "wall_ns": 1810237728}
+{"args": ["build/bench", "seq", "../data/grqc.u32", "8", "90", "7118", "8", "0"], "begin_ns": 1797163497747512036, "check": false, "end_ns": 1797163497764011020, "threads": 8, "wall_ns": 16347255}
+{"args": ["build/bench", "par", "../data/grqc.u32", "8", "90", "7118", "8", "0"], "begin_ns": 1797163497764283463, "check": false, "end_ns": 1797163499643982060, "threads": 8, "wall_ns": 1879616732}
+{"args": ["build/planB", "bench", "../data/grqc.u32", "8", "90", "7118", "8"], "begin_ns": 1797163499644380563, "check": false, "end_ns": 1797163499657401618, "threads": 8, "wall_ns": 12938875}
+{"args": ["build/bench", "seq", "../data/grqc.u32", "8", "90", "7118", "1", "0"], "begin_ns": 1797163517441366793, "check": false, "end_ns": 1797163517493132548, "threads": 1, "wall_ns": 51633151}
+{"args": ["build/bench", "par", "../data/grqc.u32", "8", "90", "7118", "1", "0"], "begin_ns": 1797163517493397473, "check": false, "end_ns": 1797163519328764541, "threads": 1, "wall_ns": 1835246153}
+{"args": ["build/planB", "bench", "../data/grqc.u32", "8", "90", "7118", "1"], "begin_ns": 1797163519329197519, "check": false, "end_ns": 1797163519337797808, "threads": 1, "wall_ns": 8515219}
+{"args": ["build/bench", "par", "../data/grqc.u32", "8", "90", "7118", "1", "0"], "begin_ns": 1797163543084333713, "check": false, "end_ns": 1797163545004244929, "threads": 1, "wall_ns": 1919680014}
+{"args": ["build/planB", "bench", "../data/grqc.u32", "8", "90", "7118", "1"], "begin_ns": 1797163545004814460, "check": false, "end_ns": 1797163545012979923, "threads": 1, "wall_ns": 8080612}
+{"args": ["build/bench", "seq", "../data/grqc.u32", "8", "90", "7118", "1", "0"], "begin_ns": 1797163545013211409, "check": false, "end_ns": 1797163545033961049, "threads": 1, "wall_ns": 20668568}
+{"args": ["build/bench", "par", "../data/grqc.u32", "8", "90", "7118", "8", "0"], "begin_ns": 1797163545034217841, "check": false, "end_ns": 1797163546914898073, "threads": 8, "wall_ns": 1880600128}
+{"args": ["build/planB", "bench", "../data/grqc.u32", "8", "90", "7118", "8"], "begin_ns": 1797163546915344165, "check": false, "end_ns": 1797163546927098913, "threads": 8, "wall_ns": 11665924}
+{"args": ["build/bench", "seq", "../data/grqc.u32", "8", "90", "7118", "8", "0"], "begin_ns": 1797163546927337715, "check": false, "end_ns": 1797163546941408090, "threads": 8, "wall_ns": 13990881}

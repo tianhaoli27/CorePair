@@ -8,7 +8,7 @@
   "untimed_warmup_passes": 1,
   "recorded_passes": 6,
   "observations_per_route": 312,
-  "matched_both_routes_and_archived_sorted_answers": 312,
+  "matched_both_routes_and_recorded_sorted_answers": 312,
   "cpu_affinity": [
     0
   ],

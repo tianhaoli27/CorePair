@@ -6,7 +6,7 @@
   "stderr": "orkut_k64_t2.stderr",
   "process": {
     "argv": [
-      "./bin/frozen",
+      "./bin/pinned",
       "./graphs/orkut/graph.u32",
       "64",
       "0",

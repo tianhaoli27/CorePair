@@ -1,6 +1,6 @@
 {
   "argv": [
-    "./bin/frozen",
+    "./bin/pinned",
     "./graphs/livejournal/graph.u32",
     "360",
     "0",

@@ -1,0 +1,30 @@
+% Signs and support labels refer to the original, fixed snapshot.
+\begin{tikzpicture}[x=1bp,y=-1bp,font=\small\sffamily,text=CPink,
+ dot/.style={circle,draw=CPblue,fill=white,line width=.82bp,minimum size=18bp,inner sep=0bp},
+ up/.style={draw=CPblue,line width=1.05bp,-{Stealth[length=4bp,width=4bp]}},
+ lab/.style={font=\small\sffamily\bfseries}]
+\path[use as bounding box] (0,0) rectangle (240,129);
+\node[lab,anchor=west,inner sep=0] at (1,5) {(a) Support at source 90};
+\node[dot,fill=CPblue!7] (source) at (13,51){90};
+\node[dot] (a) at (77,28){365};
+\node[dot] (b) at (77,51){855};
+\node[dot] (c) at (77,74){91};
+\draw[up,CPred,dash pattern=on 2.8bp off 1.7bp] (source) to[bend left=12] node[pos=.44,above=0bp,text=CPred] {$e^-$} (a);
+\draw[up] (source)--node[pos=.47,above=0bp,text=CPblue] {$f^+$} (b);
+\draw[up] (source) to[bend right=12] node[pos=.44,below=0bp,text=CPblue] {$g^+$} (c);
+\node[anchor=west,inner sep=0] at (92,28) {$R_1$};
+\node[anchor=west,inner sep=0] at (92,51) {$R_0,R_1$};
+\node[anchor=west,inner sep=0] at (92,74) {$R_0$};
+\draw[CPgrid,line width=.8bp] (123,1)--(123,83);
+\node[lab,anchor=west,inner sep=0] at (132,5) {(b) Single deletions};
+\node at (184,26) {$F_e=F_f=\{R_1(90)\}$};
+\node at (184,43) {$D_e=\varnothing\quad D_f=\{w_f\}$};
+\node[text=CPblue] at (184,60) {$w_f:\ R_0(90)\gets f,R_0(855)$};
+\node at (184,76) {$F_g=\varnothing$};
+\draw[CPgrid,line width=.8bp] (0,88)--(240,88);
+\node[lab,anchor=west,inner sep=0] at (1,98){(c) Paired with $g$};
+\fill[CPteal!7] (0,106) rectangle (118,127);
+\fill[CPred!7] (122,106) rectangle (240,127);
+\node at (59,116) {$e+g$\quad $R_0(90)$ \textcolor{CPteal}{\textbf{stays}}};
+\node at (181,116) {$f+g$\quad $R_0(90)$ \textcolor{CPred}{\textbf{exits}}};
+\end{tikzpicture}

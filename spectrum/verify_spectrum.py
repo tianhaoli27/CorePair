@@ -15,7 +15,7 @@ from run_spectrum import SPECS, integer_signature, node_audit, read
 
 HERE=Path(__file__).resolve().parent
 REPEATS={('amazon',5),('dblp',10),('pokec',8),('pokec',24),('livejournal',8),('orkut',8)}
-FROZEN='CorePair_Pokec_CrossPlatform_Data.zip'
+PINNED='CorePair_Pokec_CrossPlatform_Data.zip'
 PREVIOUS='CorePair_PVLDB_Artifact.zip'
 
 def doc(path):return json.loads(path.read_text())
@@ -33,14 +33,14 @@ def old_ledger(name,k,history):
             stream=stack.enter_context(z.open(member(z,f'/scale/raw/{name}.k{k}.nodes.csv.gz')))
             yield stack.enter_context(gzip.GzipFile(fileobj=stream))
             return
-        outer=stack.enter_context(zipfile.ZipFile(history/FROZEN))
+        outer=stack.enter_context(zipfile.ZipFile(history/PINNED))
         tier=stack.enter_context(zipfile.ZipFile(io.BytesIO(outer.read(member(outer,'/baseline/CorePair_Pokec_Tier2_Data.zip')))))
         if name=='pokec':
             stream=stack.enter_context(tier.open(member(tier,f'/capacity_raw/implicit_k{k}_shared.nodes.csv.gz')))
             yield stack.enter_context(gzip.GzipFile(fileobj=stream))
             return
-        r5=stack.enter_context(zipfile.ZipFile(io.BytesIO(tier.read(member(tier,'/baseline/CorePair_SecondOrder_Resilience_Data.zip')))))
-        yield stack.enter_context(r5.open(member(r5,f'/raw/serial/formal/nodes/{name}_k{k}.csv')))
+        explicit=stack.enter_context(zipfile.ZipFile(io.BytesIO(tier.read(member(tier,'/baseline/CorePair_SecondOrder_Resilience_Data.zip')))))
+        yield stack.enter_context(explicit.open(member(explicit,f'/raw/serial/formal/nodes/{name}_k{k}.csv')))
 
 def run(raw,history,allow_partial=False):
     design=doc(raw/'design.json')
@@ -83,7 +83,7 @@ def run(raw,history,allow_partial=False):
             assert duplicates>=0 and duplicates==(value['witness_hits']-value['both_silent_synergy_pairs']
                               -(value['joint_replays']-value['silent_star_count']))
             local=raw/node['ledger']
-            if (name,k) in REPEATS and (history/(PREVIOUS if name in ('livejournal','orkut') else FROZEN)).exists():
+            if (name,k) in REPEATS and (history/(PREVIOUS if name in ('livejournal','orkut') else PINNED)).exists():
                 with old_ledger(name,k,history) as stream:audit=node_audit(stream,value)
                 if local.exists():assert audit==node_audit(local,value)
             else:
@@ -124,7 +124,7 @@ def run(raw,history,allow_partial=False):
                all_in_s=med('all_in_s'),peak_rss_bytes=int(statistics.median(rss)),timed_launches=len(timing),
                answer_fingerprint=value['answer_fingerprint'],node_csv_sha256=audit['node_csv_sha256']))
     return results,{'graph_thresholds':len(results),'distinct_graphs':len(SPECS),'all_ledger_rows':total_rows,
-                    'timed_frozen_processes':total_replicates,'independent_deep_core_checks':len(results),'core_histogram_rows':sum(x['maximum_coreness']+1 for x in design['graphs'].values())}
+                    'timed_pinned_processes':total_replicates,'independent_deep_core_checks':len(results),'core_histogram_rows':sum(x['maximum_coreness']+1 for x in design['graphs'].values())}
 
 def shell_rows(raw):
     from max_shell import CAPS,MAX,COMPARE

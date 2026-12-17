@@ -1,0 +1,13 @@
+g++ (Debian 14.2.0-19) 14.2.0
+Python 3.12.16
+3.5.10
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+Cpus_allowed_list:	0-8
+g++ -std=c++20 -O3 -march=native -I../base/validation/src query.cpp -lcrypto -o v1
+g++ -std=c++20 -O3 -march=native -I../base/validation/src -DCOMPACT query.cpp -lcrypto -o v2
+8bfbb61355bfa5fc96c63de2f8fe5856166ba8d898d8351c00e8a9450e997077  v1
+7c2d94c708f50d2f4cfc680d50e013313605ff10b80b0501bd0a6ade9beb6186  v2
+561365046bffd979796f5c662e55f5f6139b1e4490bb68a6272f3bd33e044f0c  query.cpp
+650cb08063b8913ce87c1936565c731309b9561fca1f2bcba54ff677ac039314  compact.hpp
+832cbd29e4833b721337cea97b00543fd16e6577244699d4254c356867e85078  ../base/validation/src/truss.cpp
+22b1aab0a3d8052d09c531fccae0b5207c12a78c0363f4a350521e9478a3ec6b  ../base/validation/counterexamples/atlas.txt

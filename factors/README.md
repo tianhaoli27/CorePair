@@ -1,6 +1,6 @@
 # Persistent factors and point explanations
 
-The factor builder writes thirteen v1 arrays and a two-line identity sidecar. Sorted point explanations, the singleton-cache ablation and sparse rollback use identical input pairs. See [the appendix](../APPENDIX_REPRODUCIBILITY.md) for the build, measurement and integrity commands.
+The factor builder writes thirteen v1 arrays and a two-line identity sidecar. Sorted point explanations, the singleton-cache ablation and sparse rollback use identical input pairs. See [the measurement guide](../REPRODUCIBILITY.md#measurement-setup) for the build, measurement and integrity commands.
 
 The resident singleton-cache route reads only edge tokens, singleton exits and the CSR. For two silent edges it tests their endpoints and peels a shared degree-$(k+1)$ center. For an active edge it unions cached singleton losses, epoch-marks those vertices, applies the two failed edge losses once, then propagates only deficits across surviving boundaries. The output merges the extra exits with the union and maps to sorted canonical vertex IDs. The input dictionary maps them to source labels.
 

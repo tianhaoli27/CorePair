@@ -42,10 +42,10 @@ def get_source(folder, s):
     if sha(dest)!=s['compressed_sha256']:
         raise ValueError('Compressed source checksum mismatch: '+str(dest))
 
-def install(older, frozen, build):
+def install(older, pinned, build):
     manifest=json.loads((ROOT/'provenance/baselines.json').read_text())
     expected={Path(s['path']).name:s['sha256'] for s in manifest['predecessor_files']}
-    for p,n in [(older,'CorePair_PVLDB_Artifact.zip'),(frozen,'CorePair_Pokec_CrossPlatform_Data.zip')]:
+    for p,n in [(older,'CorePair_PVLDB_Artifact.zip'),(pinned,'CorePair_Pokec_CrossPlatform_Data.zip')]:
         if sha(p)!=expected[n]:
             raise ValueError('Unexpected predecessor bytes: '+str(p))
     build.mkdir(parents=True,exist_ok=True)
@@ -54,7 +54,7 @@ def install(older, frozen, build):
             (build/base).write_bytes(z.read('CorePair_PVLDB_Artifact/scale/'+base))
     sys.path.insert(0,str(build))
     module=importlib.import_module('normalize_inputs')
-    module.install_frozen(frozen,build)
+    module.install_pinned(pinned,build)
     return module
 
 def main():
@@ -62,12 +62,12 @@ def main():
     p.add_argument('--work',type=Path,required=True,help='Directory for graphs/, tools/, logs/ and optional source files')
     p.add_argument('--sources',type=Path,help='Directory for original .gz files; existing verified files are reused')
     p.add_argument('--prior-artifact',type=Path,default=ROOT/'history/CorePair_PVLDB_Artifact.zip')
-    p.add_argument('--frozen',type=Path,default=ROOT/'history/CorePair_Pokec_CrossPlatform_Data.zip')
+    p.add_argument('--pinned',type=Path,default=ROOT/'history/CorePair_Pokec_CrossPlatform_Data.zip')
     p.add_argument('datasets',nargs='+',choices=sorted(SPECS))
     a=p.parse_args();work=a.work.resolve();sources=(a.sources or work/'sources').resolve()
     build=work/'tools';graphs=work/'graphs';logs=work/'logs'
     graphs.mkdir(parents=True,exist_ok=True)
-    module=install(a.prior_artifact,a.frozen,build)
+    module=install(a.prior_artifact,a.pinned,build)
     for name in dict.fromkeys(a.datasets):
         d=SPECS[name];target=graphs/name
         if not target.exists():

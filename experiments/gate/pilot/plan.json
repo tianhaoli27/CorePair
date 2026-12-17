@@ -1,0 +1,23 @@
+{
+  "ledgers": 1512,
+  "rows": 3688,
+  "bitmap_cases": 4,
+  "mismatches": 0,
+  "regular": {
+    "above_u64": 20,
+    "extra_guard_hits_removed": 84,
+    "residual_peels": 296,
+    "coalesced_members": 264,
+    "row_subtractions": 120,
+    "star_peels": 952,
+    "two_tight_endpoints": 192
+  },
+  "input_sha256": {
+    "../base/mixed/results/atlas_ledgers.csv": "d2fed8241fb6dca829ed982c5f1c57e8470723937fcc2f9404baec1c637ed3d0",
+    "../base/mixed/results/atlas.json": "6308c308e05f6a4bf716575260e0d1b4bc2711bbb801a555892678c2f87de4c8",
+    "../base/weights/atlas/atlas.dat.gz": "73fc416df0164923607751cb759f4ae81deb5f6550bf25be59c86de3b747e41d",
+    "../base/mixed/weighted_rca.cpp": "18b6b7c38daf2d3519da705f5515185a05d2e9780fef12cf7de8974fb4ae4b6d",
+    "../base/mixed/guarded_primitives.hpp": "bf5adfff380d51e578c61d3a2905f00a41a15c64ec606f3c4144a35c9688de42",
+    "../base/weights/oracle_weighted.py": "15ccf2fc8c67a96a562c9f0c33cd2f86ef11a636b05378eec73721a73890a186"
+  }
+}

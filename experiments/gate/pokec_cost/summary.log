@@ -1,0 +1,6 @@
+Preflight bytes: 15087443 digests: ae1d1093c4f4ab0421074e6dcc2b7f9e3c08cd94c7b11a6e689335814eb79971
+Score 0.0 group 19863169 probe 24335 sampled 715 duplicate 0 partners 0 cutoff 0
+Never 25285.6032 6933.9819 0.0000 4011.9961
+Always 27202.3646 8092.5816 0.0000 4012.0352
+Gate 22226.2412 7075.5056 1.5095 4011.9961
+All nine process records verified.

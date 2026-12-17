@@ -1,0 +1,36 @@
+{
+  "cores": 6,
+  "digests_matched": 6,
+  "sample_runs": 168,
+  "accuracy_and_tie_rows_matched": 174,
+  "per_core_percentage_grid": [
+    1,
+    10,
+    50,
+    100
+  ],
+  "seeds": [
+    7117,
+    7218,
+    7319,
+    7420,
+    7521,
+    7622,
+    7723
+  ],
+  "agreement_counts": {
+    "P": [
+      4,
+      1,
+      1
+    ],
+    "X": [
+      12,
+      9,
+      3
+    ]
+  },
+  "controlled_cells": 168,
+  "old_timing_inputs_to_Figure3": 0,
+  "amazon_speedup": 2.6546626819380434
+}

@@ -1,0 +1,4 @@
+{"dataset": "directed", "epoch": 1797162724.5451376, "caller": "gate-directed", "download": 1, "bytes": 132454730, "code": 0}
+{"dataset": "directed", "epoch": 1797162791.7060773, "caller": "gate-directed", "download": 1, "bytes": 132454730, "code": 0}
+{"dataset": "directed", "epoch": 1797162792.0339968, "caller": "gate-directed", "url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz", "source_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14"}
+{"dataset": "directed", "epoch": 1797163117.8142948, "caller": "gate-directed", "exit": 0}

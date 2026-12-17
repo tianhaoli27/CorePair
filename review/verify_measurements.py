@@ -13,7 +13,7 @@ def table(p):
     with (ROOT/p).open() as f:return list(csv.DictReader(f))
 def main():
     lock=data('provenance/build.json')
-    for path,digest in lock['sources'].items():
+    for path,digest in lock['distributed_sources'].items():
         source = 'provenance/build-measured.sh' if path == 'build.sh' else path
         if sha(ROOT/source)!=digest:raise ValueError(source)
     bins=lock['binaries']

@@ -1,0 +1,9 @@
+metric,policy,oracle_choice,median_ms,ratio_to_Oracle
+wall,Always,Never,27202.364634,1.0758044584276278
+wall,Never,Never,25285.603179,1.0
+wall,Gate,Never,22226.24125,0.8790077536477026
+wall,Oracle,Never,25285.603179,1.0
+query,Always,Never,8092.581573,1.1670900887158775
+query,Never,Never,6933.981919,1.0
+query,Gate,Never,7075.505626,1.0204101638356176
+query,Oracle,Never,6933.981919,1.0

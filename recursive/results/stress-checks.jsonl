@@ -1,0 +1,8 @@
+{"view":"nested","bank":"b2048","methods":["ROLE","IMPLICIT"],"sha256":"bb5fb7124f7561b7747dc3a22f8c4cff24d8dd8408bf61533c678f954cfc4d25","distinct_hashes":1}
+{"view":"nested","bank":"b32768","methods":["ROLE","IMPLICIT"],"sha256":"7100f674575b285601648e36b9b118b552a9133faef4af0fc094354a3161de92","distinct_hashes":1}
+{"view":"nested","bank":"b153112","methods":["ROLE","IMPLICIT"],"sha256":"757d860fe29b9465c1f3f16c143e27b2fcfbfa8283e27a846a1327fa52bc80f0","distinct_hashes":1}
+{"view":"nested","bank":"unit","methods":["IMPLICIT","NONE","SAFE","BIT","separate_RESIDUAL","separate_IMPLICIT"],"sha256":"ae1d1093c4f4ab0421074e6dcc2b7f9e3c08cd94c7b11a6e689335814eb79971","distinct_hashes":1}
+{"view":"outcycle","bank":"b2048","methods":["ROLE","IMPLICIT"],"sha256":"08be3a6594488b1f092d3596e0d54044d9e2c8da667d1d2ee16d481a03cb7597","distinct_hashes":1}
+{"view":"outcycle","bank":"b32768","methods":["ROLE","IMPLICIT"],"sha256":"e288993244e1baf11d71ced48562b17ec278e42d63ecec3bdae15d503a813e85","distinct_hashes":1}
+{"view":"outcycle","bank":"b153112","methods":["ROLE","IMPLICIT"],"sha256":"13212e289cc4915af2692f0c45091227fbeb894b3f414a0bbb175e1d4fef084e","distinct_hashes":1}
+{"view":"outcycle","bank":"unit","methods":["IMPLICIT","NONE","SAFE","BIT","separate_RESIDUAL","separate_IMPLICIT"],"sha256":"b7bc9a8ecf55425e2224a0e58515fd8239237382eac340b1ce97dc147794ca04","distinct_hashes":1}

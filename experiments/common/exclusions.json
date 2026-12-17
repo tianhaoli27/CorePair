@@ -1,0 +1,33 @@
+{
+  "policy": "Keep complete rotations only. Recompute checks from the recorded inputs before each measured route.",
+  "control": [
+    {
+      "scope": "cut/logs/preempted/truss-grqc-2048.jsonl",
+      "reason": "Unscored equivalence export only. A system memory-floor signal stopped the waiting driver. The next run repeats the complete truss segment."
+    },
+    {
+      "scope": "gate/pokec_cost/records.jsonl",
+      "reason": "Timing rows for the incomplete rotation are not pooled. Select only complete rotations in conjunction with retry.jsonl and verify the parent digest."
+    },
+    {
+      "scope": "checks/guard/gs-idle.jsonl",
+      "reason": "No observations. The matched waiting-policy control is in gs/results/passive."
+    },
+    {
+      "scope": "checks/guard/cut-block-test.jsonl",
+      "reason": "No observations. The session ceiling was below the test allocation. The complete tests run under cut-block-check."
+    },
+    {
+      "scope": "parallel",
+      "reason": "Ancillary only. The requested stop preceded the Orkut timing campaign. No 16-thread measurements."
+    },
+    {
+      "scope": "gate/pilot",
+      "reason": "Diagnostic trials. Official small graphs use the process supervisor."
+    },
+    {
+      "scope": "checks/inputs/gate-directed.jsonl",
+      "reason": "A download before the first accepted source receipt contains no measurement."
+    }
+  ]
+}

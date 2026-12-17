@@ -1,0 +1,4 @@
+{"family":"fixtures","models":9,"banks":33,"empty_banks":16,"proper_nonempty_banks":11,"singles":48,"pairs":56,"singleton_row_cells":149,"pair_row_cells":194,"single_loss":19,"Q":17,"B":57,"mode1_events":57,"mode2_events":57,"mode2_reduction_in_K":9,"mismatches":0}
+{"family":"atlas","models":8476,"banks":11602,"empty_banks":5697,"proper_nonempty_banks":2779,"singles":45713,"pairs":203037,"singleton_row_cells":292438,"pair_row_cells":1335269,"single_loss":34871,"Q":29564,"B":66663,"mode1_events":66663,"mode2_events":66663,"mode2_reduction_in_K":10730,"mismatches":0}
+{"family":"systems","models":5000,"banks":11021,"empty_banks":2548,"proper_nonempty_banks":3801,"singles":37745,"pairs":98071,"singleton_row_cells":211899,"pair_row_cells":552686,"single_loss":136655,"Q":6563,"B":18584,"mode1_events":18584,"mode2_events":18584,"mode2_reduction_in_K":681,"mismatches":0}
+{"seed":20261213,"atlas_graphs":1253,"modes":[1,2],"status":"PASS"}

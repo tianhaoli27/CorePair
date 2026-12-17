@@ -1,0 +1,64 @@
+{
+  "k": 3,
+  "D": [
+    "av",
+    "aw",
+    "ax",
+    "bv",
+    "bx",
+    "by",
+    "vw",
+    "vy",
+    "wx",
+    "wy",
+    "xy"
+  ],
+  "D_i": [
+    "av",
+    "aw",
+    "ax"
+  ],
+  "D_j": [
+    "bv",
+    "bx",
+    "by"
+  ],
+  "slack": {
+    "a": 0,
+    "b": 0,
+    "v": 1,
+    "w": 1,
+    "x": 1,
+    "y": 1
+  },
+  "postings": {
+    "v": [
+      "a",
+      "b"
+    ],
+    "x": [
+      "a",
+      "b"
+    ]
+  },
+  "checked_pairs": 55,
+  "examples": {
+    "AA": {
+      "pairs": 9,
+      "first": "vx",
+      "excess": "vwxy"
+    },
+    "AS": {
+      "pairs": 3,
+      "first": "v",
+      "excess": "bvwxy"
+    },
+    "SS": {
+      "pairs": 1,
+      "first": "v",
+      "excess": "abvwxy"
+    }
+  },
+  "description": "One key of each type is displayed. Counts are per example key.",
+  "mismatches": 0
+}

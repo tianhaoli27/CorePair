@@ -1,0 +1,285 @@
+table	row	column	key	printed	reconstructed	data_source
+2	1	1	Amazon, 5	57,499	57,499	legacy/results/full_census.csv / amazon 5
+2	1	2	Amazon, 5	208,384	208,384	legacy/results/full_census.csv / amazon 5
+2	1	3	Amazon, 5	21,711,841,536	21,711,841,536	legacy/results/full_census.csv / amazon 5
+2	1	4	Amazon, 5	630,799	630,799	legacy/results/full_census.csv / amazon 5
+2	1	5	Amazon, 5	3,678,352	3,678,352	legacy/results/full_census.csv / amazon 5
+2	1	6	Amazon, 5	8,597	8,597	legacy/results/full_census.csv / amazon 5
+2	1	7	Amazon, 5	41.73	41.73	legacy/results/full_census.csv / amazon 5
+2	1	8	Amazon, 5	94.69	94.69	legacy/results/full_census.csv / amazon 5
+2	2	1	AstroPh, 10	8,177	8,177	legacy/results/full_census.csv / astro 10
+2	2	2	AstroPh, 10	158,774	158,774	legacy/results/full_census.csv / astro 10
+2	2	3	AstroPh, 10	12,604,512,151	12,604,512,151	legacy/results/full_census.csv / astro 10
+2	2	4	AstroPh, 10	30,545	30,545	legacy/results/full_census.csv / astro 10
+2	2	5	AstroPh, 10	43,405	43,405	legacy/results/full_census.csv / astro 10
+2	2	6	AstroPh, 10	327	327	legacy/results/full_census.csv / astro 10
+2	2	7	AstroPh, 10	80.35	80.35	legacy/results/full_census.csv / astro 10
+2	2	8	AstroPh, 10	51.75	51.75	legacy/results/full_census.csv / astro 10
+2	3	1	DBLP, 10	17,849	17,849	legacy/results/full_census.csv / dblp 10
+2	3	2	DBLP, 10	180,276	180,276	legacy/results/full_census.csv / dblp 10
+2	3	3	DBLP, 10	16,249,627,950	16,249,627,950	legacy/results/full_census.csv / dblp 10
+2	3	4	DBLP, 10	507,447	507,447	legacy/results/full_census.csv / dblp 10
+2	3	5	DBLP, 10	1,528,781	1,528,781	legacy/results/full_census.csv / dblp 10
+2	3	6	DBLP, 10	1,750	1,750	legacy/results/full_census.csv / dblp 10
+2	3	7	DBLP, 10	42.37	42.37	legacy/results/full_census.csv / dblp 10
+2	3	8	DBLP, 10	86.36	86.36	legacy/results/full_census.csv / dblp 10
+2	4	1	YouTube, 8	71,244	71,244	legacy/results/full_census.csv / youtube 8
+2	4	2	YouTube, 8	1,167,638	1,167,638	legacy/results/full_census.csv / youtube 8
+2	4	3	YouTube, 8	681,688,665,703	681,688,665,703	legacy/results/full_census.csv / youtube 8
+2	4	4	YouTube, 8	377,147	377,147	legacy/results/full_census.csv / youtube 8
+2	4	5	YouTube, 8	512,390	512,390	legacy/results/full_census.csv / youtube 8
+2	4	6	YouTube, 8	6,600	6,600	legacy/results/full_census.csv / youtube 8
+2	4	7	YouTube, 8	76.94	76.94	legacy/results/full_census.csv / youtube 8
+2	4	8	YouTube, 8	40.19	40.19	legacy/results/full_census.csv / youtube 8
+2	5	1	Wiki-Talk, 10	30,786	30,786	legacy/results/full_census.csv / wiki 10
+2	5	2	Wiki-Talk, 10	921,932	921,932	legacy/results/full_census.csv / wiki 10
+2	5	3	Wiki-Talk, 10	424,978,845,346	424,978,845,346	legacy/results/full_census.csv / wiki 10
+2	5	4	Wiki-Talk, 10	151,739	151,739	legacy/results/full_census.csv / wiki 10
+2	5	5	Wiki-Talk, 10	163,133	163,133	legacy/results/full_census.csv / wiki 10
+2	5	6	Wiki-Talk, 10	2,420	2,420	legacy/results/full_census.csv / wiki 10
+2	5	7	Wiki-Talk, 10	93.02	93.02	legacy/results/full_census.csv / wiki 10
+2	5	8	Wiki-Talk, 10	12.32	12.32	legacy/results/full_census.csv / wiki 10
+2	6	1	Pokec, 8	980,916	980,916	legacy/results/full_census.csv / pokec 8
+2	6	2	Pokec, 8	20,181,409	20,181,409	legacy/results/full_census.csv / pokec 8
+2	6	3	Pokec, 8	203,644,624,521,936	203,644,624,521,936	legacy/results/full_census.csv / pokec 8
+2	6	4	Pokec, 8	1,978,517	1,978,517	legacy/results/full_census.csv / pokec 8
+2	6	5	Pokec, 8	2,446,422	2,446,422	legacy/results/full_census.csv / pokec 8
+2	6	6	Pokec, 8	38,770	38,770	legacy/results/full_census.csv / pokec 8
+2	6	7	Pokec, 8	82.12	82.12	legacy/results/full_census.csv / pokec 8
+2	6	8	Pokec, 8	30.68	30.68	legacy/results/full_census.csv / pokec 8
+2	7	1	Pokec, 24	394,640	394,640	legacy/results/full_census.csv / pokec 24
+2	7	2	Pokec, 24	11,722,411	11,722,411	legacy/results/full_census.csv / pokec 24
+2	7	3	Pokec, 24	68,707,453,965,255	68,707,453,965,255	legacy/results/full_census.csv / pokec 24
+2	7	4	Pokec, 24	17,094,172	17,094,172	legacy/results/full_census.csv / pokec 24
+2	7	5	Pokec, 24	42,495,471	42,495,471	legacy/results/full_census.csv / pokec 24
+2	7	6	Pokec, 24	12,446	12,446	legacy/results/full_census.csv / pokec 24
+2	7	7	Pokec, 24	44.11	44.11	legacy/results/full_census.csv / pokec 24
+2	7	8	Pokec, 24	80.44	80.44	legacy/results/full_census.csv / pokec 24
+3	1	1	Amazon, 5	36.7	36.7	residual/comparisons.csv / guarded / bank 0 / amazon 5
+3	1	2	Amazon, 5	86.8	86.8	residual/comparisons.csv / guarded / bank 0 / amazon 5
+3	1	3	Amazon, 5	0.62	0.62	residual/comparisons.csv / guarded / bank 0 / amazon 5
+3	1	4	Amazon, 5	0.98	0.98	residual/comparisons.csv / guarded / bank 0 / amazon 5
+3	2	1	AstroPh, 10	1.08	1.08	residual/comparisons.csv / guarded / bank 0 / astro 10
+3	2	2	AstroPh, 10	1.53	1.53	residual/comparisons.csv / guarded / bank 0 / astro 10
+3	2	3	AstroPh, 10	0.95	0.95	residual/comparisons.csv / guarded / bank 0 / astro 10
+3	2	4	AstroPh, 10	1.01	1.01	residual/comparisons.csv / guarded / bank 0 / astro 10
+3	3	1	DBLP, 10	3.47	3.47	residual/comparisons.csv / guarded / bank 0 / dblp 10
+3	3	2	DBLP, 10	8.80	8.80	residual/comparisons.csv / guarded / bank 0 / dblp 10
+3	3	3	DBLP, 10	0.81	0.81	residual/comparisons.csv / guarded / bank 0 / dblp 10
+3	3	4	DBLP, 10	1.00	1.00	residual/comparisons.csv / guarded / bank 0 / dblp 10
+3	4	1	YouTube, 8	16.9	16.9	residual/comparisons.csv / guarded / bank 0 / youtube 8
+3	4	2	YouTube, 8	27.2	27.2	residual/comparisons.csv / guarded / bank 0 / youtube 8
+3	4	3	YouTube, 8	0.90	0.90	residual/comparisons.csv / guarded / bank 0 / youtube 8
+3	4	4	YouTube, 8	1.00	1.00	residual/comparisons.csv / guarded / bank 0 / youtube 8
+3	5	1	Wiki-Talk, 10	7.28	7.28	residual/comparisons.csv / guarded / bank 0 / wiki 10
+3	5	2	Wiki-Talk, 10	9.37	9.37	residual/comparisons.csv / guarded / bank 0 / wiki 10
+3	5	3	Wiki-Talk, 10	1.04	1.04	residual/comparisons.csv / guarded / bank 0 / wiki 10
+3	5	4	Wiki-Talk, 10	1.00	1.00	residual/comparisons.csv / guarded / bank 0 / wiki 10
+3	6	1	Pokec, 8	528.6	528.6	residual/comparisons.csv / guarded / bank 0 / pokec 8
+3	6	2	Pokec, 8	501.4	501.4	residual/comparisons.csv / guarded / bank 0 / pokec 8
+3	6	3	Pokec, 8	1.05	1.05	residual/comparisons.csv / guarded / bank 0 / pokec 8
+3	6	4	Pokec, 8	1.03	1.03	residual/comparisons.csv / guarded / bank 0 / pokec 8
+3	7	1	Pokec, 24	248.2	248.2	residual/comparisons.csv / guarded / bank 0 / pokec 24
+3	7	2	Pokec, 24	598.3	598.3	residual/comparisons.csv / guarded / bank 0 / pokec 24
+3	7	3	Pokec, 24	0.82	0.82	residual/comparisons.csv / guarded / bank 0 / pokec 24
+3	7	4	Pokec, 24	1.01	1.01	residual/comparisons.csv / guarded / bank 0 / pokec 24
+4	1	1	Input vertices	3,997,962	3,997,962	scale/raw/capacity_claims.csv
+4	1	2	Input vertices	3,072,441	3,072,441	scale/raw/capacity_claims.csv
+4	2	1	Input edges	34,681,189	34,681,189	scale/raw/capacity_claims.csv
+4	2	2	Input edges	117,185,083	117,185,083	scale/raw/capacity_claims.csv
+4	3	1	Core vertices	1,553,753	1,553,753	scale/raw/capacity_claims.csv
+4	3	2	Core vertices	2,767,105	2,767,105	scale/raw/capacity_claims.csv
+4	4	1	Eligible core edges	27,800,192	27,800,192	scale/raw/capacity_claims.csv
+4	4	2	Eligible core edges	116,065,583	116,065,583	scale/raw/capacity_claims.csv
+4	5	1	Pair space ($10^{12}$)	386.43	386.43	scale/raw/capacity_claims.csv
+4	5	2	Pair space ($10^{12}$)	6,735.61	6,735.61	scale/raw/capacity_claims.csv
+4	6	1	Interacting pairs	5,143,128	5,143,128	scale/raw/*.k8.timing{1,2,3}.csv / synergy_pairs
+4	6	2	Interacting pairs	1,479,233	1,479,233	scale/raw/*.k8.timing{1,2,3}.csv / synergy_pairs
+4	7	1	Excess incidences	8,051,016	8,051,016	scale/raw/capacity_claims.csv
+4	7	2	Excess incidences	1,571,276	1,571,276	scale/raw/capacity_claims.csv
+4	8	1	Hidden vertices	88,903	88,903	scale/raw/capacity_claims.csv
+4	8	2	Hidden vertices	37,472	37,472	scale/raw/capacity_claims.csv
+4	9	1	Immediate hidden exits	3,101,508	3,101,508	scale/raw/capacity_claims.csv
+4	9	2	Immediate hidden exits	1,346,328	1,346,328	scale/raw/capacity_claims.csv
+4	10	1	Propagated hidden exits	3,083,079	3,083,079	scale/raw/capacity_claims.csv
+4	10	2	Propagated hidden exits	150,626	150,626	scale/raw/capacity_claims.csv
+4	11	1	Logical postings	54,791,783	54,791,783	scale/raw/capacity_claims.csv
+4	11	2	Logical postings	231,827,567	231,827,567	scale/raw/capacity_claims.csv
+4	12	1	Stored active postings	729,073	729,073	scale/raw/capacity_claims.csv
+4	12	2	Stored active postings	297,397	297,397	scale/raw/capacity_claims.csv
+4	13	1	CSR reconstruction probes	811,913	811,913	scale/raw/capacity_claims.csv
+4	13	2	CSR reconstruction probes	337,578	337,578	scale/raw/capacity_claims.csv
+4	14	1	Full pass (s)	4.629	4.629	scale/raw/capacity_claims.csv
+4	14	2	Full pass (s)	12.547	12.547	scale/raw/capacity_claims.csv
+4	15	1	Profile + query (s)	1.141	1.141	scale/raw/capacity_claims.csv
+4	15	2	Profile + query (s)	0.947	0.947	scale/raw/capacity_claims.csv
+4	16	1	Peak RSS (GiB)	1.701	1.701	scale/raw/capacity_claims.csv
+4	16	2	Peak RSS (GiB)	5.867	5.867	scale/raw/capacity_claims.csv
+5	1	1	Amazon 5	0.144	0.144	paper/point_table.py / Amazon 5
+5	1	2	Amazon 5	2.29/5.12	2.29/5.12	paper/point_table.py / Amazon 5
+5	1	3	Amazon 5	3.02	3.02	paper/point_table.py / Amazon 5
+5	1	4	Amazon 5	0.531/1.252	0.531/1.252	paper/point_table.py / Amazon 5
+5	1	5	Amazon 5	2.09×	2.09×	paper/point_table.py / Amazon 5
+5	2	1	AstroPh 10	0.016	0.016	paper/point_table.py / AstroPh 10
+5	2	2	AstroPh 10	0.04/1.92	0.04/1.92	paper/point_table.py / AstroPh 10
+5	2	3	AstroPh 10	1.85	1.85	paper/point_table.py / AstroPh 10
+5	2	4	AstroPh 10	0.090/0.171	0.090/0.171	paper/point_table.py / AstroPh 10
+5	2	5	AstroPh 10	5.01×	5.01×	paper/point_table.py / AstroPh 10
+5	3	1	DBLP 10	0.063	0.063	paper/point_table.py / DBLP 10
+5	3	2	DBLP 10	0.32/2.52	0.32/2.52	paper/point_table.py / DBLP 10
+5	3	3	DBLP 10	2.30	2.30	paper/point_table.py / DBLP 10
+5	3	4	DBLP 10	0.291/0.571	0.291/0.571	paper/point_table.py / DBLP 10
+5	3	5	DBLP 10	7.16×	7.16×	paper/point_table.py / DBLP 10
+5	4	1	YouTube 8	0.197	0.197	paper/point_table.py / YouTube 8
+5	4	2	YouTube 8	0.71/14.61	0.71/14.61	paper/point_table.py / YouTube 8
+5	4	3	YouTube 8	7.77	7.77	paper/point_table.py / YouTube 8
+5	4	4	YouTube 8	0.210/0.521	0.210/0.521	paper/point_table.py / YouTube 8
+5	4	5	YouTube 8	2.24×	2.24×	paper/point_table.py / YouTube 8
+5	5	1	Wiki-Talk 10	0.140	0.140	paper/point_table.py / Wiki-Talk 10
+5	5	2	Wiki-Talk 10	0.22/11.01	0.22/11.01	paper/point_table.py / Wiki-Talk 10
+5	5	3	Wiki-Talk 10	18.83	18.83	paper/point_table.py / Wiki-Talk 10
+5	5	4	Wiki-Talk 10	0.100/0.231	0.100/0.231	paper/point_table.py / Wiki-Talk 10
+5	5	5	Wiki-Talk 10	2.70×	2.70×	paper/point_table.py / Wiki-Talk 10
+5	6	1	Pokec 8	2.159	2.159	paper/point_table.py / Pokec 8
+5	6	2	Pokec 8	3.83/242.27	3.83/242.27	paper/point_table.py / Pokec 8
+5	6	3	Pokec 8	114.97	114.97	paper/point_table.py / Pokec 8
+5	6	4	Pokec 8	0.451/1.121	0.451/1.121	paper/point_table.py / Pokec 8
+5	6	5	Pokec 8	2.09×	2.09×	paper/point_table.py / Pokec 8
+5	7	1	Pokec 24	1.839	1.839	paper/point_table.py / Pokec 24
+5	7	2	Pokec 24	5.19/142.36	5.19/142.36	paper/point_table.py / Pokec 24
+5	7	3	Pokec 24	81.08	81.08	paper/point_table.py / Pokec 24
+5	7	4	Pokec 24	0.831/2.183	0.831/2.183	paper/point_table.py / Pokec 24
+5	7	5	Pokec 24	3.64×	3.64×	paper/point_table.py / Pokec 24
+6	1	1	Amazon 5	0.491	0.491	paper/mixed_table.py / Amazon 5
+6	1	2	Amazon 5	0.743	0.743	paper/mixed_table.py / Amazon 5
+6	1	3	Amazon 5	0.207	0.207	paper/mixed_table.py / Amazon 5
+6	1	4	Amazon 5	0.0516	0.0516	paper/mixed_table.py / Amazon 5
+6	1	5	Amazon 5	3/2	3/2	paper/mixed_table.py / Amazon 5
+6	2	1	AstroPh 10	0.0309	0.0309	paper/mixed_table.py / AstroPh 10
+6	2	2	AstroPh 10	0.0317	0.0317	paper/mixed_table.py / AstroPh 10
+6	2	3	AstroPh 10	0.0346	0.0346	paper/mixed_table.py / AstroPh 10
+6	2	4	AstroPh 10	0.0128	0.0128	paper/mixed_table.py / AstroPh 10
+6	2	5	AstroPh 10	>10/>10	>10/>10	paper/mixed_table.py / AstroPh 10
+6	3	1	DBLP 10	0.0914	0.0914	paper/mixed_table.py / DBLP 10
+6	3	2	DBLP 10	0.157	0.157	paper/mixed_table.py / DBLP 10
+6	3	3	DBLP 10	0.0919	0.0919	paper/mixed_table.py / DBLP 10
+6	3	4	DBLP 10	0.0176	0.0176	paper/mixed_table.py / DBLP 10
+6	3	5	DBLP 10	>10/2	>10/2	paper/mixed_table.py / DBLP 10
+6	4	1	YouTube 8	0.400	0.400	paper/mixed_table.py / YouTube 8
+6	4	2	YouTube 8	0.479	0.479	paper/mixed_table.py / YouTube 8
+6	4	3	YouTube 8	0.302	0.302	paper/mixed_table.py / YouTube 8
+6	4	4	YouTube 8	0.0837	0.0837	paper/mixed_table.py / YouTube 8
+6	4	5	YouTube 8	5/3	5/3	paper/mixed_table.py / YouTube 8
+6	5	1	Wiki-Talk 10	0.224	0.224	paper/mixed_table.py / Wiki-Talk 10
+6	5	2	Wiki-Talk 10	0.236	0.236	paper/mixed_table.py / Wiki-Talk 10
+6	5	3	Wiki-Talk 10	0.222	0.222	paper/mixed_table.py / Wiki-Talk 10
+6	5	4	Wiki-Talk 10	0.0547	0.0547	paper/mixed_table.py / Wiki-Talk 10
+6	5	5	Wiki-Talk 10	9/8	9/8	paper/mixed_table.py / Wiki-Talk 10
+6	6	1	Pokec 8	5.500	5.500	paper/mixed_table.py / Pokec 8
+6	6	2	Pokec 8	6.096	6.096	paper/mixed_table.py / Pokec 8
+6	6	3	Pokec 8	4.112	4.112	paper/mixed_table.py / Pokec 8
+6	6	4	Pokec 8	1.739	1.739	paper/mixed_table.py / Pokec 8
+6	6	5	Pokec 8	4/4	4/4	paper/mixed_table.py / Pokec 8
+6	7	1	Pokec 24	4.047	4.047	paper/mixed_table.py / Pokec 24
+6	7	2	Pokec 24	6.251	6.251	paper/mixed_table.py / Pokec 24
+6	7	3	Pokec 24	3.238	3.238	paper/mixed_table.py / Pokec 24
+6	7	4	Pokec 24	0.897	0.897	paper/mixed_table.py / Pokec 24
+6	7	5	Pokec 24	5/2	5/2	paper/mixed_table.py / Pokec 24
+S1	1	1	1\%	41.3	41.3	paper/bank_table.py / 1\%
+S1	1	2	1\%	4.82	4.82	paper/bank_table.py / 1\%
+S1	1	3	1\%	1.920	1.920	paper/bank_table.py / 1\%
+S1	1	4	1\%	0.139	0.139	paper/bank_table.py / 1\%
+S1	1	5	1\%	1.426	1.426	paper/bank_table.py / 1\%
+S1	1	6	1\%	0.070	0.070	paper/bank_table.py / 1\%
+S1	2	1	5\%	50.6	50.6	paper/bank_table.py / 5\%
+S1	2	2	5\%	4.81	4.81	paper/bank_table.py / 5\%
+S1	2	3	5\%	1.852	1.852	paper/bank_table.py / 5\%
+S1	2	4	5\%	0.120	0.120	paper/bank_table.py / 5\%
+S1	2	5	5\%	1.594	1.594	paper/bank_table.py / 5\%
+S1	2	6	5\%	0.066	0.066	paper/bank_table.py / 5\%
+S1	3	1	10\%	56.2	56.2	paper/bank_table.py / 10\%
+S1	3	2	10\%	4.43	4.43	paper/bank_table.py / 10\%
+S1	3	3	10\%	1.877	1.877	paper/bank_table.py / 10\%
+S1	3	4	10\%	0.111	0.111	paper/bank_table.py / 10\%
+S1	3	5	10\%	1.478	1.478	paper/bank_table.py / 10\%
+S1	3	6	10\%	0.064	0.064	paper/bank_table.py / 10\%
+S1	4	1	25\%	84.3	84.3	paper/bank_table.py / 25\%
+S1	4	2	25\%	4.32	4.32	paper/bank_table.py / 25\%
+S1	4	3	25\%	2.275	2.275	paper/bank_table.py / 25\%
+S1	4	4	25\%	0.114	0.114	paper/bank_table.py / 25\%
+S1	4	5	25\%	2.094	2.094	paper/bank_table.py / 25\%
+S1	4	6	25\%	0.063	0.063	paper/bank_table.py / 25\%
+S1	5	1	50\%	100.3	100.3	paper/bank_table.py / 50\%
+S1	5	2	50\%	4.33	4.33	paper/bank_table.py / 50\%
+S1	5	3	50\%	2.733	2.733	paper/bank_table.py / 50\%
+S1	5	4	50\%	0.110	0.110	paper/bank_table.py / 50\%
+S1	5	5	50\%	2.054	2.054	paper/bank_table.py / 50\%
+S1	5	6	50\%	0.061	0.061	paper/bank_table.py / 50\%
+S1	6	1	100\%	133.8	133.8	paper/bank_table.py / 100\%
+S1	6	2	100\%	4.31	4.31	paper/bank_table.py / 100\%
+S1	6	3	100\%	1.574	1.574	paper/bank_table.py / 100\%
+S1	6	4	100\%	0.112	0.112	paper/bank_table.py / 100\%
+S1	6	5	100\%	1.904	1.904	paper/bank_table.py / 100\%
+S1	6	6	100\%	0.063	0.063	paper/bank_table.py / 100\%
+7	1	1	Singleton $a$	9.73	9.73	paper/protection_table.py / First-order $a$
+7	1	2	Singleton $a$	9.63	9.63	paper/protection_table.py / First-order $a$
+7	1	3	Singleton $a$	65.37	65.37	paper/protection_table.py / First-order $a$
+7	1	4	Singleton $a$	64.41	64.41	paper/protection_table.py / First-order $a$
+7	1	5	Singleton $a$	99.99995	99.99995	paper/protection_table.py / First-order $a$
+7	1	6	Singleton $a$	80.64	80.64	paper/protection_table.py / First-order $a$
+7	2	1	Highest degree	0	0	paper/protection_table.py / Highest degree
+7	2	2	Highest degree	0	0	paper/protection_table.py / Highest degree
+7	2	3	Highest degree	0	0	paper/protection_table.py / Highest degree
+7	2	4	Highest degree	0	0	paper/protection_table.py / Highest degree
+7	2	5	Highest degree	0	0	paper/protection_table.py / Highest degree
+7	2	6	Highest degree	0	0	paper/protection_table.py / Highest degree
+7	3	1	Lowest degree	4.61	4.61	paper/protection_table.py / Lowest degree
+7	3	2	Lowest degree	6.90	6.90	paper/protection_table.py / Lowest degree
+7	3	3	Lowest degree	47.76	47.76	paper/protection_table.py / Lowest degree
+7	3	4	Lowest degree	50.74	50.74	paper/protection_table.py / Lowest degree
+7	3	5	Lowest degree	99.99998	99.99998	paper/protection_table.py / Lowest degree
+7	3	6	Lowest degree	91.04	91.04	paper/protection_table.py / Lowest degree
+7	4	1	Degree screen	0.000253	0.000253	paper/protection_table.py / Degree-$(k{+}1)$ screen
+7	4	2	Degree screen	8.57	8.57	paper/protection_table.py / Degree-$(k{+}1)$ screen
+7	4	3	Degree screen	0.000177	0.000177	paper/protection_table.py / Degree-$(k{+}1)$ screen
+7	4	4	Degree screen	33.31	33.31	paper/protection_table.py / Degree-$(k{+}1)$ screen
+7	4	5	Degree screen	3.41	3.41	paper/protection_table.py / Degree-$(k{+}1)$ screen
+7	4	6	Degree screen	92.27	92.27	paper/protection_table.py / Degree-$(k{+}1)$ screen
+7	5	1	Excess $b$	4.02	4.02	paper/protection_table.py / Excess $b$
+7	5	2	Excess $b$	16.57	16.57	paper/protection_table.py / Excess $b$
+7	5	3	Excess $b$	38.46	38.46	paper/protection_table.py / Excess $b$
+7	5	4	Excess $b$	73.56	73.56	paper/protection_table.py / Excess $b$
+7	5	5	Excess $b$	71.12	71.12	paper/protection_table.py / Excess $b$
+7	5	6	Excess $b$	100	100	paper/protection_table.py / Excess $b$
+7	6	1	Hidden $h$	0.00161	0.00161	paper/protection_table.py / Hidden mass $h$
+7	6	2	Hidden $h$	31.39	31.39	paper/protection_table.py / Hidden mass $h$
+7	6	3	Hidden $h$	0.000450	0.000450	paper/protection_table.py / Hidden mass $h$
+7	6	4	Hidden $h$	84.23	84.23	paper/protection_table.py / Hidden mass $h$
+7	6	5	Hidden $h$	3.27	3.27	paper/protection_table.py / Hidden mass $h$
+7	6	6	Hidden $h$	100	100	paper/protection_table.py / Hidden mass $h$
+7	7	1	Propagated $c$	0.00161	0.00161	paper/protection_table.py / Propagated $c$
+7	7	2	Propagated $c$	31.35	31.35	paper/protection_table.py / Propagated $c$
+7	7	3	Propagated $c$	0.000450	0.000450	paper/protection_table.py / Propagated $c$
+7	7	4	Propagated $c$	84.23	84.23	paper/protection_table.py / Propagated $c$
+7	7	5	Propagated $c$	4.56	4.56	paper/protection_table.py / Propagated $c$
+7	7	6	Propagated $c$	87.87	87.87	paper/protection_table.py / Propagated $c$
+9	1	1	Bitcoin Alpha	24,186	24,186	scripts/sources.json / unit.w digest / alpha
+9	1	2	Bitcoin Alpha	8	8	results/ablation-summary.csv / alpha
+9	1	3	Bitcoin Alpha	0	0	results/ablation-summary.csv / alpha
+9	1	4	Bitcoin Alpha	1,425	1,425	results/ablation-summary.csv / alpha
+9	1	5	Bitcoin Alpha	0.35%	0.35%	results/ablation-summary.csv / alpha
+9	2	1	Bitcoin OTC	35,592	35,592	scripts/sources.json / unit.w digest / otc
+9	2	2	Bitcoin OTC	14	14	results/ablation-summary.csv / otc
+9	2	3	Bitcoin OTC	0	0	results/ablation-summary.csv / otc
+9	2	4	Bitcoin OTC	2,190	2,190	results/ablation-summary.csv / otc
+9	2	5	Bitcoin OTC	0.90%	0.90%	results/ablation-summary.csv / otc
+9	3	1	Epinions	840,799	840,799	results/density-summary.csv / epinions
+9	3	2	Epinions	429	429	results/ablation-summary.csv / epinions
+9	3	3	Epinions	0	0	results/ablation-summary.csv / epinions
+9	3	4	Epinions	44,443	44,443	results/ablation-summary.csv / epinions
+9	3	5	Epinions	2.04%	2.04%	results/ablation-summary.csv / epinions
+9	4	1	Pokec	30,622,564	30,622,564	results/pokec-graph.json / pokec
+9	4	2	Pokec	4,172	4,172	results/ablation-summary.csv / pokec
+9	4	3	Pokec	0	0	results/ablation-summary.csv / pokec
+9	4	4	Pokec	510,665	510,665	results/ablation-summary.csv / pokec
+9	4	5	Pokec	0.00%	0.00%	results/ablation-summary.csv / pokec

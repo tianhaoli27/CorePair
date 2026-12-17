@@ -1,0 +1,33 @@
+{
+  "gs/planB.cpp": {
+    "normalized_assembly_sha256": "35abf01372df9b76ec094e06b56b485f6e3863a6bff52de58de2074944616b47",
+    "flags": [
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-march=native",
+      "-fopenmp",
+      "-Ibase/residual/pinned",
+      "-Iparallel"
+    ],
+    "bytes": 580693,
+    "equal": true
+  },
+  "parallel/cpomp.cpp": {
+    "normalized_assembly_sha256": "62fbccbfb0b09cbf98d1d28307f0bd5723168c3ceea4cbe707484ccab65a6eda",
+    "flags": [
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-march=native",
+      "-fopenmp",
+      "-Ibase/residual/pinned",
+      "-Iparallel"
+    ],
+    "bytes": 598290,
+    "equal": true
+  },
+  "parallel/v1/cpomp.cpp": {
+    "identical_source": "gs/planB.cpp"
+  }
+}

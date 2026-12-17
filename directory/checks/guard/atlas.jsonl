@@ -1,0 +1,1 @@
+{"method": "session", "label": "atlas", "cwd": "closeout", "epoch": 1797166915.0033083, "total_kib": 10206444, "start_free_kib": 9231908, "as_limit_kib": 6545464, "affinity": [0, 1, 2, 3, 4, 5, 6, 7, 8], "sample_interval_ms": 50, "end": 1797166920.2852535, "samples": 103, "max_sampled_tree_kib": 4840, "min_available_kib": 9231908, "max_child_rss_kib": 6288, "stop": "", "exit": 0}

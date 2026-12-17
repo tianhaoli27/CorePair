@@ -1,0 +1,4 @@
+{"gate":"serial_vs_omp","threads":1,"sha256":"a146b8829dedb81e4ae06fbd39cb33962325a7432946785c600bc71605cf4837","rows":405,"core_edges":4674,"bank":90,"K":0,"Q":0,"B":0,"fnv":11050170085706512182,"mismatches":0}
+{"gate":"serial_vs_omp","threads":2,"sha256":"a146b8829dedb81e4ae06fbd39cb33962325a7432946785c600bc71605cf4837","rows":405,"core_edges":4674,"bank":90,"K":0,"Q":0,"B":0,"fnv":11050170085706512182,"mismatches":0}
+{"gate":"serial_vs_omp","threads":4,"sha256":"a146b8829dedb81e4ae06fbd39cb33962325a7432946785c600bc71605cf4837","rows":405,"core_edges":4674,"bank":90,"K":0,"Q":0,"B":0,"fnv":11050170085706512182,"mismatches":0}
+{"gate":"serial_vs_omp","threads":8,"sha256":"a146b8829dedb81e4ae06fbd39cb33962325a7432946785c600bc71605cf4837","rows":405,"core_edges":4674,"bank":90,"K":0,"Q":0,"B":0,"fnv":11050170085706512182,"mismatches":0}

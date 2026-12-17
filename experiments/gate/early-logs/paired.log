@@ -1,0 +1,26 @@
+alpha-alt full matched 1323 37 0 0
+alpha-alt 18 timed calls complete
+alpha-deptnested full matched 1190 35 0 0
+alpha-deptnested 18 timed calls complete
+alpha-deptcycle full matched 0 0 0 0
+alpha-deptcycle 18 timed calls complete
+otc-alt full matched 2053 46 0 0
+otc-alt 18 timed calls complete
+otc-deptnested full matched 1809 43 0 0
+otc-deptnested 18 timed calls complete
+otc-deptcycle full matched 0 0 0 0
+otc-deptcycle 18 timed calls complete
+hold0-nested full matched 432 21 0 0
+hold0-nested 18 timed calls complete
+hold3-nested full matched 432 21 0 0
+hold3-nested 18 timed calls complete
+hold48-nested full matched 432 7 1 0
+hold48-nested 18 timed calls complete
+hold32-nested full matched 384 5 1 0
+hold32-nested 18 timed calls complete
+epinions-alt full matched 35662 189 0 0
+epinions-alt 18 timed calls complete
+epinions-deptnested full matched 44723 212 0 0
+epinions-deptnested 18 timed calls complete
+epinions-deptcycle full matched 0 0 0 0
+epinions-deptcycle 18 timed calls complete

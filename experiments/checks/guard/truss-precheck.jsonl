@@ -1,0 +1,1 @@
+{"label": "truss-precheck", "cwd": "truss", "epoch": 1797162727.9882183, "total_kib": 10206444, "start_free_kib": 8376024, "as_limit_kib": 6301967, "affinity": [0, 1, 2, 3, 4, 5, 6, 7, 8], "sample_interval_ms": 100, "end": 1797162765.1672158, "samples": 368, "max_sampled_tree_kib": 1948, "min_available_kib": 7726112, "max_child_rss_kib": 396140, "stop": "", "exit": 0}

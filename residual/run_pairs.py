@@ -39,7 +39,7 @@ def rows(job):
 
 def compile_tools(build, variant):
     build.mkdir(parents=True,exist_ok=True)
-    for out,src in (("corepair","frozen/paircore_implicit.cpp"),("residual","residual_guarded.cpp" if variant=="guarded" else "residual_corona.cpp"),
+    for out,src in (("corepair","pinned/paircore_implicit.cpp"),("residual","residual_guarded.cpp" if variant=="guarded" else "residual_corona.cpp"),
                     ("measure","measure.cpp")):
         subprocess.run(["g++",*FLAGS,str(HERE/src),"-o",str(build/out)],check=True)
 
@@ -61,7 +61,7 @@ def execute(a):
              "residual_variant":a.variant,"seed":71,"trials":a.trials,"warmups_per_method":1,"warm_cache":True,
              "stages":"warmup, paired timings, independent full node export; all fresh processes",
              "source_sha256":{str(p.relative_to(HERE)):sha(p) for p in
-                 [HERE/"frozen/paircore_implicit.cpp",HERE/"frozen/corepair_common.hpp",HERE/("residual_guarded.cpp" if a.variant=="guarded" else "residual_corona.cpp"),HERE/"measure.cpp"]},
+                 [HERE/"pinned/paircore_implicit.cpp",HERE/"pinned/corepair_common.hpp",HERE/("residual_guarded.cpp" if a.variant=="guarded" else "residual_corona.cpp"),HERE/"measure.cpp"]},
              "binary_sha256":{n:sha(build/n) for n in ("corepair","residual","measure")},
              "graph_sha256":{k:sha(v) for k,v in all_graphs.items()}}
     dump(out/"environment.json",machine)

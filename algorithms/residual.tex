@@ -1,0 +1,20 @@
+\begin{algorithm}[t]
+\small
+\caption{Plan A. Guarded residual aggregation}
+\label{alg:residual}
+\begin{algorithmic}[1]
+\Require Bank $D$, weights $t_e$, zero moments $M_v$ and excess $b_v$.
+\State Partition $D$ by corona into active $D_i$ and silent edges.
+\State Profile each $i$, add $(T_i,Q_i)$ on $F_i$ to $M_v$, post lengths in descending order.
+\For{each $i$, with fresh buckets and $H_i$ installed until loop end}
+  \State Union new tight vertices with tight neighbors on old roots.
+  \State For each distinct $j>i$ with $j\sim i$, $q_j\notin F_i$, put $T_j$ at $\mathrm{root}(q_j)$.
+  \State For surviving silent $vu$ with $v$ newly tight, put $t_{vu}$ at
+  $\mathrm{root}(v)$ if $\deg_{H_i}(u)>k$ or $v<u$.
+  \State For each bucket of mass $W$, peel once to get $Y$ and add $T_iW$ to $b$ on $Y$.
+  \State Within each bucket, debit $T_iT_j$ on $F_j\setminus F_i$ per active $j$.
+\EndFor
+\State For $s_v=1$, $|S_v|\ge2$, peel one star pair and add $Z(S_v)$ on $C_v$.
+\State \Return first moments, $b$ and Eq.~\eqref{eq:weighted} on every row.
+\end{algorithmic}
+\end{algorithm}

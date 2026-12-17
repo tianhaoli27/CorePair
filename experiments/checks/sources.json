@@ -1,0 +1,54 @@
+{
+  "grqc": {
+    "compressed_sha256": "a254442cdf5d684712578b630c2e0d7543518ab154ef2341cabb607572ce7230",
+    "url": "https://snap.stanford.edu/data/ca-GrQc.txt.gz",
+    "rows": 28980,
+    "n": 5241,
+    "m": 14484,
+    "normalize_rss_kib": 10496,
+    "sha256": "ef58a860fae73d31ac01ddbac1c8fb8f6e1c05554c8db665595811ade5d19a12",
+    "ids": "b5ab44c8ccd403652be4b1285f064241776c88bff14cb30ae48d063215a17da0"
+  },
+  "astro": {
+    "compressed_sha256": "51bf1e2cace269b884481a8502474efa67c0fd01d998ff7f5a154d7d3e527f27",
+    "url": "https://snap.stanford.edu/data/ca-AstroPh.txt.gz",
+    "rows": 396160,
+    "n": 18771,
+    "m": 198050,
+    "normalize_rss_kib": 10496,
+    "sha256": "bb91653b40056b87c7f859a911e0f506109a0b1812e2b7df79caaf41447ee438",
+    "ids": "0a215d09d08fd3b6390f6e9e8c3bf48dbfb96082f33680ef6484ecc03e35325d"
+  },
+  "amazon": {
+    "compressed_sha256": "bb4b9fcf549c9174049e885e9a0a4057c9724846e7297c4a1ea299b8e92eec34",
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-amazon.ungraph.txt.gz",
+    "rows": 925872,
+    "n": 334863,
+    "m": 925872,
+    "normalize_rss_kib": 14516,
+    "sha256": "1e19010993a57505c49e898ce6d9a58fae3b9cfa8b500daa3d23871b193c8468",
+    "ids": "b349a66b2455667cb8b6b8abecee8850f521b73ef876561c858597ec2bb496fa"
+  },
+  "dblp": {
+    "compressed_sha256": "9eb0bd30312ddd04e2624f7c36c0983a2e99b116f0385be5a7fce6d6170f4cb3",
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-dblp.ungraph.txt.gz",
+    "rows": 1049866,
+    "n": 317080,
+    "m": 1049866,
+    "normalize_rss_kib": 14884,
+    "sha256": "d25ed6a024aedc4010e9e55c4bae1bf34073de38911f17dc7da6395ab4876523",
+    "ids": "28f6453ee8c2cb4336e2a1a3f9513b51aaebc7d4a4f75ffb4214f050f7a65b66"
+  },
+  "alpha": {
+    "compressed_sha256": "3a178611b9c2f39c9a0dc75936f28557317f1733319b49da4838232b3757cd76",
+    "url": "https://snap.stanford.edu/data/soc-sign-bitcoinalpha.csv.gz"
+  },
+  "otc": {
+    "compressed_sha256": "6424ac981dad3a019f697fc1b9fcd85c19d8d9f039797758e9ffb6fea100c373",
+    "url": "https://snap.stanford.edu/data/soc-sign-bitcoinotc.csv.gz"
+  },
+  "epinions": {
+    "compressed_sha256": "214513a32f1375695ceab7d7581e463ebe44daa573492de699b0c5d1cf3dde60",
+    "url": "https://snap.stanford.edu/data/soc-sign-epinions.txt.gz"
+  }
+}

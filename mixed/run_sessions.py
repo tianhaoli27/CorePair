@@ -104,13 +104,13 @@ def main():
         fixed=folder/'verify_index'
         _,_=build_index(builder,graph,k,fixed,env)
         for name,entry in manifest['files'].items():
-            if sha(fixed/(name+'.bin'))!=entry['sha256']:raise ValueError((case,name,'frozen index mismatch'))
+            if sha(fixed/(name+'.bin'))!=entry['sha256']:raise ValueError((case,name,'pinned index mismatch'))
         def invoke(mode,source,plan,origin,export=None):
             command=[session,mode,source,str(k),plans[plan],str(origin)]
             if export:command.append(export)
             proc=subprocess.run(command,env=env,check=True,capture_output=True,text=True)
             return list(csv.DictReader(io.StringIO(proc.stdout)))
-        frozen={r['id']:r for r in csv.DictReader((ROOT/'weights/results'/f'weighted_rows_{case}.csv').open())
+        pinned={r['id']:r for r in csv.DictReader((ROOT/'weights/results'/f'weighted_rows_{case}.csv').open())
                 if r['mode']=='resident'}
         receipts=[]
         for mode in 'ABC':
@@ -119,11 +119,11 @@ def main():
             for rep in replies:
                 id=rep['id'];f=dest/(id+'.csv');digest=sha(f)
                 old_id='u50' if id=='u50_71' else id
-                if old_id in frozen and digest!=frozen[old_id]['sha256']:raise ValueError((case,mode,id,'archive mismatch'))
+                if old_id in pinned and digest!=pinned[old_id]['sha256']:raise ValueError((case,mode,id,'archive mismatch'))
                 reference=folder/'check_A'/(id+'.csv')
                 if mode!='A' and not filecmp.cmp(reference,f,shallow=False):raise ValueError((case,mode,id,'bytes differ'))
                 receipts.append(dict(case=case,plan=mode,id=id,rows=1024 if id=='points' else manifest['n'],
-                                     bytes=f.stat().st_size,sha256=digest,frozen_sha256=frozen.get(old_id,{}).get('sha256',''),
+                                     bytes=f.stat().st_size,sha256=digest,pinned_sha256=pinned.get(old_id,{}).get('sha256',''),
                                      fingerprint=rep['fingerprint'],single=rep['single'],excess=rep['excess'],total=rep['total']))
             if mode!='A':shutil.rmtree(dest)
         # Exercise the same compiled standalone entry points against the session's unit ledger.

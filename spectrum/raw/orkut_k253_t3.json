@@ -6,7 +6,7 @@
   "stderr": "orkut_k253_t3.stderr",
   "process": {
     "argv": [
-      "./bin/frozen",
+      "./bin/pinned",
       "./graphs/orkut/graph.u32",
       "253",
       "0",

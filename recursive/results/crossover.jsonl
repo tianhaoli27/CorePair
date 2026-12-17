@@ -1,0 +1,2 @@
+{"graph":"otc","m":35592,"lower":3662,"upper":3672,"rule":"median bracket on nested PCG64(7117) prefixes; resolution <=0.05 percentage point"}
+{"graph":"epinions","m":840799,"lower":28638,"upper":29032,"rule":"median bracket on nested PCG64(7117) prefixes; resolution <=0.05 percentage point"}

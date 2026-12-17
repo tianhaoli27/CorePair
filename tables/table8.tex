@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\caption{Triangle support on Xeon, medians of four processes. Full-bank time includes enumeration and peeling. For 2,048 edges, Pair and Tight use the same rollback engine before and after tight grouping. Gain compares the faster of these two with the boundary join. $Q$ counts interacting pairs and $K$ distinct replay keys.}
+\label{tab:truss}
+\centering\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrrr@{}}
+\toprule
+&\multicolumn{5}{c}{Full bank} &\multicolumn{5}{c}{2,048 edges, seed 7117}\\
+\cmidrule(lr){2-6}\cmidrule(l){7-11}
+Truss & Input edges & Bank & Live triangles & RSS (MiB) & Time (ms) & $Q$ / $K$ & Pair (ms) & Tight (ms) & Join (ms) & Gain\\
+\midrule
+GrQc 4 & 14,484 & 9,756 & 46,894 & 20.8 & 28.02 & 416 / 385 & 380.36 & 329.01 & 14.36 & 22.91$\times$\\
+AstroPh 7 & 198,050 & 155,283 & 1,296,832 & 245.8 & 961.89 & 35 / 34 & 2,176.06 & 2,103.12 & 208.87 & 10.07$\times$\\
+DBLP 5 & 1,049,866 & 582,683 & 1,962,668 & 447.2 & 2,531.36 & \textbf{7 / 7} & 2,416.18 & 2,450.52 & 757.97 & 3.19$\times$\\
+Amazon 5 & 925,872 & 214,596 & 292,189 & 155.4 & 1,425.01 & 67 / 66 & 2,549.73 & 2,768.78 & 705.07 & 3.62$\times$\\
+\bottomrule
+\end{tabular*}
+\end{table*}

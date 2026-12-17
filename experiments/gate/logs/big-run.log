@@ -1,0 +1,14 @@
+input {"download": 1, "bytes": 132454730, "code": 0}
+input {"url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz", "source_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14"}
+pokec reference SHA ae1d1093c4f4ab0421074e6dcc2b7f9e3c08cd94c7b11a6e689335814eb79971
+pokec validated 510665 510665 3290 0
+pokec 1 NONE 22444.923 4108352
+pokec 1 BIT 18125.863 4108284
+pokec 1 GATE 16602.287 4108280
+pokec 2 BIT 21751.5 4108284
+pokec 2 GATE 16633.606 4108280
+pokec 2 NONE 17330.391 4108284
+pokec 3 GATE 21279.401 4108280
+pokec 3 NONE 17428.938 4108280
+pokec 3 BIT 17679.67 4108268
+input {"exit": 0}

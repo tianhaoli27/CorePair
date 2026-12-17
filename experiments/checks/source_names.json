@@ -1,0 +1,32 @@
+{
+  "gs/planB.cpp": {
+    "measured": "6430641a83fe6f7575207cd66cd6d9aa5c60f6cbbaf104f8fb1d96af161c381b",
+    "distributed": "b6fca38dc2470e71a17538cfeede4c3dcc06b7137366e706de3300446b7c9f27",
+    "changes": 2,
+    "lines": [
+      283,
+      326
+    ],
+    "symbol": "check_atlas"
+  },
+  "parallel/cpomp.cpp": {
+    "measured": "d95fb789a0e858668390e3a3a6c2226bd6ee270a08ac53599a26ad163e70be15",
+    "distributed": "1f1970e83330a8b606f0004ef1bab8e979f4d04fca38026b96419c869c00f2ff",
+    "changes": 2,
+    "lines": [
+      276,
+      319
+    ],
+    "symbol": "check_atlas"
+  },
+  "parallel/v1/cpomp.cpp": {
+    "measured": "6430641a83fe6f7575207cd66cd6d9aa5c60f6cbbaf104f8fb1d96af161c381b",
+    "distributed": "b6fca38dc2470e71a17538cfeede4c3dcc06b7137366e706de3300446b7c9f27",
+    "changes": 2,
+    "lines": [
+      283,
+      326
+    ],
+    "symbol": "check_atlas"
+  }
+}

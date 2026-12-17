@@ -1,0 +1,124 @@
+{
+  "article": {
+    "title": "CorePair: Factorizing Pair Supports for Second-Order Deletion Queries",
+    "sha256": "298a075c81505f539d6efdf3424ad011e134cb64700bba82c4c38a3cd4c3cf2f",
+    "pages": 14,
+    "displays": {
+      "F1": 2,
+      "F2": 3,
+      "T1": 4,
+      "T2": 6,
+      "F3": 6,
+      "T3": 6,
+      "F4": 7,
+      "T4": 7,
+      "F5": 8,
+      "F6": 8,
+      "T5": 9,
+      "T6": 9,
+      "T7": 9,
+      "F7": 10,
+      "F8": 10,
+      "T8": 12,
+      "F9": 12,
+      "T9": 12
+    },
+    "numbered_results": {
+      "1": 2,
+      "2": 2,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3,
+      "7": 3,
+      "8": 5,
+      "9": 10,
+      "10": 10,
+      "11": 11
+    },
+    "references": [
+      13,
+      14
+    ],
+    "citation_keys": 42,
+    "algorithms": {
+      "1": 4,
+      "2": 4
+    },
+    "file": "CorePair_PVLDB2027.pdf",
+    "body_pages": 12,
+    "citation_groups": 46,
+    "max_citation_group": 2
+  },
+  "sources_sha256": "74aaa43d6c8646eeb7f902695970de8967b31d93e4827cdb5d94cc0b8a255d13",
+  "source_package_sha256": "d6319fb6f9fa1f55ec41b0b3c6603824a3a0ca3cbf8cd4470b7c1ba1f56679bc",
+  "technical_notes": {
+    "file": "docs/technical_notes.pdf",
+    "sha256": "231b232eed09a9382281acff99333c434177fa73dfe9f60fb8173bb6e03e018f",
+    "pages": 14,
+    "displays": {
+      "FS1": 1,
+      "FS2": 1,
+      "TS1": 1,
+      "FS3": 2,
+      "TS2": 2,
+      "TS3": 3,
+      "TS4": 4,
+      "TS5": 6,
+      "TS6": 7,
+      "TS7": 8,
+      "TS8": 8,
+      "TS9": 8,
+      "TS10": 9,
+      "TS11": 9,
+      "TS12": 10,
+      "TS13": 10,
+      "TS14": 10,
+      "TS15": 11,
+      "TS16": 11,
+      "TS17": 11,
+      "TS18": 11,
+      "TS19": 12,
+      "TS20": 12,
+      "TS21": 13,
+      "TS22": 13,
+      "TS23": 13,
+      "TS24": 14
+    },
+    "title": "CorePair: Technical and Reproducibility Notes"
+  },
+  "source_package_file": "CorePair_LaTeX.zip",
+  "bibliography_sha256": "8c68eacab89b333cb7b719738f1edd41a65fa33f3e6ce3bf2289cb19fb7d389d",
+  "citation_index_sha256": "d3a839bafe2013190cb97b18adc2c744e8fdaa21b88ab0c54082de9f39575818",
+  "ledger": {
+    "noncitation_id_ranges": [
+      [
+        1,
+        923
+      ],
+      [
+        986,
+        1036
+      ]
+    ],
+    "kind_counts": {
+      "Abstract": 15,
+      "Citation": 42,
+      "Controlled": 15,
+      "Core": 37,
+      "Example": 5,
+      "Measurement": 127,
+      "Oracle": 4,
+      "Phase": 24,
+      "Plot": 410,
+      "Screen": 12,
+      "Table": 284,
+      "Theory": 33,
+      "Timing": 1,
+      "Trace": 5,
+      "Validation": 2
+    },
+    "claim_sha256": "286a93df9ccb33e5491a5edd993b889f15a4c7cbc051a82e8a370c18e559afe3",
+    "links_sha256": "0edfbf1364b1904c5daf8aaed0825179c2f030682e05fb92954383431cb9e02e"
+  }
+}

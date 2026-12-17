@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify every measured deep-interior size using independent frozen fixed-k peeling."""
+"""Verify every measured deep-interior size using independent pinned fixed-k peeling."""
 import argparse,fcntl,json,subprocess
 from pathlib import Path
 from run_spectrum import SPECS,graph_path,read,store
@@ -26,7 +26,7 @@ def main():
             t=int(r['k'])
             expected=(0,0) if t>=len(hist) else (int(hist[t]['core_vertices']),int(hist[t]['core_edges']))
             assert tuple(int(r[x]) for x in ('core_vertices','core_edges'))==expected
-        p.update(verification='Unchanged frozen induced_core(full,k+2) matches bucket decomposition',
+        p.update(verification='Unchanged pinned induced_core(full,k+2) matches bucket decomposition',
                  checked_thresholds=[k+2 for k in ks])
         store(marker,p)
 if __name__=='__main__':main()

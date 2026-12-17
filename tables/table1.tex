@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering\small
+\caption{The full-bank index consists of 13 arrays (top). Resident costs below are upper bounds unless marked $\Theta$. Space is in words.}
+\label{tab:factor-access}
+\begin{tabularx}{\columnwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Lookup key & Stored payload (number of arrays)\\
+\midrule
+Vertex / edge ID & IDs and degrees (2), endpoints and group or silent token (1, 12 bytes/edge)\\
+Active group & Singleton offsets and sorted losses (2)\\
+Corrected key & Ordered keys, excess offsets and vertices (3)\\
+Silent center & Centers, member and closure lists with offsets (5)\\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}l l l l@{}}
+\toprule
+Plan & Aggregate & Sorted point & Space\\
+\midrule
+Rollback & $g+\sum_e u_e+\sum_{\mathcal J}u_{ef}$ & $D_{ef}$ & $g$\\
+Explicit & $P+2d+J_E+K\bar w$ & $D_{ef}$ & $B_0+2d+K$\\
+Plan A & $P+G_A+r\bar u$ & $D_{ef}$ & $B_0$\\
+Plan B & $P+J_B+K\bar w$ & $D_{ef}$ & $B_0+K$\\
+Plan C & $\Theta(L)$ per scan & $\log(2{+}K)+h$ & $L$\\
+\bottomrule
+\end{tabular*}
+\end{table}

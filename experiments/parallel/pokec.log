@@ -1,0 +1,48 @@
+input {"download": 1, "bytes": 132454730, "code": 0}
+input {"url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz", "source_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14"}
+input {"normalized_sha256": "a12e173e859da5dfa726a6bbccefee5a9ccc0ab155e71134cfd2e3f574aa272a", "id_sha256": "a80511024b38ac9d67e878407ed891b29d5db39642292ded347e2ef558f93463", "rows": 30622564, "n": 1632803, "m": 22301964, "normalize_rss_kib": 259096}
+begin pokec 8
+gate pass pokec 8 {'gate': 'serial_vs_omp', 'threads': 1, 'sha256': '9e53818c5e21eef1bf8fc9446797056c786ecf6082c8c0a1946a621378509227', 'rows': 980916, 'core_edges': 20181409, 'bank': 20181409, 'K': 95178, 'Q': 1978517, 'B': 2446422, 'fnv': 13675838517300324380, 'mismatches': 0}
+v2 pokec 8 1 pinned kernel_ms 801.915 wall_ms 2377.215 MiB 694.2
+v2 pokec 8 1 1 kernel_ms 137.438 wall_ms 1636.307 MiB 574.0
+v2 pokec 8 1 2 kernel_ms 121.183 wall_ms 1595.857 MiB 583.0
+v2 pokec 8 1 4 kernel_ms 78.732 wall_ms 1578.417 MiB 598.3
+v2 pokec 8 1 8 kernel_ms 67.267 wall_ms 1507.848 MiB 630.0
+v2 pokec 8 2 2 kernel_ms 100.181 wall_ms 1462.19 MiB 584.1
+v2 pokec 8 2 4 kernel_ms 84.681 wall_ms 1448.799 MiB 598.3
+v2 pokec 8 2 pinned kernel_ms 870.828 wall_ms 2250.078 MiB 694.1
+v2 pokec 8 2 8 kernel_ms 82.321 wall_ms 1570.14 MiB 629.2
+v2 pokec 8 2 1 kernel_ms 140.207 wall_ms 1741.895 MiB 574.0
+v2 pokec 8 3 4 kernel_ms 85.496 wall_ms 1616.091 MiB 598.6
+v2 pokec 8 3 8 kernel_ms 154.286 wall_ms 1744.665 MiB 629.2
+v2 pokec 8 3 1 kernel_ms 114.363 wall_ms 1580.879 MiB 573.9
+v2 pokec 8 3 2 kernel_ms 100.675 wall_ms 1549.575 MiB 583.7
+v2 pokec 8 3 pinned kernel_ms 976.627 wall_ms 2425.284 MiB 694.1
+v2 pokec 8 4 8 kernel_ms 148.399 wall_ms 1607.985 MiB 629.2
+v2 pokec 8 4 pinned kernel_ms 939.15 wall_ms 2340.626 MiB 694.3
+v2 pokec 8 4 1 kernel_ms 146.243 wall_ms 1675.557 MiB 574.0
+v2 pokec 8 4 2 kernel_ms 229.003 wall_ms 1806.824 MiB 582.3
+v2 pokec 8 4 4 kernel_ms 193.863 wall_ms 1590.109 MiB 600.8
+begin pokec 24
+gate pass pokec 24 {'gate': 'serial_vs_omp', 'threads': 1, 'sha256': '7f0c934f49d33802a4330ac4ab78e248aa6a31a1251222fa46c18192fcfee691', 'rows': 394640, 'core_edges': 11722411, 'bank': 11722411, 'K': 156800, 'Q': 17094172, 'B': 42495471, 'fnv': 14863877994066460501, 'mismatches': 0}
+v2 pokec 24 1 pinned kernel_ms 886.718 wall_ms 2183.328 MiB 626.3
+v2 pokec 24 1 1 kernel_ms 173.236 wall_ms 1623.68 MiB 558.7
+v2 pokec 24 1 2 kernel_ms 152.24 wall_ms 1715.795 MiB 561.9
+v2 pokec 24 1 4 kernel_ms 108.103 wall_ms 1452.845 MiB 570.6
+v2 pokec 24 1 8 kernel_ms 81.406 wall_ms 1376.077 MiB 584.3
+v2 pokec 24 2 2 kernel_ms 163.862 wall_ms 2837.656 MiB 561.6
+v2 pokec 24 2 4 kernel_ms 94.925 wall_ms 1382.991 MiB 570.8
+v2 pokec 24 2 pinned kernel_ms 866.724 wall_ms 2157.105 MiB 626.2
+v2 pokec 24 2 8 kernel_ms 64.074 wall_ms 1368.677 MiB 583.0
+v2 pokec 24 2 1 kernel_ms 186.534 wall_ms 1492.479 MiB 558.7
+v2 pokec 24 3 4 kernel_ms 115.157 wall_ms 2131.165 MiB 568.7
+v2 pokec 24 3 8 kernel_ms 74.153 wall_ms 1417.59 MiB 583.5
+v2 pokec 24 3 1 kernel_ms 218.637 wall_ms 1695.702 MiB 558.8
+v2 pokec 24 3 2 kernel_ms 149.669 wall_ms 1592.909 MiB 562.0
+v2 pokec 24 3 pinned kernel_ms 865.434 wall_ms 2144.496 MiB 626.3
+v2 pokec 24 4 8 kernel_ms 80.178 wall_ms 1671.559 MiB 582.7
+v2 pokec 24 4 pinned kernel_ms 756.874 wall_ms 2053.576 MiB 626.3
+v2 pokec 24 4 1 kernel_ms 170.349 wall_ms 1476.621 MiB 558.7
+v2 pokec 24 4 2 kernel_ms 156.334 wall_ms 1524.453 MiB 562.2
+v2 pokec 24 4 4 kernel_ms 95.929 wall_ms 1389.795 MiB 570.8
+input {"exit": 0}

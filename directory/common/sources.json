@@ -1,0 +1,31 @@
+{
+  "amazon": {
+    "compressed_sha256": "bb4b9fcf549c9174049e885e9a0a4057c9724846e7297c4a1ea299b8e92eec34",
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-amazon.ungraph.txt.gz",
+    "rows": 925872,
+    "n": 334863,
+    "m": 925872,
+    "normalize_rss_kib": 14516,
+    "sha256": "1e19010993a57505c49e898ce6d9a58fae3b9cfa8b500daa3d23871b193c8468",
+    "ids": "b349a66b2455667cb8b6b8abecee8850f521b73ef876561c858597ec2bb496fa"
+  },
+  "dblp": {
+    "compressed_sha256": "9eb0bd30312ddd04e2624f7c36c0983a2e99b116f0385be5a7fce6d6170f4cb3",
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-dblp.ungraph.txt.gz",
+    "rows": 1049866,
+    "n": 317080,
+    "m": 1049866,
+    "normalize_rss_kib": 14884,
+    "sha256": "d25ed6a024aedc4010e9e55c4bae1bf34073de38911f17dc7da6395ab4876523",
+    "ids": "28f6453ee8c2cb4336e2a1a3f9513b51aaebc7d4a4f75ffb4214f050f7a65b66"
+  },
+  "pokec": {
+    "url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz",
+    "compressed_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14",
+    "sha256": "a12e173e859da5dfa726a6bbccefee5a9ccc0ab155e71134cfd2e3f574aa272a",
+    "ids": "a80511024b38ac9d67e878407ed891b29d5db39642292ded347e2ef558f93463",
+    "n": 1632803,
+    "m": 22301964,
+    "rows": 30622564
+  }
+}

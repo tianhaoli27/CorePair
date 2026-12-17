@@ -1,0 +1,285 @@
+table	row	value_column	row_id	value	page	baseline_pt	rendered_row	source
+2	1	1	Amazon, 5	57,499	6	142.3	Amazon, 5 57,499 208,384 21,711,841,536 630,799 3,678,352 8,597 41.73 94.69	Article
+2	1	2	Amazon, 5	208,384	6	142.3	Amazon, 5 57,499 208,384 21,711,841,536 630,799 3,678,352 8,597 41.73 94.69	Article
+2	1	3	Amazon, 5	21,711,841,536	6	142.3	Amazon, 5 57,499 208,384 21,711,841,536 630,799 3,678,352 8,597 41.73 94.69	Article
+2	1	4	Amazon, 5	630,799	6	142.3	Amazon, 5 57,499 208,384 21,711,841,536 630,799 3,678,352 8,597 41.73 94.69	Article
+2	1	5	Amazon, 5	3,678,352	6	142.3	Amazon, 5 57,499 208,384 21,711,841,536 630,799 3,678,352 8,597 41.73 94.69	Article
+2	1	6	Amazon, 5	8,597	6	142.3	Amazon, 5 57,499 208,384 21,711,841,536 630,799 3,678,352 8,597 41.73 94.69	Article
+2	1	7	Amazon, 5	41.73	6	142.3	Amazon, 5 57,499 208,384 21,711,841,536 630,799 3,678,352 8,597 41.73 94.69	Article
+2	1	8	Amazon, 5	94.69	6	142.3	Amazon, 5 57,499 208,384 21,711,841,536 630,799 3,678,352 8,597 41.73 94.69	Article
+2	2	1	AstroPh, 10	8,177	6	152.2	AstroPh, 10 8,177 158,774 12,604,512,151 30,545 43,405 327 80.35 51.75	Article
+2	2	2	AstroPh, 10	158,774	6	152.2	AstroPh, 10 8,177 158,774 12,604,512,151 30,545 43,405 327 80.35 51.75	Article
+2	2	3	AstroPh, 10	12,604,512,151	6	152.2	AstroPh, 10 8,177 158,774 12,604,512,151 30,545 43,405 327 80.35 51.75	Article
+2	2	4	AstroPh, 10	30,545	6	152.2	AstroPh, 10 8,177 158,774 12,604,512,151 30,545 43,405 327 80.35 51.75	Article
+2	2	5	AstroPh, 10	43,405	6	152.2	AstroPh, 10 8,177 158,774 12,604,512,151 30,545 43,405 327 80.35 51.75	Article
+2	2	6	AstroPh, 10	327	6	152.2	AstroPh, 10 8,177 158,774 12,604,512,151 30,545 43,405 327 80.35 51.75	Article
+2	2	7	AstroPh, 10	80.35	6	152.2	AstroPh, 10 8,177 158,774 12,604,512,151 30,545 43,405 327 80.35 51.75	Article
+2	2	8	AstroPh, 10	51.75	6	152.2	AstroPh, 10 8,177 158,774 12,604,512,151 30,545 43,405 327 80.35 51.75	Article
+2	3	1	DBLP, 10	17,849	6	162.2	DBLP, 10 17,849 180,276 16,249,627,950 507,447 1,528,781 1,750 42.37 86.36	Article
+2	3	2	DBLP, 10	180,276	6	162.2	DBLP, 10 17,849 180,276 16,249,627,950 507,447 1,528,781 1,750 42.37 86.36	Article
+2	3	3	DBLP, 10	16,249,627,950	6	162.2	DBLP, 10 17,849 180,276 16,249,627,950 507,447 1,528,781 1,750 42.37 86.36	Article
+2	3	4	DBLP, 10	507,447	6	162.2	DBLP, 10 17,849 180,276 16,249,627,950 507,447 1,528,781 1,750 42.37 86.36	Article
+2	3	5	DBLP, 10	1,528,781	6	162.2	DBLP, 10 17,849 180,276 16,249,627,950 507,447 1,528,781 1,750 42.37 86.36	Article
+2	3	6	DBLP, 10	1,750	6	162.2	DBLP, 10 17,849 180,276 16,249,627,950 507,447 1,528,781 1,750 42.37 86.36	Article
+2	3	7	DBLP, 10	42.37	6	162.2	DBLP, 10 17,849 180,276 16,249,627,950 507,447 1,528,781 1,750 42.37 86.36	Article
+2	3	8	DBLP, 10	86.36	6	162.2	DBLP, 10 17,849 180,276 16,249,627,950 507,447 1,528,781 1,750 42.37 86.36	Article
+2	4	1	YouTube, 8	71,244	6	172.1	YouTube, 8 71,244 1,167,638 681,688,665,703 377,147 512,390 6,600 76.94 40.19	Article
+2	4	2	YouTube, 8	1,167,638	6	172.1	YouTube, 8 71,244 1,167,638 681,688,665,703 377,147 512,390 6,600 76.94 40.19	Article
+2	4	3	YouTube, 8	681,688,665,703	6	172.1	YouTube, 8 71,244 1,167,638 681,688,665,703 377,147 512,390 6,600 76.94 40.19	Article
+2	4	4	YouTube, 8	377,147	6	172.1	YouTube, 8 71,244 1,167,638 681,688,665,703 377,147 512,390 6,600 76.94 40.19	Article
+2	4	5	YouTube, 8	512,390	6	172.1	YouTube, 8 71,244 1,167,638 681,688,665,703 377,147 512,390 6,600 76.94 40.19	Article
+2	4	6	YouTube, 8	6,600	6	172.1	YouTube, 8 71,244 1,167,638 681,688,665,703 377,147 512,390 6,600 76.94 40.19	Article
+2	4	7	YouTube, 8	76.94	6	172.1	YouTube, 8 71,244 1,167,638 681,688,665,703 377,147 512,390 6,600 76.94 40.19	Article
+2	4	8	YouTube, 8	40.19	6	172.1	YouTube, 8 71,244 1,167,638 681,688,665,703 377,147 512,390 6,600 76.94 40.19	Article
+2	5	1	Wiki-Talk, 10	30,786	6	182.1	Wiki-Talk, 10 30,786 921,932 424,978,845,346 151,739 163,133 2,420 93.02 12.32	Article
+2	5	2	Wiki-Talk, 10	921,932	6	182.1	Wiki-Talk, 10 30,786 921,932 424,978,845,346 151,739 163,133 2,420 93.02 12.32	Article
+2	5	3	Wiki-Talk, 10	424,978,845,346	6	182.1	Wiki-Talk, 10 30,786 921,932 424,978,845,346 151,739 163,133 2,420 93.02 12.32	Article
+2	5	4	Wiki-Talk, 10	151,739	6	182.1	Wiki-Talk, 10 30,786 921,932 424,978,845,346 151,739 163,133 2,420 93.02 12.32	Article
+2	5	5	Wiki-Talk, 10	163,133	6	182.1	Wiki-Talk, 10 30,786 921,932 424,978,845,346 151,739 163,133 2,420 93.02 12.32	Article
+2	5	6	Wiki-Talk, 10	2,420	6	182.1	Wiki-Talk, 10 30,786 921,932 424,978,845,346 151,739 163,133 2,420 93.02 12.32	Article
+2	5	7	Wiki-Talk, 10	93.02	6	182.1	Wiki-Talk, 10 30,786 921,932 424,978,845,346 151,739 163,133 2,420 93.02 12.32	Article
+2	5	8	Wiki-Talk, 10	12.32	6	182.1	Wiki-Talk, 10 30,786 921,932 424,978,845,346 151,739 163,133 2,420 93.02 12.32	Article
+2	6	1	Pokec, 8	980,916	6	192.1	Pokec, 8 980,916 20,181,409 203,644,624,521,936 1,978,517 2,446,422 38,770 82.12 30.68	Article
+2	6	2	Pokec, 8	20,181,409	6	192.1	Pokec, 8 980,916 20,181,409 203,644,624,521,936 1,978,517 2,446,422 38,770 82.12 30.68	Article
+2	6	3	Pokec, 8	203,644,624,521,936	6	192.1	Pokec, 8 980,916 20,181,409 203,644,624,521,936 1,978,517 2,446,422 38,770 82.12 30.68	Article
+2	6	4	Pokec, 8	1,978,517	6	192.1	Pokec, 8 980,916 20,181,409 203,644,624,521,936 1,978,517 2,446,422 38,770 82.12 30.68	Article
+2	6	5	Pokec, 8	2,446,422	6	192.1	Pokec, 8 980,916 20,181,409 203,644,624,521,936 1,978,517 2,446,422 38,770 82.12 30.68	Article
+2	6	6	Pokec, 8	38,770	6	192.1	Pokec, 8 980,916 20,181,409 203,644,624,521,936 1,978,517 2,446,422 38,770 82.12 30.68	Article
+2	6	7	Pokec, 8	82.12	6	192.1	Pokec, 8 980,916 20,181,409 203,644,624,521,936 1,978,517 2,446,422 38,770 82.12 30.68	Article
+2	6	8	Pokec, 8	30.68	6	192.1	Pokec, 8 980,916 20,181,409 203,644,624,521,936 1,978,517 2,446,422 38,770 82.12 30.68	Article
+2	7	1	Pokec, 24	394,640	6	202.0	Pokec, 24 394,640 11,722,411 68,707,453,965,255 17,094,172 42,495,471 12,446 44.11 80.44	Article
+2	7	2	Pokec, 24	11,722,411	6	202.0	Pokec, 24 394,640 11,722,411 68,707,453,965,255 17,094,172 42,495,471 12,446 44.11 80.44	Article
+2	7	3	Pokec, 24	68,707,453,965,255	6	202.0	Pokec, 24 394,640 11,722,411 68,707,453,965,255 17,094,172 42,495,471 12,446 44.11 80.44	Article
+2	7	4	Pokec, 24	17,094,172	6	202.0	Pokec, 24 394,640 11,722,411 68,707,453,965,255 17,094,172 42,495,471 12,446 44.11 80.44	Article
+2	7	5	Pokec, 24	42,495,471	6	202.0	Pokec, 24 394,640 11,722,411 68,707,453,965,255 17,094,172 42,495,471 12,446 44.11 80.44	Article
+2	7	6	Pokec, 24	12,446	6	202.0	Pokec, 24 394,640 11,722,411 68,707,453,965,255 17,094,172 42,495,471 12,446 44.11 80.44	Article
+2	7	7	Pokec, 24	44.11	6	202.0	Pokec, 24 394,640 11,722,411 68,707,453,965,255 17,094,172 42,495,471 12,446 44.11 80.44	Article
+2	7	8	Pokec, 24	80.44	6	202.0	Pokec, 24 394,640 11,722,411 68,707,453,965,255 17,094,172 42,495,471 12,446 44.11 80.44	Article
+3	1	1	Amazon, 5	36.7	6	492.4	Amazon, 5 36.7 86.8 0.62 0.98	Article
+3	1	2	Amazon, 5	86.8	6	492.4	Amazon, 5 36.7 86.8 0.62 0.98	Article
+3	1	3	Amazon, 5	0.62	6	492.4	Amazon, 5 36.7 86.8 0.62 0.98	Article
+3	1	4	Amazon, 5	0.98	6	492.4	Amazon, 5 36.7 86.8 0.62 0.98	Article
+3	2	1	AstroPh, 10	1.08	6	502.4	AstroPh, 10 1.08 1.53 0.95 1.01	Article
+3	2	2	AstroPh, 10	1.53	6	502.4	AstroPh, 10 1.08 1.53 0.95 1.01	Article
+3	2	3	AstroPh, 10	0.95	6	502.4	AstroPh, 10 1.08 1.53 0.95 1.01	Article
+3	2	4	AstroPh, 10	1.01	6	502.4	AstroPh, 10 1.08 1.53 0.95 1.01	Article
+3	3	1	DBLP, 10	3.47	6	512.4	DBLP, 10 3.47 8.80 0.81 1.00	Article
+3	3	2	DBLP, 10	8.80	6	512.4	DBLP, 10 3.47 8.80 0.81 1.00	Article
+3	3	3	DBLP, 10	0.81	6	512.4	DBLP, 10 3.47 8.80 0.81 1.00	Article
+3	3	4	DBLP, 10	1.00	6	512.4	DBLP, 10 3.47 8.80 0.81 1.00	Article
+3	4	1	YouTube, 8	16.9	6	522.3	YouTube, 8 16.9 27.2 0.90 1.00	Article
+3	4	2	YouTube, 8	27.2	6	522.3	YouTube, 8 16.9 27.2 0.90 1.00	Article
+3	4	3	YouTube, 8	0.90	6	522.3	YouTube, 8 16.9 27.2 0.90 1.00	Article
+3	4	4	YouTube, 8	1.00	6	522.3	YouTube, 8 16.9 27.2 0.90 1.00	Article
+3	5	1	Wiki-Talk, 10	7.28	6	532.3	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
+3	5	2	Wiki-Talk, 10	9.37	6	532.3	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
+3	5	3	Wiki-Talk, 10	1.04	6	532.3	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
+3	5	4	Wiki-Talk, 10	1.00	6	532.3	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
+3	6	1	Pokec, 8	528.6	6	542.3	Pokec, 8 528.6 501.4 1.05 1.03	Article
+3	6	2	Pokec, 8	501.4	6	542.3	Pokec, 8 528.6 501.4 1.05 1.03	Article
+3	6	3	Pokec, 8	1.05	6	542.3	Pokec, 8 528.6 501.4 1.05 1.03	Article
+3	6	4	Pokec, 8	1.03	6	542.3	Pokec, 8 528.6 501.4 1.05 1.03	Article
+3	7	1	Pokec, 24	248.2	6	552.2	Pokec, 24 248.2 598.3 0.82 1.01	Article
+3	7	2	Pokec, 24	598.3	6	552.2	Pokec, 24 248.2 598.3 0.82 1.01	Article
+3	7	3	Pokec, 24	0.82	6	552.2	Pokec, 24 248.2 598.3 0.82 1.01	Article
+3	7	4	Pokec, 24	1.01	6	552.2	Pokec, 24 248.2 598.3 0.82 1.01	Article
+4	1	1	Input vertices	3,997,962	7	382.8	Input vertices 3,997,962 3,072,441	Article
+4	1	2	Input vertices	3,072,441	7	382.8	Input vertices 3,997,962 3,072,441	Article
+4	2	1	Input edges	34,681,189	7	392.7	Input edges 34,681,189 117,185,083	Article
+4	2	2	Input edges	117,185,083	7	392.7	Input edges 34,681,189 117,185,083	Article
+4	3	1	Core vertices	1,553,753	7	402.7	Core vertices 1,553,753 2,767,105	Article
+4	3	2	Core vertices	2,767,105	7	402.7	Core vertices 1,553,753 2,767,105	Article
+4	4	1	Eligible core edges	27,800,192	7	412.7	Eligible core edges 27,800,192 116,065,583	Article
+4	4	2	Eligible core edges	116,065,583	7	412.7	Eligible core edges 27,800,192 116,065,583	Article
+4	5	1	Pair space ($10^{12}$)	386.43	7	422.6	Pair space (10 ) 386.43 6,735.61	Article
+4	5	2	Pair space ($10^{12}$)	6,735.61	7	422.6	Pair space (10 ) 386.43 6,735.61	Article
+4	6	1	Interacting pairs	5,143,128	7	432.6	Interacting pairs 5,143,128 1,479,233	Article
+4	6	2	Interacting pairs	1,479,233	7	432.6	Interacting pairs 5,143,128 1,479,233	Article
+4	7	1	Excess incidences	8,051,016	7	442.6	Excess incidences 8,051,016 1,571,276	Article
+4	7	2	Excess incidences	1,571,276	7	442.6	Excess incidences 8,051,016 1,571,276	Article
+4	8	1	Hidden vertices	88,903	7	452.5	Hidden vertices 88,903 37,472	Article
+4	8	2	Hidden vertices	37,472	7	452.5	Hidden vertices 88,903 37,472	Article
+4	9	1	Immediate hidden exits	3,101,508	7	462.5	Immediate hidden exits 3,101,508 1,346,328	Article
+4	9	2	Immediate hidden exits	1,346,328	7	462.5	Immediate hidden exits 3,101,508 1,346,328	Article
+4	10	1	Propagated hidden exits	3,083,079	7	472.4	Propagated hidden exits 3,083,079 150,626	Article
+4	10	2	Propagated hidden exits	150,626	7	472.4	Propagated hidden exits 3,083,079 150,626	Article
+4	11	1	Logical postings	54,791,783	7	486.9	Logical postings 54,791,783 231,827,567	Article
+4	11	2	Logical postings	231,827,567	7	486.9	Logical postings 54,791,783 231,827,567	Article
+4	12	1	Stored active postings	729,073	7	496.9	Stored active postings 729,073 297,397	Article
+4	12	2	Stored active postings	297,397	7	496.9	Stored active postings 729,073 297,397	Article
+4	13	1	CSR reconstruction probes	811,913	7	506.8	CSR reconstruction probes 811,913 337,578	Article
+4	13	2	CSR reconstruction probes	337,578	7	506.8	CSR reconstruction probes 811,913 337,578	Article
+4	14	1	Full pass (s)	4.629	7	516.8	Full pass (s) 4.629 12.547	Article
+4	14	2	Full pass (s)	12.547	7	516.8	Full pass (s) 4.629 12.547	Article
+4	15	1	Profile + query (s)	1.141	7	526.8	Profile + query (s) 1.141 0.947	Article
+4	15	2	Profile + query (s)	0.947	7	526.8	Profile + query (s) 1.141 0.947	Article
+4	16	1	Peak RSS (GiB)	1.701	7	536.7	Peak RSS (GiB) 1.701 5.867	Article
+4	16	2	Peak RSS (GiB)	5.867	7	536.7	Peak RSS (GiB) 1.701 5.867	Article
+5	1	1	Amazon 5	0.144	9	170.2	Amazon 5 0.144 2.29/5.12 3.02 0.531/1.252 2.09 ×	Article
+5	1	2	Amazon 5	2.29/5.12	9	170.2	Amazon 5 0.144 2.29/5.12 3.02 0.531/1.252 2.09 ×	Article
+5	1	3	Amazon 5	3.02	9	170.2	Amazon 5 0.144 2.29/5.12 3.02 0.531/1.252 2.09 ×	Article
+5	1	4	Amazon 5	0.531/1.252	9	170.2	Amazon 5 0.144 2.29/5.12 3.02 0.531/1.252 2.09 ×	Article
+5	1	5	Amazon 5	2.09×	9	170.2	Amazon 5 0.144 2.29/5.12 3.02 0.531/1.252 2.09 ×	Article
+5	2	1	AstroPh 10	0.016	9	180.2	AstroPh 10 0.016 0.04/1.92 1.85 0.090/0.171 5.01 ×	Article
+5	2	2	AstroPh 10	0.04/1.92	9	180.2	AstroPh 10 0.016 0.04/1.92 1.85 0.090/0.171 5.01 ×	Article
+5	2	3	AstroPh 10	1.85	9	180.2	AstroPh 10 0.016 0.04/1.92 1.85 0.090/0.171 5.01 ×	Article
+5	2	4	AstroPh 10	0.090/0.171	9	180.2	AstroPh 10 0.016 0.04/1.92 1.85 0.090/0.171 5.01 ×	Article
+5	2	5	AstroPh 10	5.01×	9	180.2	AstroPh 10 0.016 0.04/1.92 1.85 0.090/0.171 5.01 ×	Article
+5	3	1	DBLP 10	0.063	9	190.1	DBLP 10 0.063 0.32/2.52 2.30 0.291/0.571 7.16 ×	Article
+5	3	2	DBLP 10	0.32/2.52	9	190.1	DBLP 10 0.063 0.32/2.52 2.30 0.291/0.571 7.16 ×	Article
+5	3	3	DBLP 10	2.30	9	190.1	DBLP 10 0.063 0.32/2.52 2.30 0.291/0.571 7.16 ×	Article
+5	3	4	DBLP 10	0.291/0.571	9	190.1	DBLP 10 0.063 0.32/2.52 2.30 0.291/0.571 7.16 ×	Article
+5	3	5	DBLP 10	7.16×	9	190.1	DBLP 10 0.063 0.32/2.52 2.30 0.291/0.571 7.16 ×	Article
+5	4	1	YouTube 8	0.197	9	200.1	YouTube 8 0.197 0.71/14.61 7.77 0.210/0.521 2.24 ×	Article
+5	4	2	YouTube 8	0.71/14.61	9	200.1	YouTube 8 0.197 0.71/14.61 7.77 0.210/0.521 2.24 ×	Article
+5	4	3	YouTube 8	7.77	9	200.1	YouTube 8 0.197 0.71/14.61 7.77 0.210/0.521 2.24 ×	Article
+5	4	4	YouTube 8	0.210/0.521	9	200.1	YouTube 8 0.197 0.71/14.61 7.77 0.210/0.521 2.24 ×	Article
+5	4	5	YouTube 8	2.24×	9	200.1	YouTube 8 0.197 0.71/14.61 7.77 0.210/0.521 2.24 ×	Article
+5	5	1	Wiki-Talk 10	0.140	9	210.0	Wiki-Talk 10 0.140 0.22/11.01 18.83 0.100/0.231 2.70 ×	Article
+5	5	2	Wiki-Talk 10	0.22/11.01	9	210.0	Wiki-Talk 10 0.140 0.22/11.01 18.83 0.100/0.231 2.70 ×	Article
+5	5	3	Wiki-Talk 10	18.83	9	210.0	Wiki-Talk 10 0.140 0.22/11.01 18.83 0.100/0.231 2.70 ×	Article
+5	5	4	Wiki-Talk 10	0.100/0.231	9	210.0	Wiki-Talk 10 0.140 0.22/11.01 18.83 0.100/0.231 2.70 ×	Article
+5	5	5	Wiki-Talk 10	2.70×	9	210.0	Wiki-Talk 10 0.140 0.22/11.01 18.83 0.100/0.231 2.70 ×	Article
+5	6	1	Pokec 8	2.159	9	220.0	Pokec 8 2.159 3.83/242.27 114.97 0.451/1.121 2.09 ×	Article
+5	6	2	Pokec 8	3.83/242.27	9	220.0	Pokec 8 2.159 3.83/242.27 114.97 0.451/1.121 2.09 ×	Article
+5	6	3	Pokec 8	114.97	9	220.0	Pokec 8 2.159 3.83/242.27 114.97 0.451/1.121 2.09 ×	Article
+5	6	4	Pokec 8	0.451/1.121	9	220.0	Pokec 8 2.159 3.83/242.27 114.97 0.451/1.121 2.09 ×	Article
+5	6	5	Pokec 8	2.09×	9	220.0	Pokec 8 2.159 3.83/242.27 114.97 0.451/1.121 2.09 ×	Article
+5	7	1	Pokec 24	1.839	9	230.0	Pokec 24 1.839 5.19/142.36 81.08 0.831/2.183 3.64 ×	Article
+5	7	2	Pokec 24	5.19/142.36	9	230.0	Pokec 24 1.839 5.19/142.36 81.08 0.831/2.183 3.64 ×	Article
+5	7	3	Pokec 24	81.08	9	230.0	Pokec 24 1.839 5.19/142.36 81.08 0.831/2.183 3.64 ×	Article
+5	7	4	Pokec 24	0.831/2.183	9	230.0	Pokec 24 1.839 5.19/142.36 81.08 0.831/2.183 3.64 ×	Article
+5	7	5	Pokec 24	3.64×	9	230.0	Pokec 24 1.839 5.19/142.36 81.08 0.831/2.183 3.64 ×	Article
+6	1	1	Amazon 5	0.491	9	420.5	Amazon 5 0.491 0.743 0.207 0.0516 3 / 2	Article
+6	1	2	Amazon 5	0.743	9	420.5	Amazon 5 0.491 0.743 0.207 0.0516 3 / 2	Article
+6	1	3	Amazon 5	0.207	9	420.5	Amazon 5 0.491 0.743 0.207 0.0516 3 / 2	Article
+6	1	4	Amazon 5	0.0516	9	420.5	Amazon 5 0.491 0.743 0.207 0.0516 3 / 2	Article
+6	1	5	Amazon 5	3/2	9	420.5	Amazon 5 0.491 0.743 0.207 0.0516 3 / 2	Article
+6	2	1	AstroPh 10	0.0309	9	430.4	AstroPh 10 0.0309 0.0317 0.0346 0.0128 > 10 / > 10	Article
+6	2	2	AstroPh 10	0.0317	9	430.4	AstroPh 10 0.0309 0.0317 0.0346 0.0128 > 10 / > 10	Article
+6	2	3	AstroPh 10	0.0346	9	430.4	AstroPh 10 0.0309 0.0317 0.0346 0.0128 > 10 / > 10	Article
+6	2	4	AstroPh 10	0.0128	9	430.4	AstroPh 10 0.0309 0.0317 0.0346 0.0128 > 10 / > 10	Article
+6	2	5	AstroPh 10	>10/>10	9	430.4	AstroPh 10 0.0309 0.0317 0.0346 0.0128 > 10 / > 10	Article
+6	3	1	DBLP 10	0.0914	9	440.4	DBLP 10 0.0914 0.157 0.0919 0.0176 > 10 / 2	Article
+6	3	2	DBLP 10	0.157	9	440.4	DBLP 10 0.0914 0.157 0.0919 0.0176 > 10 / 2	Article
+6	3	3	DBLP 10	0.0919	9	440.4	DBLP 10 0.0914 0.157 0.0919 0.0176 > 10 / 2	Article
+6	3	4	DBLP 10	0.0176	9	440.4	DBLP 10 0.0914 0.157 0.0919 0.0176 > 10 / 2	Article
+6	3	5	DBLP 10	>10/2	9	440.4	DBLP 10 0.0914 0.157 0.0919 0.0176 > 10 / 2	Article
+6	4	1	YouTube 8	0.400	9	450.4	YouTube 8 0.400 0.479 0.302 0.0837 5 / 3	Article
+6	4	2	YouTube 8	0.479	9	450.4	YouTube 8 0.400 0.479 0.302 0.0837 5 / 3	Article
+6	4	3	YouTube 8	0.302	9	450.4	YouTube 8 0.400 0.479 0.302 0.0837 5 / 3	Article
+6	4	4	YouTube 8	0.0837	9	450.4	YouTube 8 0.400 0.479 0.302 0.0837 5 / 3	Article
+6	4	5	YouTube 8	5/3	9	450.4	YouTube 8 0.400 0.479 0.302 0.0837 5 / 3	Article
+6	5	1	Wiki-Talk 10	0.224	9	460.3	Wiki-Talk 10 0.224 0.236 0.222 0.0547 9 / 8	Article
+6	5	2	Wiki-Talk 10	0.236	9	460.3	Wiki-Talk 10 0.224 0.236 0.222 0.0547 9 / 8	Article
+6	5	3	Wiki-Talk 10	0.222	9	460.3	Wiki-Talk 10 0.224 0.236 0.222 0.0547 9 / 8	Article
+6	5	4	Wiki-Talk 10	0.0547	9	460.3	Wiki-Talk 10 0.224 0.236 0.222 0.0547 9 / 8	Article
+6	5	5	Wiki-Talk 10	9/8	9	460.3	Wiki-Talk 10 0.224 0.236 0.222 0.0547 9 / 8	Article
+6	6	1	Pokec 8	5.500	9	470.3	Pokec 8 5.500 6.096 4.112 1.739 4 / 4	Article
+6	6	2	Pokec 8	6.096	9	470.3	Pokec 8 5.500 6.096 4.112 1.739 4 / 4	Article
+6	6	3	Pokec 8	4.112	9	470.3	Pokec 8 5.500 6.096 4.112 1.739 4 / 4	Article
+6	6	4	Pokec 8	1.739	9	470.3	Pokec 8 5.500 6.096 4.112 1.739 4 / 4	Article
+6	6	5	Pokec 8	4/4	9	470.3	Pokec 8 5.500 6.096 4.112 1.739 4 / 4	Article
+6	7	1	Pokec 24	4.047	9	480.2	Pokec 24 4.047 6.251 3.238 0.897 5 / 2	Article
+6	7	2	Pokec 24	6.251	9	480.2	Pokec 24 4.047 6.251 3.238 0.897 5 / 2	Article
+6	7	3	Pokec 24	3.238	9	480.2	Pokec 24 4.047 6.251 3.238 0.897 5 / 2	Article
+6	7	4	Pokec 24	0.897	9	480.2	Pokec 24 4.047 6.251 3.238 0.897 5 / 2	Article
+6	7	5	Pokec 24	5/2	9	480.2	Pokec 24 4.047 6.251 3.238 0.897 5 / 2	Article
+S1	1	1	1\%	41.3	1	548.1	1% 41.3 4.82 1.920 0.139 1.426 0.070	docs/technical_notes.pdf
+S1	1	2	1\%	4.82	1	548.1	1% 41.3 4.82 1.920 0.139 1.426 0.070	docs/technical_notes.pdf
+S1	1	3	1\%	1.920	1	548.1	1% 41.3 4.82 1.920 0.139 1.426 0.070	docs/technical_notes.pdf
+S1	1	4	1\%	0.139	1	548.1	1% 41.3 4.82 1.920 0.139 1.426 0.070	docs/technical_notes.pdf
+S1	1	5	1\%	1.426	1	548.1	1% 41.3 4.82 1.920 0.139 1.426 0.070	docs/technical_notes.pdf
+S1	1	6	1\%	0.070	1	548.1	1% 41.3 4.82 1.920 0.139 1.426 0.070	docs/technical_notes.pdf
+S1	2	1	5\%	50.6	1	558.1	5% 50.6 4.81 1.852 0.120 1.594 0.066	docs/technical_notes.pdf
+S1	2	2	5\%	4.81	1	558.1	5% 50.6 4.81 1.852 0.120 1.594 0.066	docs/technical_notes.pdf
+S1	2	3	5\%	1.852	1	558.1	5% 50.6 4.81 1.852 0.120 1.594 0.066	docs/technical_notes.pdf
+S1	2	4	5\%	0.120	1	558.1	5% 50.6 4.81 1.852 0.120 1.594 0.066	docs/technical_notes.pdf
+S1	2	5	5\%	1.594	1	558.1	5% 50.6 4.81 1.852 0.120 1.594 0.066	docs/technical_notes.pdf
+S1	2	6	5\%	0.066	1	558.1	5% 50.6 4.81 1.852 0.120 1.594 0.066	docs/technical_notes.pdf
+S1	3	1	10\%	56.2	1	568.1	10% 56.2 4.43 1.877 0.111 1.478 0.064	docs/technical_notes.pdf
+S1	3	2	10\%	4.43	1	568.1	10% 56.2 4.43 1.877 0.111 1.478 0.064	docs/technical_notes.pdf
+S1	3	3	10\%	1.877	1	568.1	10% 56.2 4.43 1.877 0.111 1.478 0.064	docs/technical_notes.pdf
+S1	3	4	10\%	0.111	1	568.1	10% 56.2 4.43 1.877 0.111 1.478 0.064	docs/technical_notes.pdf
+S1	3	5	10\%	1.478	1	568.1	10% 56.2 4.43 1.877 0.111 1.478 0.064	docs/technical_notes.pdf
+S1	3	6	10\%	0.064	1	568.1	10% 56.2 4.43 1.877 0.111 1.478 0.064	docs/technical_notes.pdf
+S1	4	1	25\%	84.3	1	578.0	25% 84.3 4.32 2.275 0.114 2.094 0.063	docs/technical_notes.pdf
+S1	4	2	25\%	4.32	1	578.0	25% 84.3 4.32 2.275 0.114 2.094 0.063	docs/technical_notes.pdf
+S1	4	3	25\%	2.275	1	578.0	25% 84.3 4.32 2.275 0.114 2.094 0.063	docs/technical_notes.pdf
+S1	4	4	25\%	0.114	1	578.0	25% 84.3 4.32 2.275 0.114 2.094 0.063	docs/technical_notes.pdf
+S1	4	5	25\%	2.094	1	578.0	25% 84.3 4.32 2.275 0.114 2.094 0.063	docs/technical_notes.pdf
+S1	4	6	25\%	0.063	1	578.0	25% 84.3 4.32 2.275 0.114 2.094 0.063	docs/technical_notes.pdf
+S1	5	1	50\%	100.3	1	588.0	50% 100.3 4.33 2.733 0.110 2.054 0.061	docs/technical_notes.pdf
+S1	5	2	50\%	4.33	1	588.0	50% 100.3 4.33 2.733 0.110 2.054 0.061	docs/technical_notes.pdf
+S1	5	3	50\%	2.733	1	588.0	50% 100.3 4.33 2.733 0.110 2.054 0.061	docs/technical_notes.pdf
+S1	5	4	50\%	0.110	1	588.0	50% 100.3 4.33 2.733 0.110 2.054 0.061	docs/technical_notes.pdf
+S1	5	5	50\%	2.054	1	588.0	50% 100.3 4.33 2.733 0.110 2.054 0.061	docs/technical_notes.pdf
+S1	5	6	50\%	0.061	1	588.0	50% 100.3 4.33 2.733 0.110 2.054 0.061	docs/technical_notes.pdf
+S1	6	1	100\%	133.8	1	598.0	100% 133.8 4.31 1.574 0.112 1.904 0.063	docs/technical_notes.pdf
+S1	6	2	100\%	4.31	1	598.0	100% 133.8 4.31 1.574 0.112 1.904 0.063	docs/technical_notes.pdf
+S1	6	3	100\%	1.574	1	598.0	100% 133.8 4.31 1.574 0.112 1.904 0.063	docs/technical_notes.pdf
+S1	6	4	100\%	0.112	1	598.0	100% 133.8 4.31 1.574 0.112 1.904 0.063	docs/technical_notes.pdf
+S1	6	5	100\%	1.904	1	598.0	100% 133.8 4.31 1.574 0.112 1.904 0.063	docs/technical_notes.pdf
+S1	6	6	100\%	0.063	1	598.0	100% 133.8 4.31 1.574 0.112 1.904 0.063	docs/technical_notes.pdf
+7	1	1	Singleton $a$	9.73	9	409.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	1	2	Singleton $a$	9.63	9	409.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	1	3	Singleton $a$	65.37	9	409.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	1	4	Singleton $a$	64.41	9	409.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	1	5	Singleton $a$	99.99995	9	409.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	1	6	Singleton $a$	80.64	9	409.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	2	1	Highest degree	0	9	419.5	Highest degree 0 0 0 0 0 0	Article
+7	2	2	Highest degree	0	9	419.5	Highest degree 0 0 0 0 0 0	Article
+7	2	3	Highest degree	0	9	419.5	Highest degree 0 0 0 0 0 0	Article
+7	2	4	Highest degree	0	9	419.5	Highest degree 0 0 0 0 0 0	Article
+7	2	5	Highest degree	0	9	419.5	Highest degree 0 0 0 0 0 0	Article
+7	2	6	Highest degree	0	9	419.5	Highest degree 0 0 0 0 0 0	Article
+7	3	1	Lowest degree	4.61	9	429.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	3	2	Lowest degree	6.90	9	429.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	3	3	Lowest degree	47.76	9	429.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	3	4	Lowest degree	50.74	9	429.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	3	5	Lowest degree	99.99998	9	429.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	3	6	Lowest degree	91.04	9	429.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	4	1	Degree screen	0.000253	9	439.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	4	2	Degree screen	8.57	9	439.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	4	3	Degree screen	0.000177	9	439.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	4	4	Degree screen	33.31	9	439.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	4	5	Degree screen	3.41	9	439.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	4	6	Degree screen	92.27	9	439.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	5	1	Excess $b$	4.02	9	449.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	5	2	Excess $b$	16.57	9	449.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	5	3	Excess $b$	38.46	9	449.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	5	4	Excess $b$	73.56	9	449.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	5	5	Excess $b$	71.12	9	449.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	5	6	Excess $b$	100	9	449.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	6	1	Hidden $h$	0.00161	9	459.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	6	2	Hidden $h$	31.39	9	459.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	6	3	Hidden $h$	0.000450	9	459.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	6	4	Hidden $h$	84.23	9	459.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	6	5	Hidden $h$	3.27	9	459.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	6	6	Hidden $h$	100	9	459.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	7	1	Propagated $c$	0.00161	9	469.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+7	7	2	Propagated $c$	31.35	9	469.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+7	7	3	Propagated $c$	0.000450	9	469.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+7	7	4	Propagated $c$	84.23	9	469.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+7	7	5	Propagated $c$	4.56	9	469.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+7	7	6	Propagated $c$	87.87	9	469.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+9	1	1	Bitcoin Alpha	24,186	12	506.8	Bitcoin Alpha 24,186 8 0 1,425 0.35%	Article
+9	1	2	Bitcoin Alpha	8	12	506.8	Bitcoin Alpha 24,186 8 0 1,425 0.35%	Article
+9	1	3	Bitcoin Alpha	0	12	506.8	Bitcoin Alpha 24,186 8 0 1,425 0.35%	Article
+9	1	4	Bitcoin Alpha	1,425	12	506.8	Bitcoin Alpha 24,186 8 0 1,425 0.35%	Article
+9	1	5	Bitcoin Alpha	0.35%	12	506.8	Bitcoin Alpha 24,186 8 0 1,425 0.35%	Article
+9	2	1	Bitcoin OTC	35,592	12	516.7	Bitcoin OTC 35,592 14 0 2,190 0.90%	Article
+9	2	2	Bitcoin OTC	14	12	516.7	Bitcoin OTC 35,592 14 0 2,190 0.90%	Article
+9	2	3	Bitcoin OTC	0	12	516.7	Bitcoin OTC 35,592 14 0 2,190 0.90%	Article
+9	2	4	Bitcoin OTC	2,190	12	516.7	Bitcoin OTC 35,592 14 0 2,190 0.90%	Article
+9	2	5	Bitcoin OTC	0.90%	12	516.7	Bitcoin OTC 35,592 14 0 2,190 0.90%	Article
+9	3	1	Epinions	840,799	12	526.7	Epinions 840,799 429 0 44,443 2.04%	Article
+9	3	2	Epinions	429	12	526.7	Epinions 840,799 429 0 44,443 2.04%	Article
+9	3	3	Epinions	0	12	526.7	Epinions 840,799 429 0 44,443 2.04%	Article
+9	3	4	Epinions	44,443	12	526.7	Epinions 840,799 429 0 44,443 2.04%	Article
+9	3	5	Epinions	2.04%	12	526.7	Epinions 840,799 429 0 44,443 2.04%	Article
+9	4	1	Pokec	30,622,564	12	536.6	Pokec 30,622,564 4,172 0 510,665 0.00%	Article
+9	4	2	Pokec	4,172	12	536.6	Pokec 30,622,564 4,172 0 510,665 0.00%	Article
+9	4	3	Pokec	0	12	536.6	Pokec 30,622,564 4,172 0 510,665 0.00%	Article
+9	4	4	Pokec	510,665	12	536.6	Pokec 30,622,564 4,172 0 510,665 0.00%	Article
+9	4	5	Pokec	0.00%	12	536.6	Pokec 30,622,564 4,172 0 510,665 0.00%	Article

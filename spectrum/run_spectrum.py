@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Full-bank threshold spectrum. The timed engine is compiled from the frozen ZIP."""
+"""Full-bank threshold spectrum. The timed engine is compiled from the pinned ZIP."""
 import argparse
 import csv
 from contextlib import nullcontext
@@ -40,14 +40,14 @@ def read(path):
 
 def build(args):
     args.work.mkdir(exist_ok=True,parents=True);args.raw.mkdir(exist_ok=True,parents=True)
-    with zipfile.ZipFile(args.frozen) as z:
+    with zipfile.ZipFile(args.pinned) as z:
         for fn in ['paircore_implicit.cpp','corepair_common.hpp']:
             member=next(n for n in z.namelist() if n.endswith('/code/implicit/'+fn))
             (args.work/fn).write_bytes(z.read(member))
     opts=['g++','-O3','-DNDEBUG','-std=c++17']
-    subprocess.run([*opts,args.work/'paircore_implicit.cpp','-o',args.work/'frozen'],check=True)
+    subprocess.run([*opts,args.work/'paircore_implicit.cpp','-o',args.work/'pinned'],check=True)
     subprocess.run([*opts,Path(__file__).resolve().parent/'core_spectrum.cpp','-o',args.work/'core_spectrum'],check=True)
-    return {'frozen_zip_sha256':digest(args.frozen),'frozen_cpp_sha256':digest(args.work/'paircore_implicit.cpp'),
+    return {'pinned_zip_sha256':digest(args.pinned),'pinned_cpp_sha256':digest(args.work/'paircore_implicit.cpp'),
             'common_hpp_sha256':digest(args.work/'corepair_common.hpp'),'compile_flags':opts,
             'compiler':subprocess.check_output(['g++','--version'],text=True).splitlines()[0]}
 
@@ -87,7 +87,7 @@ def single(args,name,k,phase):
     stem=f'{name}_k{k}_{phase}'
     marker=args.raw/(stem+'.json')
     if marker.exists():return json.loads(marker.read_text())
-    command=[args.work/'frozen',graph_path(args,name),str(k),'0','2026','indexstar','1']
+    command=[args.work/'pinned',graph_path(args,name),str(k),'0','2026','indexstar','1']
     stdout=args.raw/(stem+'.csv');stderr=args.raw/(stem+'.stderr')
     receipt=dict(graph=name,k=k,phase=phase,stdout=stdout.name,stderr=stderr.name)
     node=args.work/(stem+'.nodes.csv')
@@ -116,7 +116,7 @@ def single(args,name,k,phase):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    for x in ['frozen','small-graphs','large-graphs','work','raw','lock']:ap.add_argument('--'+x,type=Path,required=True)
+    for x in ['pinned','small-graphs','large-graphs','work','raw','lock']:ap.add_argument('--'+x,type=Path,required=True)
     ap.add_argument('--cpu',type=int,default=4);ap.add_argument('--timeout',type=float,default=100)
     ap.add_argument('--rounds',type=int,default=3)
     a=ap.parse_args();a.lock.parent.mkdir(parents=True,exist_ok=True)

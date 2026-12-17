@@ -33,7 +33,7 @@ def main():
         control = work / "control.csv"
         _, stats = solve(engine, graph, 10, n, control)
         if digest(control) != case["node_csv_sha256"]:
-            raise ValueError("Baseline vertex ledger differs from the frozen census")
+            raise ValueError("Baseline vertex ledger differs from the pinned census")
         baseline = pd.read_csv(control).set_index("vertex")
         vertex = baseline.index.to_numpy()
         immune = baseline.a_single.to_numpy() == 0

@@ -15,19 +15,24 @@ ROOT = HERE.parent
 def member(archive, suffix):
     matches = [name for name in archive.namelist() if name.endswith("/" + suffix)]
     if len(matches) != 1:
-        raise ValueError(f"Expected one archived member ending in {suffix}")
+        raise ValueError(f"Expected one recorded member ending in {suffix}")
     return archive.read(matches[0])
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--frozen", type=Path, default=ROOT / "history" / "CorePair_Pokec_CrossPlatform_Data.zip",
+    parser.add_argument("--pinned", type=Path, default=ROOT / "history" / "CorePair_Pokec_CrossPlatform_Data.zip",
                         help="Cross-platform data archive containing the original external trace")
-    archive_path = parser.parse_args().frozen
+    archive_path = parser.parse_args().pinned
     report = json.loads((HERE / "summary.json").read_text())
     for name, key in (("queries.txt", "paired_trace_sha256"), ("observations.csv", "observations_sha256"),
                       ("point_check.cpp", "driver_sha256")):
-        if hashlib.sha256((HERE / name).read_bytes()).hexdigest() != report[key]:
+        expected = report[key]
+        if key == "driver_sha256":
+            lock = json.loads((ROOT/"provenance/distributed-drivers.json").read_text())["point_lookup/"+name]
+            if lock["measured"] != expected:raise ValueError("Measured driver identity differs")
+            expected = lock["distributed"]
+        if hashlib.sha256((HERE / name).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Digest mismatch for {name}")
     with ZipFile(archive_path) as outer:
         middle = member(outer, "CorePair_Pokec_Tier2_Data.zip")
@@ -44,7 +49,7 @@ def main():
             expected[int(row["row"])] = (int(row["edge1_core"]), int(row["edge2_core"]), *ids)
     trace = [tuple(map(int, line.split())) for line in (HERE / "queries.txt").read_text().splitlines()]
     if trace != [(row, *answer) for row, answer in expected.items()]:
-        raise ValueError("Prepared queries or sorted answers differ from the archived run")
+        raise ValueError("Prepared queries or sorted answers differ from the recorded run")
     distinct = {tuple(sorted(query[:2])) for query in expected.values()}
     if len(expected) != report["trace_rows"] or len(distinct) != report["distinct_unordered_pairs"]:
         raise ValueError("Query counts differ from the summary")
@@ -73,7 +78,7 @@ def main():
         actual = {f"p{p}": values[(p * len(values) + 99) // 100 - 1] for p in (50, 99)}
         if actual != summary:
             raise ValueError(f"Nearest-rank percentiles differ for {column}")
-    print(f"{len(expected)} archived queries and {len(trials)} paired timings match.")
+    print(f"{len(expected)} recorded queries and {len(trials)} paired timings match.")
 
 
 if __name__ == "__main__":

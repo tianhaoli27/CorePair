@@ -1,0 +1,5 @@
+{"degree":128,"oracle_sha256":"e4c730e6741ff6d31d6ce89de94c74da2b04f9e3d3935384d66dcc2e73e4be68","support_visits":16256,"excess_pairs":0}
+{"degree":512,"oracle_sha256":"a0df93732c53d8793d02ea815a28a46f89ba9950cf2ff3e42bf36ceb1ed59441","support_visits":261632,"excess_pairs":0}
+{"degree":2048,"oracle_sha256":"9c47b5558247989a51cc5872905176e96c0aa1e3bc3cf843f26577106a1253b1","support_visits":4192256,"excess_pairs":0}
+{"degree":4096,"oracle_sha256":"9115f8e1d813611bfe2e6acd9f49694b6f9a2273aee7cceac323bfdb21eeef38","support_visits":16773120,"excess_pairs":0}
+{"degree":8192,"oracle_sha256":"be3ffd3838c96a4ba6d99459d80f5dc0dd9132f02c79d781f5ff8d9249e518d2","support_visits":67100672,"excess_pairs":0}

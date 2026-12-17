@@ -1,0 +1,36 @@
+passed core-star16-0 32 [256, 4096, 480]
+measured core-star16-0 6
+passed core-star64-0 128 [4096, 262144, 8064]
+measured core-star64-0 6
+passed core-star128-0 256 [16384, 2097152, 32512]
+measured core-star128-0 6
+passed core-grqc-0 4674 [2991, 12353, 828]
+measured core-grqc-0 6
+passed core-astro-0 7576 [56100, 56100, 0]
+measured core-astro-0 3
+passed core-amazon-2048 2048 [57, 262, 4139]
+measured core-amazon-2048 3
+passed core-dblp-0 180276 [507447, 1528781, 133221]
+measured core-dblp-0 3
+passed core-amazon-0 208384 [630799, 3678352, 398050]
+measured core-amazon-0 3
+passed views-alpha-0 24186 [732, 813, 1487]
+measured views-alpha-0 6
+passed views-otc-0 35592 [1119, 1260, 2420]
+measured views-otc-0 6
+passed views-epinions-2048 2048 [0, 0, 137]
+measured views-epinions-2048 3
+passed views-epinions-0 840799 [15397, 20979, 53159]
+measured views-epinions-0 3
+passed truss-grqc-2048 2048 [416, 1226, 4682]
+measured truss-grqc-2048 6
+passed truss-grqc-0 9756 [8830, 24699, 22341]
+measured truss-grqc-0 6
+passed truss-astro-2048 2048 [35, 161, 4707]
+measured truss-astro-2048 3
+passed truss-amazon-2048 2048 [67, 290, 12857]
+measured truss-amazon-2048 3
+passed truss-amazon-0 214596 [667475, 3202083, 1334451]
+measured truss-amazon-0 3
+passed truss-astro-0 155283 [232061, 1584278, 328275]
+measured truss-astro-0 3

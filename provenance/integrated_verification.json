@@ -1,7 +1,7 @@
 {
   "historical_report": {
     "capacity_and_omp": "passed",
-    "frozen_sha256": "c34ecb117b3b66dd40997e95a55730874ed5ef9fc0dc8eca9d2c3fec42b7db82",
+    "pinned_sha256": "c34ecb117b3b66dd40997e95a55730874ed5ef9fc0dc8eca9d2c3fec42b7db82",
     "legacy_outputs_rebuilt": 16,
     "manifest_files": 794,
     "physical_policy": "passed",
@@ -25,7 +25,7 @@
     ],
     "strict_directory_byte_changes": "rejected",
     "unsupported_layout": "rejected",
-    "v10_arrays_byte_identical": 13,
+    "reference_arrays_byte_identical": 13,
     "wrong_dimensions": "rejected",
     "wrong_k": "rejected",
     "wrong_snapshot": "rejected"

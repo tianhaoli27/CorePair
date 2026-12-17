@@ -6,7 +6,7 @@
   "stderr": "pokec_k24_nodes.stderr",
   "process": {
     "argv": [
-      "./bin/frozen",
+      "./bin/pinned",
       "./graphs/pokec/graph.u32",
       "24",
       "0",

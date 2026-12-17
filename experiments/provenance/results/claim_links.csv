@@ -1,0 +1,9 @@
+id,quantity,recorded,recomputed,lookup
+CP0368,wall_ms,"29,811",29811.224249,recursive/results/ablation-summary.csv|checks/measurements.tsv
+CP0369,wall_ms,"28,720",28719.844781,recursive/results/ablation-summary.csv|checks/measurements.tsv
+CP0370,wall_ms,22.12,22117.421082,recursive/results/ablation-summary.csv|checks/measurements.tsv
+CP0378,wall_ms,25.75,25751.636559,recursive/results/main-summary.csv|checks/measurements.tsv
+CP1024,wall_ms,25.75 s,25751.636559,recursive/results/main-summary.csv|checks/measurements.tsv|checks/abstract-evidence.tsv
+CP0906,wall_ms,"[5219,52.222737002,5219]",52.222737002011854,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json
+CP0907,wall_ms,"[132,55.0782610007,132]",55.07826100074453,validation/results/raw/D.jsonl|validation/results/raw/D2.jsonl|validation/results/processed/D_cells.csv|plots/supports.json
+CP0454,Pokec8_65536_A_over_B_kernel,"8: 1.32× / 1.79×, 24: 1.35× / 1.36×",1.7881030032945786,residual/comparisons.csv|residual/guarded_results/jobs.jsonl.gz

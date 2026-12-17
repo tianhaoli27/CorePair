@@ -1,0 +1,40 @@
+--- a/src/significance.cpp
++++ b/src/significance.cpp
+@@ -156,6 +156,7 @@
+    int seed=7117+101*(isolated?run:trial);
+    for(int pct:{1,10,50,100}){if(isolated&&pct!=(full?100:10))continue;
+     mt19937_64 rng(seed);double t=now();Simulator sm(g,k);V pred(n);u64 q=0;
++    double choose_ms=0, eval_ms=0;
+     auto eval=[&](Key x,double wt){auto& out=sm.run(x.e,x.f);for(int v:out){
+       auto present=[&](int i){return i>=0&&binary_search(sc[i].fell.begin(),sc[i].fell.end(),v);};
+       if(!present(x.i)&&!present(x.j))pred[v]+=wt;}};
+@@ -164,11 +165,26 @@
+      for(u64 j=0;j<q;j++){u64 z=uniform_int_distribution<u64>(1,mass)(rng);auto p=lower_bound(ends.begin(),ends.end(),z)-ends.begin();eval(flat[p],double(mass)/q);}
+     }else for(auto& ss:ks){
+       size_t n0=ss.size(),b=(n0*pct+99)/100;if(!b)continue;q+=b;
++      // ordered replay. Preserve the partial Fisher-Yates sample, then restore
++      // the support order within AA, AS or SS before starting the replay.
++      double start_pick=now();
+       vector<unsigned> order(n0);iota(order.begin(),order.end(),0);
+-      for(size_t j=0;j<b;j++){if(n0>b)swap(order[j],order[uniform_int_distribution<size_t>(j,n0-1)(rng)]);
+-       auto& x=ss[order[j]];eval(x,x.mass*double(n0)/b);}
++      if(n0>b){
++        for(size_t j=0;j<b;j++)
++          swap(order[j],order[uniform_int_distribution<size_t>(j,n0-1)(rng)]);
++        sort(order.begin(),order.begin()+b);
++      }
++      double start_eval=now();
++      choose_ms+=start_eval-start_pick;
++      for(size_t j=0;j<b;j++){
++        const auto& x=ss[order[j]];
++        eval(x,x.mass*double(n0)/b);
++      }
++      eval_ms+=now()-start_eval;
+     }
+-    double dur=now()-t;score.score(method,seed,q,build+(method=="boundaryIS"?cum:0),dur,rss(),pred,pct);
++    double dur=now()-t;
++    if(method=="stratified")cout<<"phases,"<<seed<<","<<pct<<","<<q<<","<<choose_ms<<","<<eval_ms<<","<<dur-choose_ms-eval_ms<<"\n";
++    score.score(method,seed,q,build+(method=="boundaryIS"?cum:0),dur,rss(),pred,pct);
+     if(full){vector<u64> x(pred.begin(),pred.end());cout<<"verify,"<<digest(ids,a,x)<<"\n";}else if(method=="stratified"&&pct==100)for(int i=0;i<n;i++)assert(pred[i]==score.b[i]);
+    }
+   }

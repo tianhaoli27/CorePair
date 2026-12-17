@@ -1,0 +1,249 @@
+{"begin_ns": 1797163075926979176}
+{"epoch_ns": 1797163079068459973, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163079068879337, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163079068879337, "file": "build/build_factors", "event": "open"}
+{"epoch_ns": 1797163079069099503, "file": "build/build_factors", "event": "read-close"}
+{"epoch_ns": 1797163079069099503, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163079069300282, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163131769252590, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163131795874196, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 4}
+{"epoch_ns": 1797163131849655159, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163153159392941, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163156579755976, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163156580857855, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 5}
+{"epoch_ns": 1797163170009253423, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163172958874453, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163172959103930, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 6}
+{"epoch_ns": 1797163172961102014, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163172967553546, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163172968209380, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 7}
+{"epoch_ns": 1797163172970138653, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163172990507942, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163172991036951, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 8}
+{"epoch_ns": 1797163172992531536, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163174955248892, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163174956005388, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 9}
+{"epoch_ns": 1797163183661770607, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163183808424157, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163183810614572, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163184001812568, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163184004419962, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163184324539848, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163184326538414, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163185378272255, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163207831959031, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163207870668839, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 10}
+{"epoch_ns": 1797163207872414056, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163207888629504, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 11}
+{"epoch_ns": 1797163207889668824, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163207890523706, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163207933689622, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163212054297427, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163212054297427, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 12}
+{"epoch_ns": 1797163245672902228, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163245696058386, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 13}
+{"epoch_ns": 1797163245698934044, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163245733725332, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163249823635590, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163249823635590, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 14}
+{"epoch_ns": 1797163249823635590, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163249861046300, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 15}
+{"epoch_ns": 1797163249878200409, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163275349198745, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163275369574345, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163275370060629, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 16}
+{"epoch_ns": 1797163275372137493, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163278971546741, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163278972152944, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 17}
+{"epoch_ns": 1797163278974801828, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163278980680786, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163278980931362, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 18}
+{"epoch_ns": 1797163278983877843, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163280550448475, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163280551017020, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 19}
+{"epoch_ns": 1797163280552462785, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163280558176720, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163280558429262, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 20}
+{"epoch_ns": 1797163280559854465, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163280579700478, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163280579933014, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 21}
+{"epoch_ns": 1797163299508787260, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163303307440490, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163303307843004, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 22}
+{"epoch_ns": 1797163303309682820, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163303350555455, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 23}
+{"epoch_ns": 1797163303359815704, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163303372458120, "file": "grqc.bank.jsonl", "event": "write-close", "line_count": 24}
+{"epoch_ns": 1797163303383058378, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163303441692865, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163327929624164, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163327942361209, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163327956508564, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163327978030919, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163327979290418, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163327997726339, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163328021666351, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163328231030038, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 1}
+{"epoch_ns": 1797163328249756684, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163349251077527, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163349266967884, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163349281703276, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163351710518053, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163351712868337, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 2}
+{"epoch_ns": 1797163371259509234, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163373809785862, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163373812294584, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163375735713407, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163375738664307, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163376965488869, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163376966459077, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 3}
+{"epoch_ns": 1797163376968673445, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163377036189123, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163377036550389, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 4}
+{"epoch_ns": 1797163377038479647, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163378729793800, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163378730244192, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 5}
+{"epoch_ns": 1797163398114288797, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163398120208090, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163398122173942, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163398143781367, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163398146113338, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163400774272512, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163400781871078, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163400878029063, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163400880716550, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 6}
+{"epoch_ns": 1797163400883607570, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163401477188491, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163401478781227, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 7}
+{"epoch_ns": 1797163438044113879, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163438057011759, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163438069943916, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163438113776523, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163438121908088, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163439878546129, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163439881102991, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163440347515164, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163440347773625, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 8}
+{"epoch_ns": 1797163440349937443, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163440454256975, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163440454529555, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 9}
+{"epoch_ns": 1797163440456380795, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163442267594300, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163442268912960, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 10}
+{"epoch_ns": 1797163442271318694, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163442344632721, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163442344946563, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 11}
+{"epoch_ns": 1797163442347193698, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163442402365459, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163442404327503, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 12}
+{"epoch_ns": 1797163442406276659, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163444241703642, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163444241703642, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 13}
+{"epoch_ns": 1797163444242875752, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163444353354768, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 14}
+{"epoch_ns": 1797163444353354768, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163444379913614, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163444925556883, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163444929652534, "file": "amazon.bank.jsonl", "event": "write-close", "line_count": 15}
+{"epoch_ns": 1797163445144044477, "file": "build/build_factors", "event": "open"}
+{"epoch_ns": 1797163449173652352, "file": "build/build_factors", "event": "read-close"}
+{"epoch_ns": 1797163449356215220, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163452226648803, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163452227681572, "file": "pokec.points.jsonl", "event": "write-close", "line_count": 1}
+{"epoch_ns": 1797163452230143797, "file": "build/build_factors", "event": "open"}
+{"epoch_ns": 1797163455368397451, "file": "build/build_factors", "event": "read-close"}
+{"epoch_ns": 1797163455544764781, "file": "pokec.points.jsonl", "event": "write-close", "line_count": 2}
+{"epoch_ns": 1797163455546688136, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163455690945185, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163455711873823, "file": "pokec.points.jsonl", "event": "write-close", "line_count": 3}
+{"epoch_ns": 1797163455717642761, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163458117908316, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163458122960351, "file": "pokec.points.jsonl", "event": "write-close", "line_count": 4}
+{"epoch_ns": 1797163458125410788, "file": "build/build_factors", "event": "open"}
+{"epoch_ns": 1797163461572185457, "file": "build/build_factors", "event": "read-close"}
+{"epoch_ns": 1797163461751662884, "file": "pokec.points.jsonl", "event": "write-close", "line_count": 5}
+{"epoch_ns": 1797163461754447997, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163464626799108, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163464642400985, "file": "pokec.points.jsonl", "event": "write-close", "line_count": 6}
+{"epoch_ns": 1797163464644253020, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163464781185250, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163464812386477, "file": "pokec.points.jsonl", "event": "write-close", "line_count": 7}
+{"epoch_ns": 1797163464819190887, "file": "build/build_factors", "event": "open"}
+{"epoch_ns": 1797163467783090913, "file": "build/build_factors", "event": "read-close"}
+{"epoch_ns": 1797163468063070467, "file": "pokec.points.jsonl", "event": "write-close", "line_count": 8}
+{"epoch_ns": 1797163468065484874, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163468200218795, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163468224309074, "file": "pokec.points.jsonl", "event": "write-close", "line_count": 9}
+{"epoch_ns": 1797163468226708763, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163470794991865, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163470809356662, "file": "pokec.points.jsonl", "event": "write-close", "line_count": 10}
+{"epoch_ns": 1797163497750696988, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163497766389010, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163497821835003, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163499643038907, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163499646899466, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163499660226527, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163499717795890, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163499780013509, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 1}
+{"epoch_ns": 1797163499793724803, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163517449867290, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163517493125049, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163517495493628, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163519327706526, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163519331143892, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163519338857114, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163519343021498, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163536330120788, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163536331495177, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 2}
+{"epoch_ns": 1797163543086719142, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163545004076970, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163545006915522, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163545012881186, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163545014772352, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163545033973747, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163545035638178, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163546913772642, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163546917781550, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163546929232192, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163546947388890, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163546981886846, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163546989756387, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163551042221077, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163551046127797, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 3}
+{"epoch_ns": 1797163556780991751, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163556845445237, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163556846935990, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 4}
+{"epoch_ns": 1797163556849029249, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163572595666451, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163572598350075, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 5}
+{"epoch_ns": 1797163572599546383, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163572703052554, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163572703306186, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 6}
+{"epoch_ns": 1797163572705453821, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163576203881225, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163576204374722, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 7}
+{"epoch_ns": 1797163587766247511, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163591331348333, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163591343087688, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 8}
+{"epoch_ns": 1797163591368393885, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163591510382249, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 9}
+{"epoch_ns": 1797163591512341015, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163591557751740, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163608723547349, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163608724703616, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 10}
+{"epoch_ns": 1797163608727129253, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163608969420954, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163608970294187, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 11}
+{"epoch_ns": 1797163608972572491, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163609028794439, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163609028794439, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 12}
+{"epoch_ns": 1797163609032204860, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163624594206864, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163624595703588, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 13}
+{"epoch_ns": 1797163624598023412, "file": "build/planB", "event": "open"}
+{"epoch_ns": 1797163624734511979, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 14}
+{"epoch_ns": 1797163624736555159, "file": "build/bench", "event": "open"}
+{"epoch_ns": 1797163624882149082, "file": "build/planB", "event": "read-close"}
+{"epoch_ns": 1797163628120722343, "file": "build/bench", "event": "read-close"}
+{"epoch_ns": 1797163628121048975, "file": "dblp.bank.jsonl", "event": "write-close", "line_count": 15}
+{"epoch_ns": 1797163632454624451, "file": "file-events.jsonl", "event": "write-close", "line_count": 248}

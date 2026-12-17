@@ -1,0 +1,22 @@
+\datahead{Which part of a minimal cut can be shared?}
+An input pair is a minimal cut for a row precisely when neither singleton removes the row but their joint deletion does. An evaluator may propagate these cuts one label at a time or transfer a block of labels whose downstream effects agree. All routes here return identical per-row counts of singleton causes and minimal pairs.
+
+\stage{Exact propagation.}
+On the baseline greatest fixed point, keep only live witness IDs. In these adapters each ID reads at most one input and two row premises. If a requirement has $m_c$ witnesses and threshold $\tau_c$, then $h=m_c-\tau_c+1$ distinct failed IDs defeat it. An ID fails when an input or premise fails, and a row fails when any requirement does. Taking unions of cut families implements disjunction. For conjunction, take all unions of one cut per family. After either operation drop strict supersets and sets larger than two, since subsequent unions can only add facts. Iteration from no failures gives the least failure fixed point, complementary to greatest survival.
+
+First propagate every singleton through reverse incidence lists, charging an ID once. Discard labels containing an existing singleton cut at their owner. Write $d_x$ for the number of distinct IDs of one requirement disabled by $x$. Every pair reaching $h$ from singleton losses has an endpoint with $2d_x\ge h$. Order by $(d_x,x)$, generate the pair in just one direction and count the partner's additional IDs until the union reaches $h$. Project these seeds onto distinct pair labels across rows.
+
+Further propagation can keep one pair label fixed. Two distinct pairs have a union of size at least three. Thus every later defeat at the same order combines singleton background with newly disabled IDs of this label. Per-label stamps prevent double counting. Every newly emitted row fails a threshold, and induction on the earliest failure round shows that every true defeat is either a seed or follows from an earlier one. If $d_{\max}$ bounds undominated singleton loss, the background contributes at most $2d_{\max}$. The bounded implementation delays its scan until $\max(1,h-2d_{\max})$ distinct incremental losses have arrived.
+
+\stage{Moving a block.}
+L retains raw input labels. G groups active inputs with equal nonempty exits and empty residual damage, after verifying the complete exit vectors. Under S, consider a requirement with $h=2$ and silent facts each read once there. Each fact may have one other read whose owner is the same or whose witness requires that owner. Require distinct secondary obligations across the facts. A pair first defeats the common requirement, and its owner's departure absorbs the secondary effects. One closure then carries $\binom{t}{2}$ pairs for a block of size $t$. Mixed pairs outside the block still propagate individually. P is the specialized core, role or truss path. All four are controlled C++20 implementations.
+
+\stage{Silent clique family.}
+For $k\ge2$, take disjoint cliques $P_0=K_{k+2}$ and $T_0=K_k$. Connect a new center $r$ to $k$ vertices of $P_0$ and to one vertex of $T_0$. Connect each remaining member of $T_0$ to the same unused anchor in $P_0$. Only the $k$ center edges into $P_0$ are eligible. The $2k+3$ vertices span $k^2+3k+1$ edges. Each member of $T_0$ has degree $k$, and $r$ has degree $k+1$. A singleton leaves the entire core intact. Any two deletions first expel $r$, then its neighbor in $T_0$, then the rest of $T_0$. The internal degree of $P_0$ protects it throughout. Consequently
+\[
+ Q=\binom{k}{2},\qquad B=(k+1)Q,\qquad B-Q=kQ .
+\]
+Any method visiting each pair--row incidence performs $\Omega(k^3)$ visits. Streaming one label at a time can use much less space. A single star, one payload of $k+1$ rows and a CSR scan take $O(k^2)$ including construction. S achieves this same key count.
+
+\stage{Three paths at fixed threshold.}
+At $k=2$ connect $r$ to three different vertices of $K_4$ by internally disjoint paths of length $L\ge2$. Only the first two paths supply eligible edges. A singleton peels exactly the $L-1$ interior vertices on its path. Two failures on that path add no exits. A failure on each eligible path also peels $r$ and the $L-1$ interior vertices of the third path. The protected clique survives. Thus singleton incidence is $2L(L-1)$, $Q=L^2$ and $B=L^3$. Two active classes yield one product. G reaches one key but first processes all singleton incidences, while P can group the inputs before profiling.

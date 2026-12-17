@@ -1,0 +1,50 @@
+\begin{table*}[t]
+\caption{Plan C on EPYC (a) and Xeon (b,c). Panel (a) gives the standard layout, a warm-cache open and P50 gain over rollback for AA pairs. In (b) paired rows compare standard with direct export, including one build across fresh readers. Panel (c) separates startup from 2,048 resident explanations per core, including GS reset in each request.}
+\label{tab:factor-point}
+\centering\small
+\begin{minipage}[t]{.485\textwidth}
+\textbf{(a) Standard index and certified AA access}\par
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Core & \shortstack[r]{Build\\s} & \shortstack[r]{Payload/total\\MiB} & \shortstack[r]{Open\\ms} & \shortstack[r]{Decode $\mu$s\\P50/P99} & \shortstack[r]{P50\\gain}\\
+\midrule
+Amazon 5 & 0.144 & 2.29/5.12 & 3.02 & 0.531/1.252 & 2.09$\times$\\
+AstroPh 10 & 0.016 & 0.04/1.92 & 1.85 & 0.090/0.171 & 5.01$\times$\\
+DBLP 10 & 0.063 & 0.32/2.52 & 2.30 & 0.291/0.571 & 7.16$\times$\\
+YouTube 8 & 0.197 & 0.71/14.61 & 7.77 & 0.210/0.521 & 2.24$\times$\\
+Wiki-Talk 10 & 0.140 & 0.22/11.01 & 18.83 & 0.100/0.231 & 2.70$\times$\\
+Pokec 8 & 2.159 & 3.83/242.27 & 114.97 & 0.451/1.121 & 2.09$\times$\\
+Pokec 24 & 1.839 & 5.19/142.36 & 81.08 & 0.831/2.183 & 3.64$\times$\\
+\bottomrule
+\end{tabular*}
+\end{minipage}\hfill
+\begin{minipage}[t]{.495\textwidth}
+\textbf{(b) Standard then direct, four paired builds}\par
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\shortstack[l]{Core and\\size ratio} & \shortstack[r]{Effective\\edges} & \shortstack[r]{Index\\MiB} & \shortstack[r]{1 session\\ms} & \shortstack[r]{4 sessions\\s}\\
+\midrule
+Pokec 8 & 3.35\% & 242.27 & 5,771.4 & 9.136\\
+\textbf{10.75}$\times$ & & \textbf{22.54} & \textbf{4,564.3} & \textbf{6.399}\\
+Pokec 24 & 5.25\% & 142.36 & 3,634.5 & 5.277\\
+8.22$\times$ & & 17.32 & 3,325.7 & 4.193\\
+DBLP 10 & 17.96\% & 2.52 & 109.3 & 0.159\\
+2.95$\times$ & & 0.85 & 100.7 & 0.149\\
+Amazon 5 & 77.61\% & 5.12 & 240.9 & 0.355\\
+1.11$\times$ & & 4.59 & 275.9 & 0.436\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\par\smallskip
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+\textbf{(c) C vs.\ GS} & \multicolumn{4}{c}{Startup (ms)} & \multicolumn{2}{c}{P50 / P99 ($\mu$s)} &\multicolumn{2}{c}{GS / C}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Core & C build & C open & GS core & GS init & C & GS with reset & P50 & P99\\
+\midrule
+Amazon 5 & 179.12 & 5.27 & 51.89 & 13.95 & 0.350 / 0.710 & 2.794 / 21.952 & 7.98$\times$ & 30.92$\times$\\
+DBLP 10 & 80.77 & 3.23 & 46.64 & 6.31 & 0.217 / 0.401 & 4.714 / 21.642 & 21.72$\times$ & 53.97$\times$\\
+Pokec 24 & 3,140.98 & 122.59 & 1,712.94 & 853.54 & 0.410 / 0.656 & 5.675 / 48.859 & 13.84$\times$ & \textbf{74.48}$\times$\\
+\bottomrule
+\end{tabular*}
+\end{table*}

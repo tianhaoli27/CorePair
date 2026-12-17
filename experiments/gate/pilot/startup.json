@@ -1,0 +1,7 @@
+{
+  "original_sha256": "5a1268d784b00b0fd7df4f1aa79b4d0e554301edf011c36ca1b24134e8354bf2",
+  "last_line": "AttributeError: module 'fcntl' has no attribute 'F_ADD_SEALS'",
+  "location": "common/data_run.py seal(fd)",
+  "change": "Linux fallback for Python fcntl sealing constants",
+  "observations": 0
+}

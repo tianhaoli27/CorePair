@@ -1,0 +1,85 @@
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=-1
+\pdfobjcompresslevel=0
+\pdftrailerid{}
+\newcommand{\DoNotLoadEpstopdf}{}
+\documentclass[sigconf, nonacm]{acmart}
+\usepackage{pvldb}
+\usepackage[american]{babel}
+\AtBeginDocument{%
+  \selectlanguage{american}%
+  \lefthyphenmin=2\relax
+  \righthyphenmin=3\relax
+  \typeout{Language \languagename, hyphenation minima \the\lefthyphenmin/\the\righthyphenmin}
+}
+\usepackage{booktabs,amsmath,tabularx}
+\newcommand{\datahead}[1]{\clearpage\section*{#1}}
+\makeatletter
+\newenvironment{measures}[1]{\begin{table*}[!ht]\small\centering\caption{#1}}{\end{table*}}
+\makeatother
+\newcommand{\stage}[1]{\par\addvspace{\smallskipamount}\noindent\textbf{#1}\quad}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\hypersetup{keeppdfinfo,pdfcreator={LaTeX},pdfproducer={pdfTeX},pdftitle={CorePair: Technical and Reproducibility Notes},pdfsubject={Measurement records and extended derivations},pdfkeywords={CorePair, reproducibility, recursive views},pdfauthor={Tianhao Li, Menglu Sun, Qiutong Lyu, Bo Wu, Farhan Ullah, Yue Zhao}}
+
+\begin{document}
+\pagestyle{plain}\raggedbottom
+\begin{center}
+{\Large\bfseries CorePair: Technical and Reproducibility Notes\par}
+The 12-page article is self-contained, and these notes provide full tables, recalculation steps and extended proofs for verification.
+\par
+{\large Tianhao Li$^1$, Menglu Sun$^1$, Qiutong Lyu$^1$, Bo Wu$^1$, Farhan Ullah$^2$ and Yue Zhao$^{1,*}$\par}
+$^1$Wenzhou-Kean University, Wenzhou, China\qquad $^2$Prince Mohammad Bin Fahd University, Khobar, Saudi Arabia\par
+$^*$Corresponding author:\quad \texttt{yuezhao@kean.edu}
+\end{center}
+\begin{figure*}[!ht]
+\centering
+\includegraphics[width=\textwidth]{figures/03_layout}
+\caption{Pruning removes deep edges, yet saturation can force a full row scan. Panels (a)--(c) give the median and range of six-run medians for four row lengths. Log plots (d)--(f) use 64 hubs in (d,e). In (e) explicit and pruned counts coincide. Shading gives the interquartile range.}
+\Description{Process, kernel, memory and probes across deep fractions, long rows and dense active boundaries.}
+\end{figure*}
+\begin{figure*}[!ht]
+\begin{minipage}[t]{.48\textwidth}
+\centering
+\strut\par
+\centering\includegraphics[width=\linewidth]{figures/04_capacity}
+\caption{Setup dominates the Orkut pass. Each bar is a fresh run. Kernel time includes profiling and the boundary join.}
+\Description{Three process decompositions each for LiveJournal and Orkut.}
+\end{minipage}\hfill%
+\begin{minipage}[t]{.495\textwidth}
+\strut\par
+\input{bank_sweep}
+\end{minipage}
+
+\end{figure*}
+\subsection*{Two controls on the Amazon 5-core}
+\paragraph{Holding every vertex degree fixed.}
+The core has 3,678,352 excess incidences and 8,597 hidden vertices. After 416,768 degree-preserving swaps per copy (seeds 1847, 2909, 5437), the counts rose to 27,767,905,557, 29,085,832,079 and 23,302,593,597, yet no hidden vertex remained.
+
+\paragraph{Holding the bank fixed.}
+On 8,192 edges (seed 71), peeling with cached silent closures and the boundary join took 4,327.81 and 7.97\,ms ($543.14\times$), or 4,385.79 and 49.44\,ms with input, core and bank setup ($88.72\times$). All 114,998 counts agreed in each of five runs after warm-up on one AMD EPYC 9V74 logical CPU. We report medians.
+\clearpage
+\begin{figure*}[!ht]
+\centering\includegraphics[width=\textwidth]{figures/05_thresholds}
+\caption{The five thresholds on each graph range up to maximum coreness. Panels (a) and (b) give fractions of core edges, (c) a fraction of $2M$ adjacency entries and (f) a fraction of hidden exits, undefined at zero mass. Panels (b) and (c) are linear through 0.5\%, then logarithmic. Panels (d,e) plot three-run medians on log vertical axes.}
+\Description{Five series compare threshold effects across six structural and physical quantities.}
+\end{figure*}
+\begin{table*}[!ht]
+\centering
+\caption{Support construction accounts for most of the time even at full coverage. These runs on one Intel Xeon Platinum 8573C logical CPU share a single support build per core. Times are in milliseconds. Each sampled entry is the median of seven seeds. Seed counts first deficits without sampling.}
+\label{tab:times}
+\small
+\input{sampling/table-s2}
+\par\begin{minipage}{\textwidth}
+\textbf{Timing.} In each stratum we draw a uniform prefix by partial Fisher--Yates sampling and sort its indices into support order. At full coverage we use the identity order. Correction includes simulator setup, selection, sorting, replay and accumulation. Total adds the shared build to each correction, excluding data loading, core extraction, singleton profiling, ground truth and ranking. We take medians separately. A common visit order still permits different strides.\\[.5em]
+\textbf{Ranking.} Below counts selections whose exact exposure is strictly below the true top-100 cutoff. Of the 56 false positives on LiveJournal at the screening stage, 55 lie below the cutoff. Inverse inclusion weights correct counts in expectation, whereas membership among the top 100 depends on the ordering of the estimates.
+\end{minipage}
+\end{table*}
+\subsection*{Reading the measurements}
+Figures S1--S3 and Table S1 use one AMD EPYC 9V74 logical CPU. In Figure S1 each hub joins two cycles and a separate circulant supplies deep edges. Counts come from an instrumented build. In Table S1 a fresh join reads the graph and builds the core, and a resident scan starts with an open index.
+
+Table S2 holds the certified supports fixed. We round up the sample size within each nonempty stratum and restore the original key order independently in AA, AS and SS. At 1\% on LiveJournal, a sampled cascade can carry nearly 100 times its original weight. At 50\%, 32 of the selected vertices still fall strictly below the exact cutoff.
+\input{contexts}
+\input{cuts}
+\input{measurements}
+\end{document}

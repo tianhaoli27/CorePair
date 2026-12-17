@@ -1,0 +1,2 @@
+input {"download": 1, "bytes": 447251958, "code": 0}
+input {"url": "https://snap.stanford.edu/data/bigdata/communities/com-orkut.ungraph.txt.gz", "source_sha256": "f73e33fb685f411a10c952f2ba3ea788380b91a17bc636e38da1a23f6c6b2bc6"}

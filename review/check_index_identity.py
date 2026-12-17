@@ -89,7 +89,7 @@ def main():
                                  capture_output=True,preexec_fn=restrict_writes)
                 require(q.returncode!=0 and csv_path.read_bytes()==old,'short CSV write replaced previous result')
                 require(not list(work.glob('.corepair-csv-*')),'unclean staging after short write')
-        print(json.dumps(dict(v10_arrays_byte_identical=13,legacy_manifest_import='passed',
+        print(json.dumps(dict(reference_arrays_byte_identical=13,legacy_manifest_import='passed',
                               readers=['weighted_file resident','session C'], wrong_k='rejected',
                               wrong_snapshot='rejected',wrong_dimensions='rejected',all_13_lengths='checked',
                               strict_directory_byte_changes='rejected',legacy_short_descriptor='passed',unsupported_layout='rejected',

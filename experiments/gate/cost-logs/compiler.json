@@ -1,0 +1,41 @@
+{
+  "sha": {
+    "cost.hpp": "f133a2217d2382b7fbe1e14c6ae82261797c7fd3923113efdc5b144ef34bd401",
+    "cost.cpp": "a2c85778eb37297dcdc1e078e4ebae790be29cbf07231cfe3674feed6d164933",
+    "gate.hpp": "cd815895db8163ac42e39daa94fc2e0d22b0a73ed00a125ca2efacab43dc3752",
+    "build/costcheck.cpp": "326f7a84bf25f8f3a671fac373a3ad6317c4332da387e8efcaa84f79a510ec29",
+    "build/cost": "bdaa36702df53948165337f11b0ce714d8fd6bdb42d858a51af9b05c8b5f92de",
+    "build/costcheck": "5e8c1e783c881908bd1526f57bcf3d61771d4116b962babb7fa835a879a85e74",
+    "build/watch": "a289db6fadbfb2cf5c34492560330039e494ef9ca211b6b686fcc51e8042021d",
+    "build/reference": "ce9f50cf41bb770d883ba90e15871c325eb2e99f7b3677b7fff6926856653399",
+    "build/independent": "9ca7c04de2ea6444ff3ac43481c6b50d343d27aa271d48c82f49036789e39df7",
+    "probe_protocol.md": "0fb74117ce78488a3461f8e3ece928116d44b7a5893fd713177ec20f9409014b",
+    "run_cost.py": "3d9e0a7c98ab9ef7ed933990b69eb5edd1a9dd0051e62f2c62b4a74c4f765d8c",
+    "run.py": "77d1d148bf2e974473c4e120ed57f8c003f9af411f1123f7e998c59248ec607e"
+  },
+  "recipe": [
+    [
+      "g++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-I.",
+      "-I../base/recursive/src",
+      "cost.cpp",
+      "-o",
+      "build/cost"
+    ],
+    [
+      "g++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-I.",
+      "-I../base/recursive/src",
+      "build/costcheck.cpp",
+      "-o",
+      "build/costcheck"
+    ]
+  ],
+  "epoch_ns": 1797163785630509099
+}

@@ -10,7 +10,7 @@ Their interactive requests reuse the graph and a sparse rollback simulator.
 
 ## Build and replay
 
-Use the commands in [the reproducibility appendix](../APPENDIX_REPRODUCIBILITY.md). The binary set is built by `sh build.sh OUTPUT`. Artifacts in results keep the raw operations, full-ledger hashes, standalone comparisons, bitmap definitions, same-host fresh bank passes and measured prefix medians. `results/environment.json` identifies the binary for each timed entry point.
+Use the commands in [the measurement guide](../REPRODUCIBILITY.md#measurement-setup). The binary set is built by `sh build.sh OUTPUT`. Artifacts in results keep the raw operations, full-ledger hashes, standalone comparisons, bitmap definitions, same-host fresh bank passes and measured prefix medians. `results/environment.json` identifies the binary for each timed entry point.
 
 ## Workloads and clocks
 

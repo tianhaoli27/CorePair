@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline consistency checks, with optional on-disk index and independent frozen census checks."""
+"""Offline consistency checks, with optional on-disk index and independent pinned census checks."""
 import argparse, csv, gzip, hashlib, json, math, shutil, tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -16,7 +16,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--results',type=Path,default=Path(__file__).parent/'results')
     p.add_argument('--indices',type=Path)
-    p.add_argument('--frozen-census',type=Path)
+    p.add_argument('--pinned-census',type=Path)
     a=p.parse_args();root=a.results
     def read(n):return list(csv.DictReader((root/n).open()))
     cfg=json.loads((root/'point_environment.json').read_text())
@@ -26,8 +26,8 @@ def main():
     for row in read('reader_raw.csv'):rcase[row['case']].append(row)
     assert set(bcase)==set(rcase)==set(cfg['seeds'])
     archive={}
-    if a.frozen_census:
-        for x in csv.DictReader(a.frozen_census.open()):archive[x['graph']+x['k']]=x
+    if a.pinned_census:
+        for x in csv.DictReader(a.pinned_census.open()):archive[x['graph']+x['k']]=x
     timed=0
     full_strata={'uniform','no_excess','aa_bank','as_bank','aa_plus','as_plus','ss_star'}
     for name,bs in bcase.items():

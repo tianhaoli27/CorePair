@@ -1,128 +1,67 @@
 # CorePair
 
-**CorePair: Factorized Query Processing for Exact Second-Order Graph Core Resilience**
+[Technical and Reproducibility Notes (PDF)](docs/technical_notes.pdf) · [All figures and tables](EXHIBITS.md) · [Page index and PDF digests](checks/publication.json) · [Reproduction guide](REPRODUCIBILITY.md) · [Claim ledger](checks/claim-evidence.csv) · [Record index](provenance/record-identities.tsv) · [Input notices](THIRD_PARTY.md)
 
-Tianhao Li, Menglu Sun, Farhan Ullah, and Yue Zhao
+**CorePair: Factorizing Pair Supports for Second-Order Deletion Queries**
 
-Tianhao Li, Menglu Sun, and Yue Zhao are at Wenzhou-Kean University, Wenzhou, China. Farhan Ullah is at Prince Mohammad Bin Fahd University, Khobar, Saudi Arabia.
+Tianhao Li, Menglu Sun, Qiutong Lyu, Bo Wu, Farhan Ullah and Yue Zhao
 
-CorePair answers exact queries about two edge failures on the same immutable graph snapshot. Given a simple undirected graph, a core threshold *k*, and two distinct eligible edges in the original *k*-core, a point query returns the sorted canonical IDs of the vertices that leave the core after both deletions. The input dictionary `graph.ids.u32` maps each canonical vertex ID to its source label. Aggregate queries count departures over an eligible edge bank and support per-edge weights and caller-supplied bank bitmaps.
+CorePair answers exact two-deletion queries on a fixed graph. It inverts the support lost after each single deletion and identifies disjoint pair supports before joint evaluation. The same virtual relation serves weighted counts, restricted edge banks and sorted point explanations. The artifact also tests when singleton outcomes permit sharing in conjunctive recursive views.
 
-The [reproducibility guide](REPRODUCIBILITY.md#paper-exhibits) maps Figures 1–8 and Tables 1–8 to archived measurements, construction rules and regeneration scripts.
+## What the support tells us
 
-## System architecture
+* **Discover.** On the DBLP 5-truss, seven of 2,096,128 pairs interact. Every positive key is distinct. [Triangle counts](experiments/truss/inventory.csv) and [matched rollback](experiments/truss/contrasts.csv) separate discovery from merging.
+* **Factorize.** On AstroPh 50 a cut engine transfers silent stars and reaches 44 keys. [The controlled implementations](experiments/cut/summary.csv) cover 48 triplets.
+* **Generalize.** Distinct lost triangle IDs determine deficits even when witnesses overlap. See [Table 8](EXHIBITS.md#t8).
+* **Certify.** The two-position condition concerns concrete row obligations per input block. The [verifier](experiments/equiv/verify.cpp) tests agreement under further deletions. For directed Pokec use the [paired executable](experiments/gate/pokec_cost/comparison.csv) for BIT versus no dictionary.
+* **Persist.** The compact [writer](directory/idx/sink.hpp) emits effective records directly. Compare [full session times](directory/results/paired.csv) and [resident GS requests](experiments/gs/results/summary.json) separately.
 
-The implicit boundary join extracts the *k*-core, groups active edges by their degree-*k* corona, and identifies candidate interactions at surviving boundary vertices. The factor writer records singleton departures and joint corrections in 13 little-endian arrays. The experiments compare guarded residual-corona aggregation (Plan A), an implicit CSR boundary join for direct aggregation and factor construction (Plan B), and a resident factor index for point decoding and weighted projection (Plan C). The session driver runs the plans against the same workloads.
+The article has twelve pages of main text and two pages of references. It gives the query, its correctness arguments and the comparisons behind the execution plans. The [technical notes](docs/technical_notes.pdf) collect full measurements, calculation procedures and further derivations, including the complexity of finding a shortest distinguishing context on page 4. The [experiment guide](experiments/README.md) maps the comparisons to their implementations. Use [the publication map](checks/publication.json) for current page numbers and file digests and [the measurement table](checks/current.csv) for the recomputed values.
 
-| Component | Implementation |
-| --- | --- |
-| Core extraction, singleton propagation, and implicit join | [`stress/engines/`](stress/engines/) |
-| Factor materialization, index layout, and point decoder | [`factors/`](factors/) |
-| Weighted aggregation, bank selection, and session scheduling | [`weights/`](weights/) and [`mixed/`](mixed/) |
-| Residual-corona baseline and independent correctness checks | [`residual/`](residual/) and [`review/`](review/) |
+## Start here
 
-## Technical contributions
+Use little-endian x86-64 Linux, Bash, Python 3.12, GCC with C++20, OpenSSL 3 development headers, coreutils, gzip, unzip and util-linux. Install the [Python dependencies](REPRODUCIBILITY.md#environment) before disconnecting the host. Run from the checkout root. Use a fresh temporary directory outside the checkout for every build.
 
-- An exact factorization separates singleton losses from additional joint losses. Active corona groups and shared silent-edge centers let multiple edge pairs reuse the same correction.
-- The implicit CSR plan reconstructs silent-edge endpoint postings from the graph and uses boundary witnesses to admit representative joint peels.
-- The persistent index supports exact departure sets and repeated weighted or restricted-bank censuses. The experiments compare direct and resident plans with startup, index construction, and per-request work accounted for separately.
-
-## Requirements and build
-
-Use little-endian Linux, Python 3.11 or newer, a GCC C++20 toolchain, and OpenSSL 3 development headers. The benchmark scripts use Linux CPU affinity and memory accounting. Match the archived x86-64 GCC/libstdc++ 14.2 environment for timing comparisons and seeded bank selection.
-
-On Debian 13 or a compatible distribution, install the build tools from the repository root:
-
-```sh
-sudo apt-get update
-sudo apt-get install g++ libssl-dev python3 python3-venv coreutils diffutils gzip unzip util-linux
+```bash
+sha256sum --strict --quiet -c SHA256SUMS
+bash offline.sh integrity
+bash offline.sh measurements
+bash offline.sh correctness
+bash offline.sh examples
+bash offline.sh archives
 ```
 
-`sh build.sh` builds fresh executables in `.work/bin/`. Pass a directory to build elsewhere. The eight executables under `bin/` are the measured Linux x86-64 copies used for provenance checks.
+| Level | What the command establishes | What to inspect |
+| --- | --- | --- |
+| 1 · Integrity | `integrity` checks payloads, nested manifests, raw logs, cohorts, table cells and evidence links. | [Input mappings](checks/raw-sources.tsv), [table cells](checks/table-source-checks.tsv) and [rendering](REPRODUCIBILITY.md#rendering) |
+| 2 · Correctness | `correctness` builds fresh solvers and runs the independent oracles. `archives` rederives the census, capacity, rankings and recorded checks. | [Finite systems, minimal cuts and truss](validation/METHODS.md), [directed views](recursive/README.md) |
+| 3 · Performance | [Fresh campaigns](REPRODUCIBILITY.md#performance) obtain verified graph inputs and launch independent processes in new directories. | [Ordered sampling](sampling/README.md), [controlled comparisons](EXHIBITS.md#f4), [external maintainer](recursive/README.md#external-comparator) |
 
-## Quick start
+`bash offline.sh all` combines the two levels, `integrity` and `correctness`. The larger archive and publication checks have separate entry points. Matching hashes confirm that the files agree with the recorded digests. Only a fresh campaign measures performance on the reader's host.
 
-Run the small offline checks from the repository root. They build from source, compare exact departure sets with independent peeling, and replay the point, residual, weighted, and snapshot-identity fixtures.
+The measurements command reads the process records and regenerates the tables for the technical notes. The examples command rebuilds the block propagator, the substitution verifier and the two directory writers. It also runs the independent weighted Plan A implementation against 1,512 ledgers. Both commands use local inputs.
 
-```sh
-sh scripts/check_quick.sh
-```
+## Check the documents
 
-The generated point suite covers 110 graphs, 354 graph–threshold cells, and 25,611 unordered edge pairs. Its receipts are written under `.work/quick/`. To inspect a four-cycle directly:
+The repository includes the technical notes and the sources for the figures and tables. The article PDF and its LaTeX archive are distributed separately. Verification uses SHA-256 and accepts any local filename.
 
-```sh
-work=$(mktemp -d)
-python3 - "$work/graph.u32" <<'PY'
-import struct
-import sys
-from pathlib import Path
+Run `python3 -B scripts/verify_publication.py` to verify the local notes and every exhibit location. Supply the article PDF as the last argument to check its digest too. The [rendering instructions](REPRODUCIBILITY.md#rendering) rebuild the notes from [their TeX sources](docs/tex/technical_notes.tex), the measured tables and the vector figures. The [storage and timing protocol](REPRODUCIBILITY.md#measurement-setup) explains what each clock includes.
 
-edges = [(0, 1), (0, 3), (1, 2), (2, 3)]
-Path(sys.argv[1]).write_bytes(b"".join(struct.pack("<II", *edge) for edge in edges))
-PY
-PAIRCORE_FACTORS="$work/index" .work/quick/bin/build_factors "$work/graph.u32" 2 0 71 indexstar 1
-.work/quick/bin/point --verify-sha256 "$work/index"
-.work/quick/bin/point enumerate "$work/index"
-```
+## Find a result
 
-Each row begins with two zero-based core-edge IDs, followed by the sorted canonical vertex IDs of the departing vertices. All six rows in the example end in `0,1,2,3`. The `enumerate` command is bounded to small fixtures.
+| Question | Main text | Additional measurements |
+| --- | --- | --- |
+| Which pairs require joint evaluation? | [Fig. 1](EXHIBITS.md#f1), [Fig. 2](EXHIBITS.md#f2), [Table 1](EXHIBITS.md#t1) | [Six-vertex check](checks/figure1.py) |
+| How does screening affect the ranking? | [Fig. 3](EXHIBITS.md#f3) | [Table S2](EXHIBITS.md#ts2) |
+| What changes when the representation is held fixed? | [Fig. 4](EXHIBITS.md#f4), [Table 2](EXHIBITS.md#t2), [Table 3](EXHIBITS.md#t3) | [Fig. S1](EXHIBITS.md#fs1), [Amazon controls](EXHIBITS.md#controls) |
+| What determines capacity across thresholds? | [Fig. 5](EXHIBITS.md#f5), [Table 4](EXHIBITS.md#t4) | [Fig. S2](EXHIBITS.md#fs2), [Fig. S3](EXHIBITS.md#fs3) |
+| When does a persistent index pay for itself? | [Fig. 6](EXHIBITS.md#f6), [Table 5](EXHIBITS.md#t5), [Table 6](EXHIBITS.md#t6) | [Table S1](EXHIBITS.md#ts1), [directory](directory/README.md) and [6,144 pairs](experiments/gs/results/summary.json) |
+| How do protection choices affect other vertices? | [Fig. 7](EXHIBITS.md#f7), [Table 7](EXHIBITS.md#t7) | [Policy check](protection/README.md) |
+| How much work does the truss boundary remove? | [Table 8](EXHIBITS.md#t8) | [Triangle losses](experiments/truss/inventory.csv) and [rollback counts](experiments/truss/costs.csv) |
+| When is sharing safe in a recursive view? | [Fig. 8](EXHIBITS.md#f8), [Fig. 9](EXHIBITS.md#f9), [Table 9](EXHIBITS.md#t9) | [Counterexamples](validation/counterexamples/fixtures.json) |
 
-The [GitHub Actions workflow](.github/workflows/quick-check.yml) calls the same offline check on Linux. The quick check uses the Python standard library. The [reproducibility guide](REPRODUCIBILITY.md#verification-entry-points) lists all four verification entry points.
+The [machine-readable exhibit index](checks/exhibits.csv) records commands, expected files, platforms and clock definitions. Join the ledger to [local paths](checks/ledger-links.csv) on `id`. The [source map](checks/README.md) explains manuscript references, shared files and exclusions.
 
-## Reproduce the experiments
+## Reuse
 
-Use Python 3.11–3.13 for the pinned verification and plotting dependencies:
-
-```sh
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install -r requirements.txt
-```
-
-The external point-query trace and protection-policy scope each have a focused offline check:
-
-```sh
-python3 -B point_lookup/verify.py
-python3 -B protection/policy_scope.py --check
-```
-
-Run the full offline verifier to authenticate the source and result files, audit the archived runs, and replay the independent Atlas, weighted, point, and protection checks. Set `TMPDIR` to a writable disk-backed directory with several GiB free for the 4,194,304-vertex cycle and full ledger comparisons.
-
-```sh
-mkdir -p .work/verify-tmp
-TMPDIR="$PWD/.work/verify-tmp" python3 -B verify_pvldb_evidence.py --json .work/verification.json
-```
-
-To inspect the checkout without a build, run `sha256sum --strict -c SHA256SUMS` from the repository root.
-
-The [reproducibility guide](REPRODUCIBILITY.md) maps all eight figures and eight tables to the recorded runs. Point lookups appear in Table 5, mixed sessions in Figure 7 and Table 6, and bank slices in Table 7. The guide gives commands for rendering the exhibits and repeating the timing runs in a separate scratch tree. [APPENDIX_REPRODUCIBILITY.md](APPENDIX_REPRODUCIBILITY.md) describes the timed regions, binary provenance, and index format.
-
-The seven-core protection comparison includes the 5% AstroPh tie-break re-solve. A separate single-CPU pilot records the Guo–Sekerinski and CorePair answers and timings for 52 ordered requests. [Protection comparison](REPRODUCIBILITY.md#tie-breaking-at-the-5-pin-budget) · [External point queries](point_lookup/README.md)
-
-## Datasets
-
-The eight network inputs come directly from [Stanford SNAP](https://snap.stanford.edu/data/). The repository contains exact URLs, source SHA-256 values, row caps, and expected hashes for the normalized edge files and ID maps. Obtain one small network with:
-
-```sh
-python3 -B inputs/prepare_graphs.py --work "$PWD/.work/data" astro
-```
-
-See [dataset acquisition and sizes](REPRODUCIBILITY.md#datasets) for all inputs, the offline cache option, and data attribution. The offline checks use the included fixtures and research receipts.
-
-## Repository layout
-
-| Path | Contents |
-| --- | --- |
-| `factors/`, `mixed/`, `weights/` | Factor index, physical query plans, workload drivers, and recorded results |
-| `residual/`, `spectrum/`, `protection/` | Residual baselines, threshold sweeps, protection experiments, and verification |
-| `stress/`, `paper/` | Frozen solver sources and exhibit renderers |
-| `point_lookup/` | External point-query driver, fixed trace, paired timings and answer checks |
-| `inputs/`, `scripts/`, `review/` | Dataset preparation and correctness checks |
-| `bin/`, `provenance/` | Measured executables, hashes, and environment receipts |
-| `history/` | Predecessor census, capacity, stress, and Linux/Windows evidence |
-
-The historical archives are dependencies of dataset normalization and the full offline verifier. Their raw measurements, solver sources, binaries and per-vertex exports are retained. Superseded implementation copies, research proposals and unrelated candidate studies are omitted. See [historical evidence](history/README.md).
-
-## Citation
-
-Cite Tianhao Li, Menglu Sun, Farhan Ullah, and Yue Zhao, *CorePair: Factorized Query Processing for Exact Second-Order Graph Core Resilience*. Include the [repository URL](https://github.com/tianhaoli27/CorePair) and the Git commit you used. Citation metadata is available in [CITATION.cff](CITATION.cff).
+Cite the paper and the exact checkout you used. The [MIT license](LICENSE) covers CorePair code. [Third-party notices](THIRD_PARTY.md) identify separate data, font, template and comparator terms. The [citation file](CITATION.cff) gives the author order.

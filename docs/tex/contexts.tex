@@ -1,0 +1,62 @@
+\datahead{How many deletions expose a difference?}
+A pair test asks whether one more deletion can separate two inputs. A reusable class must survive every future intervention, including one that deletes a candidate again. On a finite snapshot let $V(Z)$ be the greatest surviving row set after deleting facts $Z\subseteq I$. Let $F_e=V(\varnothing)\setminus V(\{e\})$ and let $D_e$ contain baseline witness IDs reading $e$ whose owners and recursive premises survive that deletion. Define
+\[
+ d(e,f)=\min\{|Z|:Z\subseteq I,\ V(Z\cup\{e\})\ne V(Z\cup\{f\})\},\qquad \min\varnothing=\infty .
+\]
+Thus $d>1$ means agreement through order two, while $d=\infty$ gives unrestricted substitution. A surviving row is observable even when no other row depends on it.
+
+\stage{Why two positions suffice.}
+Every obligation reads one fixed input block through one-fact IDs, at most one ID per fact in that obligation. A block can supply two concrete row obligations at most. A witness may require several recursive premises. For distinct active candidates, agreement at $Z=\varnothing$ gives common survivors $U$. If $D_e$ contains an ID at $c$, another position reading $e$ must lose its owner, since otherwise the baseline remains feasible after deleting $e$. Thus only $c$ among surviving obligations reads its block. At $(I,U)$ let $W$ support $c$ with threshold $\tau_c$. Choose $\tau_c$ facts $J\subseteq W\setminus\{f\}$ containing $e$, possible because deleting $f$ preserves $U$. Deleting $W\setminus J$ affects no other surviving obligation. With $f$ deleted, $J$ sustains $U$, whereas with $e$ deleted, $c$ fails on every subset of $U$. This gives $1\le d\le |W|-\tau_c$. Symmetry forces both $D$ sets to be empty for unrestricted agreement. Conversely, equal $(F,D)$ signatures leave identical residual operators on every subset of $U$, giving equality for arbitrary further deletions.
+
+\begin{measures}{Why the contract matters. Each expression denotes a row and each threshold test a position. Use one block throughout, with $A=e\land f$ implemented as one threshold-two test.}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Change & What the observer sees\\\midrule
+Allow silent inputs & With only $B=(e\lor g)\land g$, neither $e$ nor unused $f$ changes $B$, yet only $D_e$ is nonempty.\\
+Allow three positions & Add $A$ to that $B$. Both inputs now expel $A$ but every context still agrees on $B=g$.\\
+Protect a fact & With $A$ and $B=e\lor g$, protecting $g$ prevents a distinction at $B$.\\
+Project the output & Allow deletion of $g$ in the same example but return only $A$. The distinction is invisible.\\
+Exclude the candidates & With $A$ and $B=e\lor f$, every disjoint context agrees, yet $Z=\{f\}$ distinguishes.\\
+Repeat a fact within a test & Let $B$ require two IDs among $e,g,g$. With $A$ present, both candidates are active but $B=g$.\\
+\bottomrule
+\end{tabularx}
+\end{measures}
+
+\stage{A shortest context can require two third-party arcs.}
+A positive successor in $R_0$ sustains $R_0$, while $R_1$ needs both a positive successor in $R_1$ and a negative successor in $R_0$. Hence $R_1\subseteq R_0$. In a common exit class an active arc damaging a survivor must be the unique positive witness of its source's lost $R_1$ row. Two such arcs affect different surviving obligations, also after further deletions. Whenever both branches agree, deleting both arcs therefore preserves their common rows. Removing a candidate from a distinguishing context cannot erase the distinction.
+
+Take a positive cycle $y,z,w,y$ with negative reverse arcs and two disjoint positive two-cycles with marked vertices $a,b$. A source $x$ with no incoming arc has $e=x\to y$ positive, $f=x\to z$ negative and positive arcs to $a,b$. Each candidate alone removes only $R_1(x)$. Any one third deletion leaves an independent entry to a positive cycle. Removing both entries distinguishes the branches at $R_0(x)$, giving $d=2$.
+
+\datahead{The cost of finding a shortest context}
+Knowing that two substitutions will eventually differ does not tell a query optimizer how many other failures it must arrange. The decision problem $d(e,f)\le h$ is NP-complete for the fixed nested roles above, even for active inputs with equal exits and a single disputed ID. Computing both fixed points verifies a proposed deletion set in polynomial time.
+
+\stage{A linear reduction.}
+Reduce from directed Feedback Arc Set (R.\ M.\ Karp, \emph{Reducibility Among Combinatorial Problems}, 1972, pp.\ 85--103). Take a cyclic simple digraph $H=(N,A)$ with $m$ arcs and optimum $k$. Subdivision with a private vertex per arc removes loops and parallel arcs while preserving the optimum, since cutting either segment disables exactly its original arc. Adding an isolated two-cycle and increasing the budget by one enforces cyclicity. Make all arcs of $H$ positive. Add vertices $x,y,w,z$ and the following seven arcs:
+\[
+ e=x\to y\ (+),\quad f=x\to w\ (-),\quad
+ y\to w,\ w\to y,\ z\to y\ (+),\quad y\to z,\ w\to z\ (-).
+\]
+For every arc $a=(u,v)$ of $H$, introduce a private positive path $x\to p_a\to u$. The resulting instance has $|N|+m+4$ vertices and $3m+7$ arcs. The vertex $x$ has no predecessor, and no intermediate vertex has a negative successor.
+
+\stage{Why the reduction preserves the optimum.}
+A vertex lies in $R_0$ exactly when a positive path leads to a positive cycle. Repeatedly choosing a surviving successor eventually repeats a vertex, and conversely the path and cycle together form a feasible set. The $y,w$ cycle and their negative links to $z$ sustain both $R_1$ rows. Of the positive successors of $x$, only $y$ can support $R_1(x)$, which also requires $f$. Deleting either or both candidates therefore loses precisely $R_1(x)$, since a cycle in $H$ still supports $R_0(x)$. Only $e$ disables an ID there.
+
+Delete a minimum feedback arc set of $H$. With $e$ absent, $x$ now reaches no positive cycle. With $f$ absent, $e$ still leads to the $y,w$ cycle, so $d\le k$. For the reverse inequality, consider any context $Z$ of size below $k$. Charge each deleted arc of $H$ and each damaged entrance path to its associated arc in $H$. The set $B$ of charged arcs satisfies $|B|\le |Z|$ because the paths share no arcs. A cycle remains in $H-B$, and the entrance to each of its tails remains intact. Both branches retain $R_0(x)$ and lose $R_1(x)$. No other row can observe the candidate choice because $x$ has no predecessor. This argument also covers deletions of auxiliary arcs or candidates. Thus $d=k$.
+
+\begin{measures}{Higher-order distinctions among pairs of active classes with equal exits and different surviving IDs. Subtracting the third-arc count is exact since the two-position converse excludes infinite distance.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Nested view & Class pairs & One extra arc & At least two extra arcs & Equivalent at all orders\\
+\midrule
+Bitcoin Alpha & 20 & 8 & 12 & 0\\
+Bitcoin OTC & 33 & 15 & 18 & 0\\
+Epinions & 510 & 285 & 225 & 0\\
+Pokec & 3,214 & 2,844 & 370 & 0\\
+\bottomrule
+\end{tabular*}
+\end{measures}
+\stage{How to check order two without searching contexts.}
+Group active inputs by their full signatures. A third arc can distinguish two classes with equal singleton exits only if at least one joint excess list is nonempty. Compare these lists over the union of both sets of incident keys. The singleton union is common to the two branches, so a difference of excess lists is necessary and sufficient. When the partner class contains a candidate, use a different member if one exists. Within a signature class, substitution makes the representative immaterial. The two candidates together give the common singleton result, as proved above.
+
+\stage{A semantic check independent of blocks.}
+For each output row consider the inclusion-minimal sets of retained facts that keep it alive. If any such set contains exactly one candidate, deleting its complement distinguishes them by minimality. Otherwise any surviving row in either branch has a minimal support there. It excludes both candidates and therefore works in the other branch. This gives an all-order criterion even when listing those supports would be expensive.

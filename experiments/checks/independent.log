@@ -1,0 +1,105 @@
+Checksums agree.
+{'records': 1505, 'by_group': {'ancillary': 72, 'cuts-blocks': 90, 'cuts-fast': 270, 'cuts-stream': 234, 'gs-bank': 42, 'gs-passive': 18, 'gs-points': 27, 'index': 48, 'truss-measure': 104, 'truss-profile': 12, 'truss-small': 48, 'views-cost-logs': 216, 'views-early-logs': 234, 'views-logs': 81, 'views-pokec_cost': 9}, 'clock_types': {'elapsed only': 18, 'clock': 1436, 'notice': 51}, 'incomplete': [['gate/pokec_cost/records.jsonl', 14]], 'intersection_clock': [], 'intersection_with_notices': [('gs/results/grqc.bank.jsonl', 12, 'parallel/v2/pokec-8.timed.jsonl', 6, 335757)], 'guards': 45, 'session_guards': 39, 'guard_nonzero': [['cut-block-test', 1, ''], ['cut-bounded', -9, 'available memory floor'], ['gs-idle', 1, ''], ['pokec_cost-directed', -9, 'available memory floor']], 'host_kib': 10206444, 'min_available_kib': 2004420, 'max_session_sample_kib': 4122340, 'max_child_kib': 4108352, 'max_session_over_initial': 0.5853044013640525, 'min_available_complete_kib': 3446216}
+48 144 594
+8 组结构记录与配对账本吻合，16 组前置成本与重放收益已核对。
+Verified gates, traces, checksums, process counts, per-request order and cardinalities.
+Three matching input directories, 48 fresh processes, 36 point streams and 144 full ledgers.
+All constraints satisfied.
+alpha NONE 6.9074 5.5783 9.1686 2.5052 0.5764 0.0 1.0863 1.012 1.1863 5108.0
+alpha BIT 6.7259 5.8246 10.4112 2.6047 0.7478 0.0 1.2499 1.2137 2.7071 5076.0
+alpha GATE 6.5107 5.7587 8.4489 2.7798 0.5694 0.0056 1.0961 1.0299 1.2477 5120.0
+otc NONE 8.5237 7.894 45.024 3.9795 0.8662 0.0 1.7509 1.5551 4.8898 6656.0
+otc BIT 10.4812 8.6302 32.4481 4.4431 1.1564 0.0 2.2227 1.9911 11.4666 6656.0
+otc GATE 8.8678 8.5267 12.2613 4.1137 0.9838 0.0082 1.8247 1.7308 2.9317 6656.0
+epinions NONE 203.1156 190.9941 418.3369 125.4933 26.7464 0.0 51.2478 45.8691 262.1952 114332.0
+epinions BIT 226.6499 214.0426 235.591 129.4442 37.3707 0.0 65.3527 61.6267 80.1159 114332.0
+epinions GATE 205.0803 198.0961 213.273 127.2662 26.8441 0.4187 49.6432 48.9646 55.4744 114332.0
+pokec NONE 17428.9384 17330.3914 22444.9227 9365.2513 3262.01 0.0 5330.9283 5291.4776 5482.9023 4108352.0
+pokec BIT 18125.863 17679.67 21751.4999 9791.4673 3453.403 0.0 6070.0505 5655.143 6219.5792 4108284.0
+pokec GATE 16633.6058 16602.2865 21279.4008 9529.9748 3256.8738 12.5857 5286.3777 4901.9421 5495.8538 4108280.0
+rings NONE 20.8743 18.0936 24.6451 0.2748 0.8327 0.0 17.0667 14.8601 20.3539 5260.0
+rings BIT 4.4824 3.8659 4.7698 0.2719 0.7264 0.0 1.6635 1.5984 2.0534 2572.0
+rings GATE 4.7832 4.3816 5.2013 0.2683 1.0371 0.0051 2.1799 2.072 2.4756 2828.0
+81 timed calls, all checks passed
+alpha-positive query Never Never 0.9914 0.7134 0.7438 0.7134 1.0426
+alpha-positive wall Never Never 5.2238 4.718 4.712 4.718 0.9987
+alpha-signed query Never Always 2.0463 2.1722 2.1361 2.0463 1.0439
+alpha-signed wall Never Never 7.6167 7.4968 8.5102 7.4968 1.1352
+alpha-outcycle query Never Never 0.901 0.6939 0.7402 0.6939 1.0668
+alpha-outcycle wall Never Never 5.1566 5.0346 4.8043 5.0346 0.9543
+otc-positive query Never Never 1.3852 1.1004 1.2968 1.1004 1.1785
+otc-positive wall Never Never 6.1571 5.7352 6.5156 5.7352 1.1361
+otc-signed query Never Never 2.7695 2.1795 2.2264 2.1795 1.0215
+otc-signed wall Never Never 10.7678 9.9541 9.3276 9.9541 0.9371
+otc-outcycle query Never Never 1.5308 1.1186 1.0561 1.1186 0.9441
+otc-outcycle wall Never Never 6.5484 6.081 6.8007 6.081 1.1183
+epinions-positive query Never Never 40.4534 30.14 28.92 30.14 0.9595
+epinions-positive wall Never Never 125.6806 118.2201 115.4103 118.2201 0.9762
+epinions-signed query Never Never 69.683 56.472 59.7082 56.472 1.0573
+epinions-signed wall Never Never 250.4862 237.0308 235.9107 237.0308 0.9953
+epinions-outcycle query Never Never 51.7183 35.2383 38.2281 35.2383 1.0848
+epinions-outcycle wall Never Never 164.5451 135.7608 139.8932 135.7608 1.0304
+hold0-nested query Never Never 0.8063 0.7369 0.8066 0.7369 1.0946
+hold0-nested wall Never Never 2.9631 2.874 2.8816 2.874 1.0027
+hold2-nested query Never Always 0.8928 1.1107 1.3474 0.8928 1.5093
+hold2-nested wall Never Always 3.1452 3.2587 3.5294 3.1452 1.1221
+hold32-nested query Never Always 0.998 5.6165 5.7339 0.998 5.7453
+hold32-nested wall Never Always 3.4918 7.9827 8.5101 3.4918 2.4372
+alpha-alt query Never Never 1.647 1.231 1.2289 1.231 0.9983
+alpha-alt wall Never Never 6.0147 5.6109 5.242 5.6109 0.9342
+alpha-deptnested query Never Never 1.7904 1.5361 1.6928 1.5361 1.102
+alpha-deptnested wall Never Never 9.731 9.6014 10.116 9.6014 1.0536
+alpha-deptcycle query Never Never 0.2644 0.2516 0.2625 0.2516 1.0434
+alpha-deptcycle wall Never Never 3.2365 2.9904 3.0246 2.9904 1.0114
+otc-alt query Never Never 2.3013 1.8189 1.9407 1.8189 1.067
+otc-alt wall Never Never 7.9961 7.0976 7.5487 7.0976 1.0636
+otc-deptnested query Never Never 3.0173 2.7891 2.624 2.7891 0.9408
+otc-deptnested wall Never Never 14.842 14.703 14.494 14.703 0.9858
+otc-deptcycle query Never Always 0.3993 0.4234 0.4949 0.3993 1.2394
+otc-deptcycle wall Never Never 3.9503 3.8534 3.9235 3.8534 1.0182
+epinions-alt query Never Never 63.5915 48.5406 46.4376 48.5406 0.9567
+epinions-alt wall Never Never 170.0988 160.7345 162.1309 160.7345 1.0087
+epinions-deptnested query Never Never 132.9887 110.3481 112.9265 110.3481 1.0234
+epinions-deptnested wall Never Never 612.5005 521.5059 495.4572 521.5059 0.9501
+epinions-deptcycle query Never Always 13.6931 13.7564 14.4346 13.6931 1.0542
+epinions-deptcycle wall Never Always 54.9039 57.0161 57.7202 54.9039 1.0513
+hold0-nested query Never Never 0.7326 0.6583 0.6746 0.6583 1.0247
+hold0-nested wall Never Never 2.9417 2.8456 2.7176 2.8456 0.955
+hold3-nested query Never Always 0.7562 0.9468 0.9774 0.7562 1.2925
+hold3-nested wall Never Always 2.9533 3.0945 3.2215 2.9533 1.0908
+hold48-nested query Always Always 1.0543 5.2435 1.2722 1.0543 1.2067
+hold48-nested wall Always Always 3.7195 8.463 3.7622 3.7195 1.0115
+hold32-nested query Always Always 0.9465 5.4429 1.0983 0.9465 1.1603
+hold32-nested wall Always Always 3.3005 7.9415 3.2606 3.3005 0.9879
+Preflight bytes: 15087443 digests: ae1d1093c4f4ab0421074e6dcc2b7f9e3c08cd94c7b11a6e689335814eb79971
+Score 0.0 group 19863169 probe 24335 sampled 715 duplicate 0 partners 0 cutoff 0
+Never 25285.6032 6933.9819 0.0000 4011.9961
+Always 27202.3646 8092.5816 0.0000 4012.0352
+Gate 22226.2412 7075.5056 1.5095 4011.9961
+All nine process records verified.
+{"exclude": ["verify.*/*"], "narrative": ["REPORT.md"], "english": {"sentences": 17, "words": 256, "long_count": 4, "average": 15.0588, "long_pct": 23.5294, "length_in_range": true, "long_share_ok": true}, "zh_sentences": 2697, "zh_characters": 56394, "lexical": 0, "mechanical_checks_passed": true}
+132 files scanned
+README.md 0 English sentences None mean None % long 0 max short 60 Chinese segments
+REPORT.md 17 English sentences 15.0588 mean 23.5294 % long 1 max short 905 Chinese segments
+cut/METHOD.md 0 English sentences None mean None % long 0 max short 90 Chinese segments
+cut/TABLES.md 0 English sentences None mean None % long 0 max short 28 Chinese segments
+equiv/PROOF.md 0 English sentences None mean None % long 0 max short 301 Chinese segments
+equiv/REPORT.md 0 English sentences None mean None % long 0 max short 102 Chinese segments
+gate/COST.md 0 English sentences None mean None % long 0 max short 92 Chinese segments
+gate/PLAN_A.md 0 English sentences None mean None % long 0 max short 33 Chinese segments
+gate/REPORT.md 0 English sentences None mean None % long 0 max short 128 Chinese segments
+gate/early_protocol.md 0 English sentences None mean None % long 0 max short 13 Chinese segments
+gate/pokec_cost/REPORT.md 0 English sentences None mean None % long 0 max short 49 Chinese segments
+gate/probe_protocol.md 0 English sentences None mean None % long 0 max short 22 Chinese segments
+gs/REPORT.md 0 English sentences None mean None % long 0 max short 98 Chinese segments
+parallel/REPORT.md 0 English sentences None mean None % long 0 max short 117 Chinese segments
+parallel/results.md 0 English sentences None mean None % long 0 max short 23 Chinese segments
+provenance/REPORT.md 0 English sentences None mean None % long 0 max short 136 Chinese segments
+review/VERDICT.md 0 English sentences None mean None % long 0 max short 130 Chinese segments
+support/TABLES.md 0 English sentences None mean None % long 0 max short 46 Chinese segments
+support/THEORY.md 0 English sentences None mean None % long 0 max short 46 Chinese segments
+truss/MEASUREMENTS.md 0 English sentences None mean None % long 0 max short 53 Chinese segments
+truss/METHOD.md 0 English sentences None mean None % long 0 max short 62 Chinese segments
+truss/README.md 0 English sentences None mean None % long 0 max short 55 Chinese segments
+truss/REPORT.md 0 English sentences None mean None % long 0 max short 108 Chinese segments
+Recomputed tables agree with the recorded files.

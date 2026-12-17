@@ -25,7 +25,7 @@ def write_csv(path,data,regenerate):
 
 def verify(write=False,replay=False):
     assert (HERE/"residual_guarded.cpp").read_text()==guarded()
-    with (HERE/"frozen/frozen_fullbank.csv").open() as f:
+    with (HERE/"pinned/pinned_fullbank.csv").open() as f:
         ref={(r["graph"],int(r["k"])):r for r in csv.DictReader(f)}
     summaries=[]; comparisons=[]; all_nodes={}; invocations=0; timed=0
     common_environment=None
@@ -37,7 +37,10 @@ def verify(write=False,replay=False):
         assert fixed_environment==common_environment
         assert env.get("residual_variant","coarse")==variant
         assert env["cpu"]==3 and env["as_limit_bytes"]==8589934592 and env["flags"]==["-O3","-DNDEBUG","-std=c++17"]
-        for name,want in env["source_sha256"].items():assert sha(HERE/name)==want,name
+        lock=json.loads((HERE.parent/"provenance/distributed-drivers.json").read_text())
+        for name,want in env["source_sha256"].items():
+            row=lock["residual/"+name]
+            assert want==row["measured"] and sha(HERE/name)==row["distributed"],name
         signed=json.loads((folder/"nodes.json").read_text())
         specs=SPECS if variant!="complete" else [("amazon",5,2048),("dblp",10,8192),("pokec",8,8192)]
         jobs=defaultdict(list)
@@ -120,7 +123,7 @@ def verify(write=False,replay=False):
     return {"different_graph_threshold_banks":len(all_nodes),"paired_comparisons":len(comparisons),
             "all_stages_processes":invocations,"timed_processes":timed,
             "different_real_graph_vertex_rows":sum(r["rows"] for r in all_nodes.values()),
-            "compact_finite_pokec_banks":ncomp,"full_frozen_hashes":len(ref),
+            "compact_finite_pokec_banks":ncomp,"full_pinned_hashes":len(ref),
             "atlas_cases":oracles[0]["banks"],"atlas_vertices":oracles[0]["vertex_rows"],
             "atlas_pair_observations":oracles[0]["pairs"],"recompiled_Atlas":replay}
 

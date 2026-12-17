@@ -1,0 +1,127 @@
+claim	source	row_or_operation	raw	scale	printed	matched_body_pages
+Cold restricted bank	core-summary.csv	{'graph': 'grqc', 'bank': 2048, 'mode': 'B'} / wall_ms	7.238629	1	7.2	8
+Cold restricted bank	core-summary.csv	{'graph': 'grqc', 'bank': 2048, 'mode': 'GS'} / wall_ms	9501.055936	0.001	9.50	8
+Cold restricted bank	core-summary.csv	{'graph': 'grqc', 'bank': 4096, 'mode': 'GS'} / wall_ms	38339.485045	0.001	38.3	8
+Cold restricted bank	core-summary.csv	{'graph': 'astro', 'bank': 2048, 'mode': 'B'} / wall_ms	19.675501	1	19.7	8
+Cold restricted bank	core-summary.csv	{'graph': 'astro', 'bank': 2048, 'mode': 'GS'} / wall_ms	7745.038414	0.001	7.75	8
+Cold restricted bank	core-summary.csv	{'graph': 'astro', 'bank': 4096, 'mode': 'GS'} / wall_ms	33951.673885	0.001	34.0	8
+Cold restricted bank	core-summary.csv	{'graph': 'dblp', 'bank': 2048, 'mode': 'B'} / wall_ms	93.79194	1	93.8	8
+Cold restricted bank	core-summary.csv	{'graph': 'dblp', 'bank': 2048, 'mode': 'GS'} / wall_ms	20799.668048	0.001	20.80	8
+Cold restricted bank	core-summary.csv	{'graph': 'dblp', 'bank': 4096, 'mode': 'GS'} / wall_ms	90793.315601	0.001	90.8	8
+Cold restricted bank	core-summary.csv	{'graph': 'amazon', 'bank': 2048, 'mode': 'B'} / wall_ms	106.354652	1	106.4	8
+Cold restricted bank	core-summary.csv	{'graph': 'amazon', 'bank': 2048, 'mode': 'GS'} / wall_ms	5878.663358	0.001	5.88	8
+Cold restricted bank	core-summary.csv	{'graph': 'amazon', 'bank': 4096, 'mode': 'GS'} / wall_ms	23200.904365	0.001	23.2	8
+Restricted bank cardinality	core-summary.csv	{'graph': 'astro', 'bank': 24, 'mode': 'B'} / bank	24	1	24	8
+Restricted bank cardinality	core-summary.csv	{'graph': 'astro', 'bank': 2048, 'mode': 'B'} / bank	2048	1	2,048	8
+Restricted bank cardinality	core-summary.csv	{'graph': 'astro', 'bank': 4096, 'mode': 'B'} / bank	4096	1	4,096	8
+AstroPh small bank	core-summary.csv	{'graph': 'astro', 'bank': 24, 'mode': 'GS'} / wall_ms	15.966483	1	15.97	8
+AstroPh small bank	core-summary.csv	{'graph': 'astro', 'bank': 24, 'mode': 'B'} / wall_ms	16.192433	1	16.19	8
+Unordered eligible pairs	core-summary.csv	choose(bank=2048,2)	2096128	1	2,096,128	8
+AstroPh request trace	archive52.txt	Recorded requests (49 distinct unordered pairs)	52	1	52	8
+GS return/reset calibration	corepoints-callback.csv	decode / query_ns / p=0.5	184.5	0.001	0.184	8
+GS return/reset calibration	corepoints-callback.csv	decode / query_ns / p=0.99	589	0.001	0.589	8
+GS return/reset calibration	corepoints-callback.csv	decode / index_open_ns / p=0.5	3488192.0	0.000001	3.49	8
+GS return/reset calibration	corepoints-callback.csv	callback / init_ns / p=0.5	6902831.0	0.000001	6.90	8
+GS return/reset calibration	corepoints-callback.csv	callback / query_ns / p=0.5	1214.0	0.001	1.214	8
+GS return/reset calibration	corepoints-callback.csv	callback / query_ns / p=0.99	63788	0.001	63.788	8
+GS return/reset calibration	corepoints-callback.csv	callback / reset_ns / p=0.5	79.5	0.001	0.080	8
+GS return/reset calibration	corepoints-callback.csv	callback / inclusive / p=0.5	1289.0	0.001	1.289	8
+GS return/reset calibration	corepoints-callback.csv	scan-journal / query_ns / p=0.5	12965.5	0.001	12.965	8
+GS return/reset calibration	corepoints-callback.csv	scan-journal / inclusive / p=0.5	13069.5	0.001	13.069	8
+GS return/reset calibration	corepoints-original.csv	scan-original / inclusive / p=0.5	6345833.0	0.001	6,345.8	8
+Positive-program oracle	validation/results/raw/logic.json	systems	4128	1	4,128	11
+Nested wrong ledger rows	ablation-summary.csv	{'graph': 'alpha', 'view': 'nested', 'mode': 'NAIVE'} / wrong_rows	8	1	8	11
+Control wrong ledger rows	ablation-summary.csv	{'graph': 'alpha', 'view': 'alt', 'mode': 'NAIVE'} / wrong_rows	0	1	0	11
+Table 8 nested safe grouping	ablation-summary.csv	{'graph': 'alpha', 'view': 'nested', 'mode': 'SAFE'} / active_classes	1425	1	1,425	11
+Table 8 nested safe grouping	ablation-summary.csv	{'graph': 'alpha', 'view': 'nested', 'mode': 'SAFE'} / active_compression_pct	0.34965034965035446	1	0.35	11
+Nested wrong ledger rows	ablation-summary.csv	{'graph': 'otc', 'view': 'nested', 'mode': 'NAIVE'} / wrong_rows	14	1	14	11
+Control wrong ledger rows	ablation-summary.csv	{'graph': 'otc', 'view': 'alt', 'mode': 'NAIVE'} / wrong_rows	0	1	0	11
+Table 8 nested safe grouping	ablation-summary.csv	{'graph': 'otc', 'view': 'nested', 'mode': 'SAFE'} / active_classes	2190	1	2,190	11
+Table 8 nested safe grouping	ablation-summary.csv	{'graph': 'otc', 'view': 'nested', 'mode': 'SAFE'} / active_compression_pct	0.9049773755656076	1	0.90	11
+Nested wrong ledger rows	ablation-summary.csv	{'graph': 'epinions', 'view': 'nested', 'mode': 'NAIVE'} / wrong_rows	429	1	429	11
+Control wrong ledger rows	ablation-summary.csv	{'graph': 'epinions', 'view': 'alt', 'mode': 'NAIVE'} / wrong_rows	0	1	0	11
+Table 8 nested safe grouping	ablation-summary.csv	{'graph': 'epinions', 'view': 'nested', 'mode': 'SAFE'} / active_classes	44443	1	44,443	11
+Table 8 nested safe grouping	ablation-summary.csv	{'graph': 'epinions', 'view': 'nested', 'mode': 'SAFE'} / active_compression_pct	2.0432003526559384	1	2.04	11
+Nested wrong ledger rows	ablation-summary.csv	{'graph': 'pokec', 'view': 'nested', 'mode': 'NAIVE'} / wrong_rows	4172	1	4,172	11
+Control wrong ledger rows	ablation-summary.csv	{'graph': 'pokec', 'view': 'outcycle', 'mode': 'NAIVE'} / wrong_rows	0	1	0	11
+Table 8 nested safe grouping	ablation-summary.csv	{'graph': 'pokec', 'view': 'nested', 'mode': 'SAFE'} / active_classes	510665	1	510,665	11
+Table 8 nested safe grouping	ablation-summary.csv	{'graph': 'pokec', 'view': 'nested', 'mode': 'SAFE'} / active_compression_pct	0.0	1	0.00	11
+Signature storage (decimal MB)	ablation-summary.csv	{'graph': 'epinions', 'view': 'nested', 'mode': 'SAFE'} / scar_bytes	1069548	.000001	1.07	11
+Nested ablation process median	ablation-summary.csv	{'graph': 'epinions', 'view': 'nested', 'mode': 'SAFE'} / wall_ms	371.164475	1	371.2	11
+Nested ablation process median	ablation-summary.csv	{'graph': 'epinions', 'view': 'nested', 'mode': 'BIT'} / wall_ms	346.568734	1	346.6	11
+Nested ablation process median	ablation-summary.csv	{'graph': 'epinions', 'view': 'nested', 'mode': 'NONE'} / wall_ms	327.635602	1	327.6	11
+Signature storage (decimal MB)	ablation-summary.csv	{'graph': 'pokec', 'view': 'nested', 'mode': 'SAFE'} / scar_bytes	12275112	.000001	12.28	11
+Nested ablation process median	ablation-summary.csv	{'graph': 'pokec', 'view': 'nested', 'mode': 'SAFE'} / wall_ms	29811.224249	1	29,811	11
+Nested ablation process median	ablation-summary.csv	{'graph': 'pokec', 'view': 'nested', 'mode': 'BIT'} / wall_ms	28719.844781	1	28,720	11
+Nested ablation process median	ablation-summary.csv	{'graph': 'pokec', 'view': 'nested', 'mode': 'NONE'} / wall_ms	22117.421082	.001	22.12	11
+Distinct signature class pairs	signature-audit.jsonl	{'graph': 'epinions', 'view': 'nested'} / equal_loss_distinct_signature_class_pairs	510	1	510	11
+Distinct signature class pairs	signature-audit.jsonl	{'graph': 'epinions', 'view': 'nested'} / distinguished_class_pairs	285	1	285	11
+Distinct signature class pairs	signature-audit.jsonl	{'graph': 'pokec', 'view': 'nested'} / equal_loss_distinct_signature_class_pairs	3214	1	3,214	11
+Distinct signature class pairs	signature-audit.jsonl	{'graph': 'pokec', 'view': 'nested'} / distinguished_class_pairs	2844	1	2,844	11
+Native snapshot	pokec-graph.json	directed_arcs	30622564	1	30,622,564	11
+Native snapshot	pokec-graph.json	outdegree_cut	8	1	8	11
+Pokec fixed-point rows	stress-summary.csv	{'view': 'nested', 'bank': 'unit', 'mode': 'IMPLICIT'} / base_rows	2214247	1	2,214,247	11
+Pokec triple, source=residual	main-summary.csv	{'graph': 'pokec', 'view': 'nested', 'mode': 'IMPLICIT', 'source': 'residual'} / wall_ms	25751.636559	.001	25.75	11
+Pokec triple, source=residual	main-summary.csv	{'graph': 'pokec', 'view': 'nested', 'mode': 'IMPLICIT', 'source': 'residual'} / peak_mib	4011.99609375	0.0009765625	3.92	11
+Censored full-bank direct process	stress-summary.csv	nested/unit/ROLE CPU seconds	120	1	120	11
+Epinions full-bank density sweep	density-summary.csv	{'graph': 'epinions', 'bank': 840799, 'mode': 'ROLE'} / wall_ms	106518.76855	.001	106.52	11
+Epinions full-bank density sweep	density-summary.csv	{'graph': 'epinions', 'bank': 840799, 'mode': 'ROLE'} / query_ms	106434.663432	.001	106.43	11
+Epinions full-bank density sweep	density-summary.csv	{'graph': 'epinions', 'bank': 840799, 'mode': 'IMPLICIT'} / wall_ms	358.626171	1	358.63	11
+Epinions full-bank density sweep	density-summary.csv	{'graph': 'epinions', 'bank': 840799, 'mode': 'IMPLICIT'} / total	840799	1	840,799	11
+Epinions median reversal, lower endpoint (%)	phase-brackets.jsonl	epinions/ROLE/IMPLICIT/lower	3.406045915849091	1	3.406	11
+Epinions median reversal, upper endpoint (%)	phase-brackets.jsonl	epinions/ROLE/IMPLICIT/upper	3.4529061047884215	1	3.453	11
+Bitcoin OTC validation suffix, first tested point (%)	phase-envelope.jsonl	{'graph': 'otc', 'mode': 'IMPLICIT'} / competitor_from_pct	19.998876151944255	1	20	11
+Epinions validation suffix, first tested point (%)	phase-envelope.jsonl	{'graph': 'epinions', 'mode': 'IMPLICIT'} / competitor_from_pct	4.999887012234791	1	5	11
+Implicit/residual process median	innovation-summary.csv	{'view': 'nested', 'bank': 'unit', 'graph': 'epinions'}	0.9730514688604007721598233110	1	0.97	11
+Implicit/residual process median	innovation-summary.csv	{'view': 'nested', 'bank': 'unit', 'graph': 'pokec'}	1.011168938222437253694584156	1	1.01	11
+Zero-excess residual visits	guard-checks.jsonl	{'degree': 8192} / support_visits	67100672	1	67,100,672	11
+Two-hop source projection	path-summary.csv	{'graph': 'alpha', 'mode': 'SPLIT-IMPLICIT'} / wall_ms	7.960968	1	7.96	11
+Two-hop source projection	path-summary.csv	{'graph': 'alpha', 'mode': 'WIDTH'} / wall_ms	19.557193	1	19.56	11
+Two-hop source projection	path-summary.csv	{'graph': 'alpha', 'mode': 'PATH-ROW'} / wall_ms	28.485082	1	28.49	11
+Two-hop source projection	path-summary.csv	{'graph': 'otc', 'mode': 'SPLIT-IMPLICIT'} / wall_ms	12.559103	1	12.56	11
+Two-hop source projection	path-summary.csv	{'graph': 'otc', 'mode': 'WIDTH'} / wall_ms	44.857536	1	44.86	11
+Two-hop source projection	path-summary.csv	{'graph': 'otc', 'mode': 'PATH-ROW'} / wall_ms	58.115457	1	58.12	11
+Two-hop source projection	fan-summary.csv	{'graph': 'fan32768', 'mode': 'SPLIT-IMPLICIT'} / wall_ms	11.800897	1	11.80	11
+Two-hop source projection	fan-summary.csv	{'graph': 'fan32768', 'mode': 'WIDTH'} / wall_ms	13.28983	1	13.29	11
+Two-hop source projection	fan-summary.csv	{'graph': 'fan32768', 'mode': 'PATH-ROW'} / wall_ms	347.445661	1	347.45	11
+Synthetic family fan-out	fan-summary.csv	fan32768	32768	1	32,768	11
+Epinions index length in MiB	point-sim-checks.jsonl	epinions / index_bytes	5347687	0.00000095367431640625	5.10	11
+Factor index / fixed-format alternative	point-sim-checks.jsonl	epinions / resident_owned_capacity_bytes	8212227	.000001	8.21	12
+Factor index / fixed-format alternative	point-sim-checks.jsonl	epinions / explicit_fixed_layout_bytes	772669115444	.000000001	772.67	12
+Sixteen completed requests, full process	session-summary.csv	{'graph': 'epinions', 'mode': 'SAVE-IMPLICIT', 'request': 16} / wall16_ms	399.881504	1	399.9	12
+Sixteen completed requests, full process	session-summary.csv	{'graph': 'epinions', 'mode': 'IMPLICIT', 'request': 16} / wall16_ms	629.341473	1	629.3	12
+Sixteen completed requests, full process	session-summary.csv	{'graph': 'epinions', 'mode': 'ROLE', 'request': 16} / wall16_ms	122801.888872	.001	122.8	12
+Sustained prefix from compiled	session-after-compile-crossing.csv	epinions / IMPLICIT / stable_q	9	1	9 (spelled out)	12
+Sustained prefix from cold	session-break-even.csv	epinions / IMPLICIT / stable_q	1	1	1 (spelled out)	12
+Resident Epinions points	point-summary.csv	{'protocol': 'sim', 'graph': 'epinions', 'stratum': 'all', 'mode': 'INDEX'} / query_p50_us	0.4405	1	0.441	12
+Resident Epinions points	point-summary.csv	{'protocol': 'sim', 'graph': 'epinions', 'stratum': 'all', 'mode': 'INDEX'} / query_p99_us	2.604	1	2.604	12
+Resident Epinions points	point-summary.csv	{'protocol': 'sim', 'graph': 'epinions', 'stratum': 'all', 'mode': 'ROLE'} / query_p50_us	0.584	1	0.584	12
+Resident Epinions points	point-summary.csv	{'protocol': 'sim', 'graph': 'epinions', 'stratum': 'all', 'mode': 'ROLE'} / query_p99_us	23.966	1	23.966	12
+Raw-graph sorted point answers	raw-point-checks.jsonl	sum distinct recorded pairs	515	1	515	12
+Independent full weighted answers	independent-session-checks.jsonl	one oracle file per graph/request	32	1	32	12
+Three original arc IDs	fig-a-trace.csv	arc 4369	4369	1	4369	10
+Three original arc IDs	fig-a-trace.csv	arc 4370	4370	1	4370	10
+Three original arc IDs	fig-a-trace.csv	arc 4368	4368	1	4368	10
+Paired full passes, seconds	pairs.csv	Linux primary / implicit_full_s / min	1.75709	1	1.757	6
+Paired full passes, seconds	pairs.csv	Linux primary / implicit_full_s / max	1.97606	1	1.976	6
+Paired medians at k=8	pairs.csv	Linux primary / implicit_full_s / median	1.88768	1	1.888	6
+Paired full passes, seconds	pairs.csv	Linux primary / shell_full_s / min	2.17598	1	2.176	6
+Paired full passes, seconds	pairs.csv	Linux primary / shell_full_s / max	2.54704	1	2.547	6
+Paired medians at k=8	pairs.csv	Linux primary / shell_full_s / median	2.25851	1	2.259	6
+Paired full passes, seconds	pairs.csv	Windows native / implicit_full_s / min	1.53143	1	1.531	6
+Paired full passes, seconds	pairs.csv	Windows native / implicit_full_s / max	1.73403	1	1.734	6
+Paired medians at k=8	pairs.csv	Windows native / implicit_full_s / median	1.69701	1	1.697	6
+Paired full passes, seconds	pairs.csv	Windows native / shell_full_s / min	1.89203	1	1.892	6
+Paired full passes, seconds	pairs.csv	Windows native / shell_full_s / max	2.58575	1	2.586	6
+Paired medians at k=8	pairs.csv	Windows native / shell_full_s / median	1.99403	1	1.994	6
+Full arc count	scripts/sources.json	alpha / SHA-256 of m little-endian uint32 ones	24186	1	24,186	11
+Full arc count	scripts/sources.json	otc / SHA-256 of m little-endian uint32 ones	35592	1	35,592	11
+Directed exhaustive oracle	innovation-oracle.json	graphs	4835	1	4,835	11
+Directed exhaustive oracle	innovation-oracle.json	view_cases	24175	1	24,175	11
+Directed exhaustive oracle	innovation-oracle.json	eligible_pairs	362240	1	362,240	11
+Directed exhaustive oracle	innovation-oracle.json	row_kind_checks_per_route	2849240	1	2,849,240	11
+Phase median	density-summary.csv	compile_ms	205.014794	1	205.0	11
+Phase median	density-summary.csv	query_ms	78.449414	1	78.4	11
+Sum of separately displayed phase medians	density-summary.csv	205.0 + 78.4, not the median of paired sums	283.4	1	283.4	Derived
+8-core eligible pairs	history/CorePair_PVLDB_Artifact.zip!CorePair_PVLDB_Artifact/scale/raw/capacity_claims.csv	choose(116065583,2)	6735609720532153	1E-15	6.74	1
+Abstract and opening rounded values	history/CorePair_PVLDB_Artifact.zip!CorePair_PVLDB_Artifact/scale/raw/capacity_claims.csv	reported precision	12.547	1	12.55	1

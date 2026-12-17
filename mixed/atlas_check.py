@@ -1,4 +1,4 @@
-"""Replay the frozen Atlas selection, construct truth by vertex-subset enumeration."""
+"""Replay the pinned Atlas selection, construct truth by vertex-subset enumeration."""
 import argparse
 import csv
 import filecmp

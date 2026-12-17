@@ -1,0 +1,27 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "visible_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "memtotal_kib": 10206444,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "python": "3.12.16",
+  "kernel": "6.18.64",
+  "pinned_rev": "eef457d25917660d54b08fa10d413c0054cac1d6",
+  "pinned_pdf_sha256": "43aac87da79b7f703c3d7e2a60c002b23d30161e0d36a87c56a35fea323c742e",
+  "directed_inputs": "scripts/sources.json",
+  "timing": "one process, one pinned logical CPU; concurrent experiments on other CPUs; warm OS page cache; normal frequency scaling; close and reopen for persistent factor reader, no fsync",
+  "reference_machine": "Main k-core tables AMD EPYC 9V74, excluded from these timings",
+  "date": "2026-12-10",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "stdlib_linux_units": "wait4.ru_maxrss in KiB; process wall in ns; CPU seconds user+system"
+}

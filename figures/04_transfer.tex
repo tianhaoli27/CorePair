@@ -1,0 +1,17 @@
+\begin{minipage}[t]{.34\textwidth}
+\small\raggedright\textbf{(d) Transfer of silent stars}\\
+AstroPh 50-core, full bank. Each triplet shares a driver and input. Time includes process exit.
+\end{minipage}\hfill
+\begin{minipage}[t]{.63\textwidth}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{L (raw)} & \multicolumn{2}{c}{G or S} & \multicolumn{2}{c}{P (specialized)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Rule & Keys & ms & Keys & ms & Keys & ms\\
+\midrule
+G, active only & 56,100 & 283.65 & 56,100 & 260.23 & 44 & 17.48\\
+S, with stars & 56,100 & 322.97 & \textbf{44} & \textbf{27.30} & 44 & 15.60\\
+\bottomrule
+\end{tabular*}
+\end{minipage}

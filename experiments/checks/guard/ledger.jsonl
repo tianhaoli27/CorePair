@@ -1,0 +1,1 @@
+{"method": "session", "label": "ledger", "cwd": "exp_upgrade", "epoch": 1797162801.6543312, "total_kib": 10206444, "start_free_kib": 7459192, "as_limit_kib": 5385135, "affinity": [8], "sample_interval_ms": 100, "end": 1797162818.9166276, "samples": 170, "max_sampled_tree_kib": 122788, "min_available_kib": 7261496, "max_child_rss_kib": 129072, "stop": "", "exit": 0}

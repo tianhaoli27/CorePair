@@ -1,0 +1,5 @@
+2406a194445b09dced3c9404416199da4adb7e79c1a907ab52f758358e74466a  cpomp
+6430641a83fe6f7575207cd66cd6d9aa5c60f6cbbaf104f8fb1d96af161c381b  cpomp.cpp
+94fb8dec5550f2b72e681aedf39d800f5a89528fbe57785d31eeb4d2bdb9cb1c  ../base/residual/pinned/paircore_implicit.cpp
+273083b70b040b9b929f66f8815602990a900a4717946bdd18fdb0ed27df9157  ../base/residual/pinned/corepair_common.hpp
+22b1aab0a3d8052d09c531fccae0b5207c12a78c0363f4a350521e9478a3ec6b  ../base/validation/counterexamples/atlas.txt

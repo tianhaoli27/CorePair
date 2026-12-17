@@ -4,9 +4,9 @@ set -eu
 root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 mkdir -p "${1:-"$root/.work/quick"}"
 work=$(CDPATH= cd -- "${1:-"$root/.work/quick"}" && pwd)
-archived="$root/bin"
+recorded="$root/bin"
 case "$work" in
-    "$archived"|"$archived/"*) echo 'Choose a work directory outside the archived bin/.' >&2; exit 2 ;;
+    "$recorded"|"$recorded/"*) echo 'Choose a work directory outside the recorded bin/.' >&2; exit 2 ;;
 esac
 cd "$root"
 cmp SHA256SUMS MANIFEST.sha256

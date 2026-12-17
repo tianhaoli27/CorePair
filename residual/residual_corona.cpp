@@ -1,6 +1,6 @@
 // Conditional corona aggregation on the exact post-singleton residual core.
 // Optional "complete" mode bypasses the shared-boundary reuse of unchanged outcomes.
-#include "frozen/corepair_common.hpp"
+#include "pinned/corepair_common.hpp"
 #include <limits>
 #include <sstream>
 

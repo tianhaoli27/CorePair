@@ -23,10 +23,10 @@ COMPARE=('core_e','core_v','bank','total_pairs','base','extra','total','synergy_
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    for x in ['work','raw','frozen','large-graphs','lock']:ap.add_argument('--'+x,type=Path,required=True)
+    for x in ['work','raw','pinned','large-graphs','lock']:ap.add_argument('--'+x,type=Path,required=True)
     ap.add_argument('--cpu',type=int,default=4)
     a=ap.parse_args();a.work.mkdir(exist_ok=True,parents=True);dest=a.raw/'max_shell';dest.mkdir(exist_ok=True)
-    with zipfile.ZipFile(a.frozen) as z:
+    with zipfile.ZipFile(a.pinned) as z:
         member=next(n for n in z.namelist() if n.endswith('/code/shell_control/paircore_deep_shell.cpp'))
         (a.work/'max_shell.cpp').write_bytes(z.read(member))
     subprocess.run(['g++','-O3','-DNDEBUG','-std=c++17',a.work/'max_shell.cpp','-o',a.work/'max_shell'],check=True)
@@ -41,7 +41,7 @@ def main():
                     stem=f'{name}_k{k}_{mode}_{rep}';marker=dest/(stem+'.json')
                     if marker.exists():p=json.loads(marker.read_text())
                     else:
-                        exe=a.work/('frozen' if mode=='implicit' else 'max_shell')
+                        exe=a.work/('pinned' if mode=='implicit' else 'max_shell')
                         p=measure([exe,a.large_graphs/name/'graph.u32',str(k),'0','2026','indexstar','1'],
                                   dest/(stem+'.csv'),dest/(stem+'.stderr'),a.cpu,100,cap_ceiling=CAPS[name])
                         p.update(graph=name,k=k,layout=mode,round=rep,stdout=stem+'.csv')
@@ -72,7 +72,7 @@ def main():
         store(marker,p)
     store(dest/'protocol.json',{'cpu':a.cpu,'flags':['-O3','-DNDEBUG','-std=c++17'],
           'shell_cpp_sha256':digest(a.work/'max_shell.cpp'),'paired_rounds':3,
-          'frozen_control_zipped_member':member,'caps_bytes':CAPS,
+          'pinned_control_zipped_member':member,'caps_bytes':CAPS,
           'layouts_pair_order':'I,S; S,I; I,S','completed':sum(r['exit_code']==0 for r in results)})
 
 if __name__=='__main__':main()

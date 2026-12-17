@@ -2,7 +2,7 @@
 """Extract and verify graph-wide and hidden losses prevented by 98 public pin replays.
 
 Verify the bundled projections without a solver. Use rebuild for an end-to-end
-extraction from the frozen table ZIP and the primary pin-replay receipts.
+extraction from the pinned table ZIP and the primary pin-replay receipts.
 """
 import argparse
 import csv
@@ -19,7 +19,7 @@ from zipfile import ZipFile
 CASES = (('amazon',5),('astro',10),('dblp',10),('youtube',8),('wiki',10),('pokec',8),('pokec',24))
 POLICIES = ('a','degree_high','degree_low','screen','b','hidden_b','hidden_prop')
 BUDGETS = (1,5)
-FROZEN = '086c6803c5ff04013093b82a87b6ade362c1815eee74b535c67e4db2c458686d'
+PINNED = '9e4143fb0d1b02309be9aadf29ffa451f0116ada53b8ea1dbb635764b21aa23e'
 DO = ('vertices','immune_vertices','total_loss','hidden_loss','extra_loss')
 COUNTERS = ('k','vertices','edges','core_v','core_e','bank','total_pairs','base','extra','total','single_loss','a0_bpos_mass','answer_fingerprint')
 
@@ -70,9 +70,9 @@ def pin_hash(vertices):
     return h.hexdigest()
 
 
-def scoped_tables(frozen,sources):
-    with frozen.open('rb') as f: expect(hashlib.file_digest(f,'sha256').hexdigest()==FROZEN,'Frozen release digest mismatch')
-    with ZipFile(frozen) as root, ZipFile(io.BytesIO(get(root,'/baseline/CorePair_Pokec_Tier2_Data.zip'))) as tier:
+def scoped_tables(pinned,sources):
+    with pinned.open('rb') as f: expect(hashlib.file_digest(f,'sha256').hexdigest()==PINNED,'Pinned release digest mismatch')
+    with ZipFile(pinned) as root, ZipFile(io.BytesIO(get(root,'/baseline/CorePair_Pokec_Tier2_Data.zip'))) as tier:
         with ZipFile(io.BytesIO(get(tier,'/baseline/CorePair_SecondOrder_Resilience_Data.zip'))) as old:
             for g,k in CASES:
                 s=sources[g,k]; m=s['node_table']
@@ -89,7 +89,7 @@ def add(buckets,d,a,b,N):
     r=buckets.setdefault(d,[0]*len(DO)); r[0]+=1; r[1]+=int(a==0); r[2]+=N; r[3]+=b if a==0 else 0; r[4]+=b
 
 
-def extract(frozen, prior, out):
+def extract(pinned, prior, out):
     out.mkdir(parents=True,exist_ok=True)
     util=prior/'utility'/'results'; anchors=prior/'anchors'/'results'
     sources={(r['graph'],int(r['k'])):r for r in read_csv(util/'sources.csv')}
@@ -102,7 +102,7 @@ def extract(frozen, prior, out):
                 for t in BUDGETS:
                     if rank<=(n*t+99)//100: pins[key][t,p].add(v)
     deg_rows=[]; selected_rows=[]; counter_rows=[]; hidden_rows=[]; case_rows=[]
-    for (g,k),raw in scoped_tables(frozen,sources):
+    for (g,k),raw in scoped_tables(pinned,sources):
         s=sources[g,k]; sub=anchors/f'{g}_k{k}'; case=json.loads((sub/'case.json').read_text()); full={}; all_buckets={}
         for r in csv.DictReader(io.StringIO(raw.decode('ascii'))):
             v,d,a,b,N=map(int,(r[x] for x in ('vertex','d_core','a_single','b_union_correction','all_pair_losses')))
@@ -111,8 +111,8 @@ def extract(frozen, prior, out):
             add(all_buckets,d,a,b,N)
             full[v]=(d,a,b,N)
         tag={'graph':g,'k':k}; case_rows.append({**tag,'core_n':case['core_n'],'full_bank_m':m,'pair_bank_size':C,
-              'node_csv_sha256':case['frozen_ledger_sha256'],'canonical_graph_sha256':case['graph_sha256'],
-              'frozen_table_member':s['node_table'],'frozen_data_zip_sha256':FROZEN})
+              'node_csv_sha256':case['pinned_ledger_sha256'],'canonical_graph_sha256':case['graph_sha256'],
+              'pinned_table_member':s['node_table'],'pinned_data_zip_sha256':PINNED})
         deg_rows.extend(dump_buckets(tag,all_buckets))
         for t,p in ((0,'control'),*((pct,method) for pct in BUDGETS for method in POLICIES)):
             stem='control' if t==0 else f'{p}_{t}pc'; path=sub/('control.csv' if t==0 else stem+'.stdout.csv')
@@ -139,7 +139,7 @@ def extract(frozen, prior, out):
                 'hidden_delta_vertices':count,'saved_hidden_on_pins':in_pins,'saved_hidden_on_others':others,
                 'post_full_table_sha256':info['post_full_table_sha256']})
     for name,rows in (('cases.csv',case_rows),('solver_counters.csv',counter_rows),('hidden_deltas.csv',hidden_rows),
-                      ('frozen_degree_totals.csv',deg_rows),('selected_degree_totals.csv.gz',selected_rows)):
+                      ('pinned_degree_totals.csv',deg_rows),('selected_degree_totals.csv.gz',selected_rows)):
         write_csv(out/name,rows)
 
 
@@ -171,7 +171,7 @@ def grouped(rows,policies):
 
 def compute(raw):
     cases=grouped(read_csv(raw/'cases.csv'),False); counters=grouped(read_csv(raw/'solver_counters.csv'),True)
-    deltas=grouped(read_csv(raw/'hidden_deltas.csv'),True); all_degrees=grouped(read_csv(raw/'frozen_degree_totals.csv'),False)
+    deltas=grouped(read_csv(raw/'hidden_deltas.csv'),True); all_degrees=grouped(read_csv(raw/'pinned_degree_totals.csv'),False)
     chosen_degrees=grouped(read_csv(raw/'selected_degree_totals.csv.gz'),True); outcomes=[]
     for g,k in CASES:
         case,=cases[g,k]; ctrl,=counters[g,k,0,'control']; m=int(case['full_bank_m']); n=int(case['core_n']); C=math.comb(m,2)
@@ -216,10 +216,10 @@ def compute(raw):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__); sp=p.add_subparsers(dest='action',required=True)
-    build=sp.add_parser('rebuild'); build.add_argument('--frozen',required=True,type=Path);build.add_argument('--prior-artifact',required=True,type=Path)
+    build=sp.add_parser('rebuild'); build.add_argument('--pinned',required=True,type=Path);build.add_argument('--prior-artifact',required=True,type=Path)
     for cli in (build,sp.add_parser('verify')): cli.add_argument('--output',type=Path,default=Path(__file__).parent/'results')
     args=p.parse_args(); raw=args.output/'raw'; final=args.output/'policy_outcomes.csv'
-    if args.action=='rebuild': extract(args.frozen,args.prior_artifact,raw)
+    if args.action=='rebuild': extract(args.pinned,args.prior_artifact,raw)
     outcomes=compute(raw); content=table_bytes(outcomes)
     if args.action=='rebuild': final.write_bytes(content)
     else: expect(final.read_bytes()==content,'Stored policy_outcomes.csv disagrees with source projections')

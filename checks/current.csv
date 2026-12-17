@@ -1,0 +1,240 @@
+display,workload,measure,value,source
+F4d,AstroPh 50 bounded L,keys,56100,experiments/cut/summary.csv
+F4d,AstroPh 50 bounded L,wall_ms,283.651882,experiments/cut/summary.csv
+F4d,AstroPh 50 bounded G,keys,56100,experiments/cut/summary.csv
+F4d,AstroPh 50 bounded G,wall_ms,260.22737,experiments/cut/summary.csv
+F4d,AstroPh 50 bounded P,keys,44,experiments/cut/summary.csv
+F4d,AstroPh 50 bounded P,wall_ms,17.477893,experiments/cut/summary.csv
+F4d,AstroPh 50 symbolic L,keys,56100,experiments/cut/summary.csv
+F4d,AstroPh 50 symbolic L,wall_ms,322.967806,experiments/cut/summary.csv
+F4d,AstroPh 50 symbolic S,keys,44,experiments/cut/summary.csv
+F4d,AstroPh 50 symbolic S,wall_ms,27.296255,experiments/cut/summary.csv
+F4d,AstroPh 50 symbolic P,keys,44,experiments/cut/summary.csv
+F4d,AstroPh 50 symbolic P,wall_ms,15.597492,experiments/cut/summary.csv
+4.3,Amazon truss P,keys,66,experiments/cut/summary.csv
+4.3,Amazon truss P,work_ms,26.811804,experiments/cut/summary.csv
+4.3,Amazon truss P,wall_ms,980.883777,experiments/cut/summary.csv
+4.3,Amazon truss G,keys,66,experiments/cut/summary.csv
+4.3,Amazon truss G,work_ms,182.830132,experiments/cut/summary.csv
+4.3,Amazon truss G,wall_ms,839.78412,experiments/cut/summary.csv
+T8,GrQc 4 full,input_edges,14484,experiments/truss/inventory.csv
+T8,GrQc 4 full,bank,9756,experiments/truss/inventory.csv
+T8,GrQc 4 full,triangles,46894,experiments/truss/inventory.csv
+T8,GrQc 4 full,length_false_positives,5102,experiments/truss/inventory.csv
+T8,GrQc 4 full,true_with_overlap,0,experiments/truss/inventory.csv
+T8,GrQc 4 full,wall_ms,28.024682,experiments/truss/costs.csv
+T8,GrQc 4 full,rss_MiB,20.765625,experiments/truss/costs.csv
+T8,GrQc 4 9756,pairs,47584890,experiments/truss/costs.csv
+T8,GrQc 4 9756,Q,8830,experiments/truss/costs.csv
+T8,GrQc 4 9756,K,7302,experiments/truss/costs.csv
+T8,GrQc 4 9756,second,47577262,experiments/truss/costs.csv
+T8,GrQc 4 9756,pair_ms,9719.1394905,experiments/truss/costs.csv
+T8,GrQc 4 9756,tight_ms,6364.1484615,experiments/truss/costs.csv
+T8,GrQc 4 9756,join_ms,28.024682,experiments/truss/costs.csv
+T8,GrQc 4 9756,gain,227.09083591028795,experiments/truss/costs.csv
+T8,GrQc 4 2048,pairs,2096128,experiments/truss/costs.csv
+T8,GrQc 4 2048,Q,416,experiments/truss/costs.csv
+T8,GrQc 4 2048,K,385,experiments/truss/costs.csv
+T8,GrQc 4 2048,second,2095778,experiments/truss/costs.csv
+T8,GrQc 4 2048,pair_ms,380.35818800000004,experiments/truss/costs.csv
+T8,GrQc 4 2048,tight_ms,329.013256,experiments/truss/costs.csv
+T8,GrQc 4 2048,join_ms,14.361061,experiments/truss/costs.csv
+T8,GrQc 4 2048,gain,22.910093899051052,experiments/truss/costs.csv
+T8,AstroPh 7 full,input_edges,198050,experiments/truss/inventory.csv
+T8,AstroPh 7 full,bank,155283,experiments/truss/inventory.csv
+T8,AstroPh 7 full,triangles,1296832,experiments/truss/inventory.csv
+T8,AstroPh 7 full,length_false_positives,177019,experiments/truss/inventory.csv
+T8,AstroPh 7 full,true_with_overlap,7785,experiments/truss/inventory.csv
+T8,AstroPh 7 full,wall_ms,961.88832,experiments/truss/costs.csv
+T8,AstroPh 7 full,rss_MiB,245.78515625,experiments/truss/costs.csv
+T8,AstroPh 7 2048,pairs,2096128,experiments/truss/costs.csv
+T8,AstroPh 7 2048,Q,35,experiments/truss/costs.csv
+T8,AstroPh 7 2048,K,34,experiments/truss/costs.csv
+T8,AstroPh 7 2048,second,2096096,experiments/truss/costs.csv
+T8,AstroPh 7 2048,pair_ms,2176.064336,experiments/truss/costs.csv
+T8,AstroPh 7 2048,tight_ms,2103.1164865,experiments/truss/costs.csv
+T8,AstroPh 7 2048,join_ms,208.868331,experiments/truss/costs.csv
+T8,AstroPh 7 2048,gain,10.069101794565496,experiments/truss/costs.csv
+T8,Amazon 5 full,input_edges,925872,experiments/truss/inventory.csv
+T8,Amazon 5 full,bank,214596,experiments/truss/inventory.csv
+T8,Amazon 5 full,triangles,292189,experiments/truss/inventory.csv
+T8,Amazon 5 full,length_false_positives,683601,experiments/truss/inventory.csv
+T8,Amazon 5 full,true_with_overlap,43251,experiments/truss/inventory.csv
+T8,Amazon 5 full,wall_ms,1425.0080905,experiments/truss/costs.csv
+T8,Amazon 5 full,rss_MiB,155.369140625,experiments/truss/costs.csv
+T8,Amazon 5 2048,pairs,2096128,experiments/truss/costs.csv
+T8,Amazon 5 2048,Q,67,experiments/truss/costs.csv
+T8,Amazon 5 2048,K,66,experiments/truss/costs.csv
+T8,Amazon 5 2048,second,2096043,experiments/truss/costs.csv
+T8,Amazon 5 2048,pair_ms,2549.725376,experiments/truss/costs.csv
+T8,Amazon 5 2048,tight_ms,2768.779101,experiments/truss/costs.csv
+T8,Amazon 5 2048,join_ms,705.0723045,experiments/truss/costs.csv
+T8,Amazon 5 2048,gain,3.61626085683245,experiments/truss/costs.csv
+T8,DBLP 5 full,input_edges,1049866,experiments/truss/inventory.csv
+T8,DBLP 5 full,bank,582683,experiments/truss/inventory.csv
+T8,DBLP 5 full,triangles,1962668,experiments/truss/inventory.csv
+T8,DBLP 5 full,length_false_positives,626692,experiments/truss/inventory.csv
+T8,DBLP 5 full,true_with_overlap,17508,experiments/truss/inventory.csv
+T8,DBLP 5 full,wall_ms,2531.3563925,experiments/truss/costs.csv
+T8,DBLP 5 full,rss_MiB,447.1796875,experiments/truss/costs.csv
+T8,DBLP 5 2048,pairs,2096128,experiments/truss/costs.csv
+T8,DBLP 5 2048,Q,7,experiments/truss/costs.csv
+T8,DBLP 5 2048,K,7,experiments/truss/costs.csv
+T8,DBLP 5 2048,second,2096118,experiments/truss/costs.csv
+T8,DBLP 5 2048,pair_ms,2416.1779755,experiments/truss/costs.csv
+T8,DBLP 5 2048,tight_ms,2450.52076,experiments/truss/costs.csv
+T8,DBLP 5 2048,join_ms,757.973994,experiments/truss/costs.csv
+T8,DBLP 5 2048,gain,3.187679253676347,experiments/truss/costs.csv
+T5b,Amazon 5,live,161723,directory/results/capacity.csv
+T5b,Amazon 5,bank,208384,directory/results/capacity.csv
+T5b,Amazon 5,effective_pct,77.60816569410319,directory/results/capacity.csv
+T5b,Amazon 5,standard_MiB,5.116422653198242,directory/results/capacity.csv
+T5b,Amazon 5,direct_MiB,4.590354919433594,directory/results/capacity.csv
+T5b,Amazon 5,ratio,1.1146028450953767,directory/results/capacity.csv
+T5b,Amazon 5,saving_pct,10.281944425287204,directory/results/capacity.csv
+T5b,Amazon 5 standard,open_ms,4.9288170000000004,directory/results/summary.csv
+T5b,Amazon 5 standard,service_mib,21.734375,directory/results/summary.csv
+T5b,Amazon 5 standard,build_ms,196.805338,directory/results/summary.csv
+T5b,Amazon 5 standard,wall1,240.900325,directory/results/summary.csv
+T5b,Amazon 5 standard,wall2,282.0640275,directory/results/summary.csv
+T5b,Amazon 5 standard,wall3,317.899641,directory/results/summary.csv
+T5b,Amazon 5 standard,wall4,354.893481,directory/results/summary.csv
+T5b,Amazon 5 direct,open_ms,3.2678315,directory/results/summary.csv
+T5b,Amazon 5 direct,service_mib,20.64453125,directory/results/summary.csv
+T5b,Amazon 5 direct,build_ms,233.0006495,directory/results/summary.csv
+T5b,Amazon 5 direct,wall1,275.901802,directory/results/summary.csv
+T5b,Amazon 5 direct,wall2,354.912673,directory/results/summary.csv
+T5b,Amazon 5 direct,wall3,399.9047,directory/results/summary.csv
+T5b,Amazon 5 direct,wall4,436.4174865,directory/results/summary.csv
+7.1,Amazon 5,wall1_reduction_pct,-14.52944366098301,directory/results/summary.csv
+7.1,Amazon 5,wall4_reduction_pct,-22.971401241376977,directory/results/summary.csv
+7.1,Amazon 5,open_ms_reduction_pct,33.699475959444236,directory/results/summary.csv
+7.1,Amazon 5,service_mib_reduction_pct,5.014378145219267,directory/results/summary.csv
+T5b,DBLP 10,live,32369,directory/results/capacity.csv
+T5b,DBLP 10,bank,180276,directory/results/capacity.csv
+T5b,DBLP 10,effective_pct,17.955246399964498,directory/results/capacity.csv
+T5b,DBLP 10,standard_MiB,2.5175209045410156,directory/results/capacity.csv
+T5b,DBLP 10,direct_MiB,0.85235595703125,directory/results/capacity.csv
+T5b,DBLP 10,ratio,2.9536027568922307,directory/results/capacity.csv
+T5b,DBLP 10,saving_pct,66.14304351976581,directory/results/capacity.csv
+T5b,DBLP 10 standard,open_ms,3.466482,directory/results/summary.csv
+T5b,DBLP 10 standard,service_mib,13.4765625,directory/results/summary.csv
+T5b,DBLP 10 standard,build_ms,88.60117650000001,directory/results/summary.csv
+T5b,DBLP 10 standard,wall1,109.277536,directory/results/summary.csv
+T5b,DBLP 10 standard,wall2,126.7774215,directory/results/summary.csv
+T5b,DBLP 10 standard,wall3,142.855844,directory/results/summary.csv
+T5b,DBLP 10 standard,wall4,159.2623685,directory/results/summary.csv
+T5b,DBLP 10 direct,open_ms,0.543436,directory/results/summary.csv
+T5b,DBLP 10 direct,service_mib,13.4765625,directory/results/summary.csv
+T5b,DBLP 10 direct,build_ms,85.0106845,directory/results/summary.csv
+T5b,DBLP 10 direct,wall1,100.6720645,directory/results/summary.csv
+T5b,DBLP 10 direct,wall2,114.868368,directory/results/summary.csv
+T5b,DBLP 10 direct,wall3,134.9596585,directory/results/summary.csv
+T5b,DBLP 10 direct,wall4,149.477626,directory/results/summary.csv
+7.1,DBLP 10,wall1_reduction_pct,7.874876955497967,directory/results/summary.csv
+7.1,DBLP 10,wall4_reduction_pct,6.1437881353623265,directory/results/summary.csv
+7.1,DBLP 10,open_ms_reduction_pct,84.32312644346631,directory/results/summary.csv
+7.1,DBLP 10,service_mib_reduction_pct,0.0,directory/results/summary.csv
+T5b,Pokec 8,live,675625,directory/results/capacity.csv
+T5b,Pokec 8,bank,20181409,directory/results/capacity.csv
+T5b,Pokec 8,effective_pct,3.3477593165075836,directory/results/capacity.csv
+T5b,Pokec 8,standard_MiB,242.26944828033447,directory/results/capacity.csv
+T5b,Pokec 8,direct_MiB,22.537826538085938,directory/results/capacity.csv
+T5b,Pokec 8,ratio,10.749459264447317,directory/results/capacity.csv
+T5b,Pokec 8,saving_pct,90.6972064789585,directory/results/capacity.csv
+T5b,Pokec 8 standard,open_ms,198.893226,directory/results/summary.csv
+T5b,Pokec 8 standard,service_mib,504.591796875,directory/results/summary.csv
+T5b,Pokec 8 standard,build_ms,4835.343372,directory/results/summary.csv
+T5b,Pokec 8 standard,wall1,5771.421948,directory/results/summary.csv
+T5b,Pokec 8 standard,wall2,6702.3463285,directory/results/summary.csv
+T5b,Pokec 8 standard,wall3,8003.80368,directory/results/summary.csv
+T5b,Pokec 8 standard,wall4,9135.66554,directory/results/summary.csv
+T5b,Pokec 8 direct,open_ms,20.854093,directory/results/summary.csv
+T5b,Pokec 8 direct,service_mib,287.046875,directory/results/summary.csv
+T5b,Pokec 8 direct,build_ms,3826.344248,directory/results/summary.csv
+T5b,Pokec 8 direct,wall1,4564.3496055,directory/results/summary.csv
+T5b,Pokec 8 direct,wall2,5122.3385425,directory/results/summary.csv
+T5b,Pokec 8 direct,wall3,5719.1857039999995,directory/results/summary.csv
+T5b,Pokec 8 direct,wall4,6399.160723999999,directory/results/summary.csv
+7.1,Pokec 8,wall1_reduction_pct,20.914643797934296,directory/results/summary.csv
+7.1,Pokec 8,wall4_reduction_pct,29.95408275421607,directory/results/summary.csv
+7.1,Pokec 8,open_ms_reduction_pct,89.51493048838174,directory/results/summary.csv
+7.1,Pokec 8,service_mib_reduction_pct,43.11305162356639,directory/results/summary.csv
+T5b,Pokec 24,live,615062,directory/results/capacity.csv
+T5b,Pokec 24,bank,11722411,directory/results/capacity.csv
+T5b,Pokec 24,effective_pct,5.246889910275284,directory/results/capacity.csv
+T5b,Pokec 24,standard_MiB,142.35630416870117,directory/results/capacity.csv
+T5b,Pokec 24,direct_MiB,17.315109252929688,directory/results/capacity.csv
+T5b,Pokec 24,ratio,8.221507706895625,directory/results/capacity.csv
+T5b,Pokec 24,saving_pct,87.83678084785751,directory/results/capacity.csv
+T5b,Pokec 24 standard,open_ms,118.9046805,directory/results/summary.csv
+T5b,Pokec 24 standard,service_mib,264.265625,directory/results/summary.csv
+T5b,Pokec 24 standard,build_ms,3144.6414545,directory/results/summary.csv
+T5b,Pokec 24 standard,wall1,3634.485479,directory/results/summary.csv
+T5b,Pokec 24 standard,wall2,4208.70551,directory/results/summary.csv
+T5b,Pokec 24 standard,wall3,4693.037053,directory/results/summary.csv
+T5b,Pokec 24 standard,wall4,5276.770838,directory/results/summary.csv
+T5b,Pokec 24 direct,open_ms,12.860274,directory/results/summary.csv
+T5b,Pokec 24 direct,service_mib,141.158203125,directory/results/summary.csv
+T5b,Pokec 24 direct,build_ms,2993.5319575000003,directory/results/summary.csv
+T5b,Pokec 24 direct,wall1,3325.6839075,directory/results/summary.csv
+T5b,Pokec 24 direct,wall2,3597.9237869999997,directory/results/summary.csv
+T5b,Pokec 24 direct,wall3,3910.739092,directory/results/summary.csv
+T5b,Pokec 24 direct,wall4,4193.133141,directory/results/summary.csv
+7.1,Pokec 24,wall1_reduction_pct,8.49643156601535,directory/results/summary.csv
+7.1,Pokec 24,wall4_reduction_pct,20.53600071460977,directory/results/summary.csv
+7.1,Pokec 24,open_ms_reduction_pct,89.18438370472725,directory/results/summary.csv
+7.1,Pokec 24,service_mib_reduction_pct,46.5847277242358,directory/results/summary.csv
+T5c,Amazon 5,requests,2048,experiments/gs/results/summary.json
+T5c,Amazon 5,C_build_ms,179.124408,experiments/gs/results/summary.json
+T5c,Amazon 5,C_open_ms,5.274596,experiments/gs/results/summary.json
+T5c,Amazon 5,GS_core_ms,51.890204,experiments/gs/results/summary.json
+T5c,Amazon 5,GS_init_ms,13.949829,experiments/gs/results/summary.json
+T5c,Amazon 5,C50_us,0.35,experiments/gs/results/summary.json
+T5c,Amazon 5,C99_us,0.71,experiments/gs/results/summary.json
+T5c,Amazon 5,GS50_us,2.794,experiments/gs/results/summary.json
+T5c,Amazon 5,GS99_us,21.952,experiments/gs/results/summary.json
+T5c,Amazon 5,gain50,7.982857142857143,experiments/gs/results/summary.json
+T5c,Amazon 5,gain99,30.918309859154935,experiments/gs/results/summary.json
+T5c,Amazon 5,premium_ms,118.558971,experiments/gs/results/summary.json
+T5c,Amazon 5,batch_saving_ms,8.276448,experiments/gs/results/summary.json
+T5c,DBLP 10,requests,2048,experiments/gs/results/summary.json
+T5c,DBLP 10,C_build_ms,80.771997,experiments/gs/results/summary.json
+T5c,DBLP 10,C_open_ms,3.228406,experiments/gs/results/summary.json
+T5c,DBLP 10,GS_core_ms,46.635725,experiments/gs/results/summary.json
+T5c,DBLP 10,GS_init_ms,6.314845,experiments/gs/results/summary.json
+T5c,DBLP 10,C50_us,0.217,experiments/gs/results/summary.json
+T5c,DBLP 10,C99_us,0.401,experiments/gs/results/summary.json
+T5c,DBLP 10,GS50_us,4.714,experiments/gs/results/summary.json
+T5c,DBLP 10,GS99_us,21.642,experiments/gs/results/summary.json
+T5c,DBLP 10,gain50,21.723502304147466,experiments/gs/results/summary.json
+T5c,DBLP 10,gain99,53.970074812967574,experiments/gs/results/summary.json
+T5c,DBLP 10,premium_ms,31.049833000000007,experiments/gs/results/summary.json
+T5c,DBLP 10,batch_saving_ms,11.082184,experiments/gs/results/summary.json
+T5c,Pokec 24,requests,2048,experiments/gs/results/summary.json
+T5c,Pokec 24,C_build_ms,3140.979943,experiments/gs/results/summary.json
+T5c,Pokec 24,C_open_ms,122.593214,experiments/gs/results/summary.json
+T5c,Pokec 24,GS_core_ms,1712.944446,experiments/gs/results/summary.json
+T5c,Pokec 24,GS_init_ms,853.536759,experiments/gs/results/summary.json
+T5c,Pokec 24,C50_us,0.41,experiments/gs/results/summary.json
+T5c,Pokec 24,C99_us,0.656,experiments/gs/results/summary.json
+T5c,Pokec 24,GS50_us,5.675,experiments/gs/results/summary.json
+T5c,Pokec 24,GS99_us,48.859,experiments/gs/results/summary.json
+T5c,Pokec 24,gain50,13.841463414634147,experiments/gs/results/summary.json
+T5c,Pokec 24,gain99,74.48018292682927,experiments/gs/results/summary.json
+T5c,Pokec 24,premium_ms,697.0919519999998,experiments/gs/results/summary.json
+T5c,Pokec 24,batch_saving_ms,17.438292,experiments/gs/results/summary.json
+S4,alpha,class_pairs,20,experiments/equiv/nested.csv
+S4,alpha,higher_order,12,experiments/equiv/nested.csv
+S4,otc,class_pairs,33,experiments/equiv/nested.csv
+S4,otc,higher_order,18,experiments/equiv/nested.csv
+S4,epinions,class_pairs,510,experiments/equiv/nested.csv
+S4,epinions,higher_order,225,experiments/equiv/nested.csv
+S4,pokec,class_pairs,3214,experiments/equiv/nested.csv
+S4,pokec,higher_order,370,experiments/equiv/nested.csv
+S21,Pokec Always,wall_seconds,27.202364634000002,experiments/gate/pokec_cost/comparison.csv
+S21,Pokec Never,wall_seconds,25.285603179000002,experiments/gate/pokec_cost/comparison.csv
+S21,Pokec Always,query_seconds,8.092581573,experiments/gate/pokec_cost/comparison.csv
+S21,Pokec Never,query_seconds,6.933981919,experiments/gate/pokec_cost/comparison.csv
+9.2,Epinions,index_bytes,5347687,recursive/results/point-sim-checks.jsonl
+9.2,Epinions,index_MiB,5.09995174407959,recursive/results/point-sim-checks.jsonl

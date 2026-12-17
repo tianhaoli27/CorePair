@@ -1,0 +1,1 @@
+{"method": "session", "label": "gs-atlas", "cwd": "gs", "epoch": 1797163163.0068245, "total_kib": 10206444, "start_free_kib": 8106848, "as_limit_kib": 6032791, "affinity": [0, 1, 2, 3, 4, 5, 6, 7, 8], "sample_interval_ms": 100, "end": 1797163185.4148004, "samples": 219, "max_sampled_tree_kib": 6716, "min_available_kib": 7412468, "max_child_rss_kib": 6288, "stop": "", "exit": 0}

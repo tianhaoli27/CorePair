@@ -1,0 +1,71 @@
+{
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "recipe": [
+    [
+      "g++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-I.",
+      "-I../base/recursive/src",
+      "run.cpp",
+      "-o",
+      "build/run"
+    ],
+    [
+      "g++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-I.",
+      "-I../base/recursive/src",
+      "build/input.cpp",
+      "-o",
+      "build/input",
+      "-lz"
+    ],
+    [
+      "g++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-I.",
+      "-I../base/recursive/src",
+      "build/check.cpp",
+      "-o",
+      "build/check"
+    ],
+    [
+      "g++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-I.",
+      "-I../base/recursive/src",
+      "../base/recursive/src/ablate.cpp",
+      "-o",
+      "build/reference"
+    ]
+  ],
+  "source": {
+    "run.cpp": "3a20cec791dd1162e1eb0dc27b313a0f857fd40b835071ec6bf0caf732457ce5",
+    "gate.hpp": "cd815895db8163ac42e39daa94fc2e0d22b0a73ed00a125ca2efacab43dc3752",
+    "build/check.cpp": "a5203e970d48bff6bafe272b66064f831c3d37004aa601dc9ab2c015d18e0df1",
+    "build/input.cpp": "55ec0139dc0f92534b2dc57194faedf0406d26f4a5c0e8da1374941581357a14",
+    "../base/recursive/src/oracle.cpp": "2eb59babd9209772650c59230c163fe56cf715e7edda7447e428cc9ef25be93c",
+    "../base/recursive/src/pokec_input.cpp": "337157a974ab7e670a461e7ddc0c855d1c66836b398b5d36947146be776776c4",
+    "../base/recursive/src/ablate.cpp": "80fd1039fd8cec73a2114970d12b028a9053a26f1adfcddbb2ee624a2707bfa4",
+    "../base/recursive/src/pairs.hpp": "9f38efb12e7494d762211c75a00fa1f4ab9c6f3fd9641a35905abb2cf95abbb6",
+    "../base/recursive/src/role.cpp": "fd91937ea88698881f2e40aa3f671229721a16a0ff7e26f70374db95896e9913",
+    "../base/recursive/src/view.hpp": "158d6ec26052eea791f92787d9b6988a2f244e2f3d8b3f26deb59d2e9eee6c9c",
+    "../base/recursive/src/store.hpp": "7a5bb71d7ded2273e746b3b577d0283f8a0389d6bdd9e7649c23607e9394a304",
+    "../base/recursive/src/width.hpp": "5681b72d0755cb827ff3c8973f5ae54f06d6f6e791208b30ff32571189658645",
+    "../base/recursive/src/residual.hpp": "e9a870fec7d95917306b2f21e762337697d44f529b14b3eef7774e06a87b6d73"
+  },
+  "executables": {
+    "run": "267e4df4b80c2ce2ed77ccdda31ee2c78f18218d45669e4234385c8749040855",
+    "input": "2b8c58a4814a6482a8ff96d85ca44acdb192675778f605726449c3d1ff4d11f4",
+    "check": "bc25ffe640bed2ccc1d62c051c8c4acee736803fec85d9f06b9ed4d267c0e8db",
+    "reference": "ce9f50cf41bb770d883ba90e15871c325eb2e99f7b3677b7fff6926856653399"
+  }
+}

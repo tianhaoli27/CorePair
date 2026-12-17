@@ -1,0 +1,42 @@
+{
+  "sha": {
+    "build/early.hpp": "6b5e793c6e5c87c29d990901aa38ca8340abd20cd7ba231781709961490da3fd",
+    "build/early.cpp": "214087f82d6931780db445b0233502cc61de0c81034b1cb8fcb5db4a5cb4b387",
+    "gate.hpp": "cd815895db8163ac42e39daa94fc2e0d22b0a73ed00a125ca2efacab43dc3752",
+    "build/earlycheck.cpp": "66a70e858b33c419b251a04aef87776f3ad7587e31db025a9d156f99b76b452d",
+    "build/early": "c4637c4e4a223f655294228f7fbe058507e34bcda47f44f0c517226fd5cb6675",
+    "build/earlycheck": "1fec1957330c5927c94a116df08b79f940f466b67952d9cf288d93d3d7bd2dc9",
+    "build/watch": "a289db6fadbfb2cf5c34492560330039e494ef9ca211b6b686fcc51e8042021d",
+    "build/reference": "ce9f50cf41bb770d883ba90e15871c325eb2e99f7b3677b7fff6926856653399",
+    "build/independent": "9ca7c04de2ea6444ff3ac43481c6b50d343d27aa271d48c82f49036789e39df7",
+    "prepare_early.py": "f79d3ef6b1db408b38ddd96a8461dfb6dda96131da221e0e5cbb4963b8ce3e28",
+    "early_protocol.md": "f5aa9b8399aee12e11fd2c46a431acf3dc96f30182af0cf9fcc1280c4da755f3",
+    "build/run_early.py": "63be8fefdfc5c184e23909a6c93b9b41dec6a07e3a4a042675c7adecdcd6c75f",
+    "run.py": "77d1d148bf2e974473c4e120ed57f8c003f9af411f1123f7e998c59248ec607e"
+  },
+  "recipe": [
+    [
+      "g++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-I.",
+      "-I../base/recursive/src",
+      "build/early.cpp",
+      "-o",
+      "build/early"
+    ],
+    [
+      "g++",
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-I.",
+      "-I../base/recursive/src",
+      "build/earlycheck.cpp",
+      "-o",
+      "build/earlycheck"
+    ]
+  ],
+  "epoch_ns": 1797163909633794975
+}

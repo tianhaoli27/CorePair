@@ -1,0 +1,1 @@
+{"base": 52564, "errors": 0, "excess": 5480, "row_checks": 197988, "states": 56740, "systems": 4128, "two_path_pairs_16": 256, "two_path_pairs_32": 1024, "two_path_pairs_4": 16, "two_path_pairs_64": 4096, "two_path_pairs_8": 64}

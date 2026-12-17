@@ -1,0 +1,102 @@
+{
+  "command_argv": [
+    [
+      "bash",
+      "build.sh"
+    ],
+    [
+      "python",
+      "../common/guard.py",
+      "gs-points",
+      "--",
+      "python",
+      "runner.py",
+      "points",
+      "amazon",
+      "5",
+      "dblp",
+      "10"
+    ],
+    [
+      "python",
+      "../common/data_run.py",
+      "pokec",
+      "--",
+      "python",
+      "runner.py",
+      "points",
+      "pokec",
+      "24"
+    ],
+    [
+      "python",
+      "../common/guard.py",
+      "gs-banks",
+      "--",
+      "python",
+      "banks.py",
+      "grqc",
+      "8",
+      "90",
+      "amazon",
+      "5",
+      "2048",
+      "dblp",
+      "10",
+      "2048"
+    ],
+    [
+      "python",
+      "../common/guard.py",
+      "gs-atlas",
+      "--",
+      "bash",
+      "run_atlas.sh"
+    ],
+    [
+      "python",
+      "../common/guard.py",
+      "gs-passive",
+      "--",
+      "python",
+      "idle.py"
+    ]
+  ],
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "python": "3.12.16",
+  "host": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "planB_sha256": "6430641a83fe6f7575207cd66cd6d9aa5c60f6cbbaf104f8fb1d96af161c381b",
+  "upstream_and_temporary_sha256": {
+    "../base/factors/index.hpp": "5f1128d6c6a3f551244f629b825fb2dbe790297301efe2f2c4fb3313286503bb",
+    "../base/factors/factor_writer.hpp": "2eb98b61b4dd66e3f1086469d098fcfe6d3fe4eced928ec21952beaafea3b50d",
+    "../base/factors/index_metadata.hpp": "9fc03953afa81a0ad281bd858d542541797efe6beb2b1efc0960950707d57d72",
+    "../base/factors/prepare_exporter.py": "97926738cf122e62022cb2d7834040af5c37e24935851a9c002327a8a6e3b85c",
+    "../base/factors/sha256.hpp": "a8ef09441162b273eef4293b3ccec6be7e968192c5ca324f008d8f34e448bad1",
+    "../base/recursive/src/gs_journal.hpp": "876366bcb9cafb92db88e7ed8bcee9684edef2dd3a3cfa6f887ca16a93e2b80f",
+    "../base/recursive/scripts/build_native.py": "6d350026c45421c8d7298dc94466efdfaa3eeb30144b88933104d0a3fa56db5d",
+    "../base/stress/engines/corepair_common.hpp": "273083b70b040b9b929f66f8815602990a900a4717946bdd18fdb0ed27df9157",
+    "../base/stress/engines/paircore_implicit.cpp": "94fb8dec5550f2b72e681aedf39d800f5a89528fbe57785d31eeb4d2bdb9cb1c",
+    "../base/residual/pinned/corepair_common.hpp": "273083b70b040b9b929f66f8815602990a900a4717946bdd18fdb0ed27df9157",
+    "../base/residual/pinned/paircore_implicit.cpp": "94fb8dec5550f2b72e681aedf39d800f5a89528fbe57785d31eeb4d2bdb9cb1c",
+    "build/journal.hpp": "7f7c238f702fc3a820a08eef365f6cb84a251ac29753c1839de7c3c23ac5637d",
+    "build/gseq.cpp": "65b6a857cb74c6010caae25da40a3b11e387ba606d592cbc8636db4d281193e8",
+    "build/gpar.cpp": "8360696307f939e692c504f719980969a6f44efaaeae1771c9af78e2b2fbc31a",
+    "build/build_factors.cpp": "c28b90964753bf232cee183e78f13c1936d5d5c6adcd8ae8ac49c0890c53372f"
+  },
+  "fresh_prepare_identical": true,
+  "passive_first_attempt": {
+    "label": "gs-idle",
+    "children": 0,
+    "reason": "OMP_WAIT_POLICY supplied twice by Python environment constructor",
+    "rerun": "gs-passive"
+  },
+  "runtime": "OpenMP, pin to logical CPU i, active unless marked passive",
+  "row_format": "<IIQQQ (node, degree, singles, additional pair losses, total losses)",
+  "point_format": "<III (H edge id a, H edge id b, n) followed by n little-endian u32 vertex ids",
+  "input_sha256": {
+    "grqc": "ef58a860fae73d31ac01ddbac1c8fb8f6e1c05554c8db665595811ade5d19a12",
+    "amazon": "1e19010993a57505c49e898ce6d9a58fae3b9cfa8b500daa3d23871b193c8468",
+    "dblp": "d25ed6a024aedc4010e9e55c4bae1bf34073de38911f17dc7da6395ab4876523",
+    "pokec": "a12e173e859da5dfa726a6bbccefee5a9ccc0ab155e71134cfd2e3f574aa272a"
+  }
+}

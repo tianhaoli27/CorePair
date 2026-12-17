@@ -1,0 +1,5 @@
+suite,all_contexts_equivalent,equal_exit_distinct_signatures,one_more_arc,requires_at_least_two_more
+alpha,0,20,8,12
+otc,0,33,15,18
+epinions,0,510,285,225
+pokec,0,3214,2844,370

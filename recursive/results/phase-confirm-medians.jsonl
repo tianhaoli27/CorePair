@@ -1,0 +1,12 @@
+{"graph":"otc","bank":1779,"percent":4.998314227916386,"ms":{"ROLE":6.943055,"IMPLICIT":8.743484,"WIDTH":9.064945},"role_wins":{"IMPLICIT":7,"WIDTH":7}}
+{"graph":"otc","bank":3662,"percent":10.288828950325916,"ms":{"ROLE":9.055791,"IMPLICIT":8.974847,"WIDTH":8.965377},"role_wins":{"IMPLICIT":4,"WIDTH":5}}
+{"graph":"otc","bank":3672,"percent":10.316925151719488,"ms":{"ROLE":8.060867,"IMPLICIT":8.884434,"WIDTH":8.490226},"role_wins":{"IMPLICIT":6,"WIDTH":6}}
+{"graph":"otc","bank":4017,"percent":11.286244099797708,"ms":{"ROLE":8.309874,"IMPLICIT":8.879182,"WIDTH":9.266989},"role_wins":{"IMPLICIT":5,"WIDTH":6}}
+{"graph":"otc","bank":4027,"percent":11.31434030119128,"ms":{"ROLE":8.758104,"IMPLICIT":8.990015,"WIDTH":8.970389},"role_wins":{"IMPLICIT":4,"WIDTH":3}}
+{"graph":"otc","bank":8898,"percent":25.0,"ms":{"ROLE":18.242843,"IMPLICIT":9.25667,"WIDTH":9.496459},"role_wins":{"IMPLICIT":0,"WIDTH":0}}
+{"graph":"epinions","bank":16815,"percent":1.9998834442001001,"ms":{"ROLE":117.902239,"IMPLICIT":171.337251,"WIDTH":161.602701},"role_wins":{"IMPLICIT":7,"WIDTH":6}}
+{"graph":"epinions","bank":27456,"percent":3.2654653490311003,"ms":{"ROLE":160.953381,"IMPLICIT":166.091962,"WIDTH":166.120099},"role_wins":{"IMPLICIT":5,"WIDTH":4}}
+{"graph":"epinions","bank":27850,"percent":3.3123255379704304,"ms":{"ROLE":162.628658,"IMPLICIT":161.395013,"WIDTH":179.194737},"role_wins":{"IMPLICIT":3,"WIDTH":6}}
+{"graph":"epinions","bank":28638,"percent":3.406045915849091,"ms":{"ROLE":161.822181,"IMPLICIT":265.499173,"WIDTH":169.98377},"role_wins":{"IMPLICIT":5,"WIDTH":4}}
+{"graph":"epinions","bank":29032,"percent":3.4529061047884215,"ms":{"ROLE":161.077277,"IMPLICIT":155.911351,"WIDTH":157.338332},"role_wins":{"IMPLICIT":2,"WIDTH":1}}
+{"graph":"epinions","bank":42039,"percent":4.999887012234791,"ms":{"ROLE":286.365068,"IMPLICIT":192.990539,"WIDTH":172.000699},"role_wins":{"IMPLICIT":2,"WIDTH":0}}

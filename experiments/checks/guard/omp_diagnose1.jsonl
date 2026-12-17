@@ -1,0 +1,1 @@
+{"label": "omp_diagnose1", "cwd": "parallel", "epoch": 1797162760.2583241, "total_kib": 10206444, "start_free_kib": 8098088, "as_limit_kib": 6024031, "affinity": [0, 1, 2, 3, 4, 5, 6, 7, 8], "sample_interval_ms": 100, "end": 1797162762.873518, "samples": 26, "max_sampled_tree_kib": 13096, "min_available_kib": 8090468, "max_child_rss_kib": 68956, "stop": "", "exit": 0}

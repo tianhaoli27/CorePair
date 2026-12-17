@@ -134,6 +134,6 @@
       "snapshot": "8b524b6e0c1fe097d94f8d4874104d6cf287ab4d5866971acc365d33d8e5df11"
     }
   },
-  "package": "CorePair_PVLDB_V11_Artifact.zip",
+  "reference": "CorePair reference arrays",
   "sha256": "ec8f5563964d2e6e25092a0705a57adbf9fb8b5d445035762dddc8769fa80a7a"
 }

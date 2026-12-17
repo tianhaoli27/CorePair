@@ -36,15 +36,15 @@ Run the following commands from this directory. Linux, GCC and Python 3.11 or ne
 
 ```sh
 python -B verify_residual.py
-python -B oracle.py --replay --output /tmp/rca_atlas_cases.csv.gz
-python -B oracle.py --replay --variant guarded --output /tmp/rca_guarded_atlas_cases.csv.gz
+python -B oracle.py --replay --output ./rca_atlas_cases.csv.gz
+python -B oracle.py --replay --variant guarded --output ./rca_guarded_atlas_cases.csv.gz
 python -B run_pairs.py --graphs graphs.json --build run/coarse --output run/results --large-lock run/memory.lock
 python -B run_pairs.py --graphs graphs.json --build run/guarded --output run/guarded_results --variant guarded --hash-only --large-lock run/memory.lock --all-lock
 python -B run_pairs.py --graphs graphs.json --build run/complete --output run/complete_results --variant complete --trials 4 --hash-only --large-lock run/memory.lock --all-lock
 python -B compact_nodes.py --results run/results --make
 ```
 
-Every timed engine is compiled with GCC 14.2, `-O3 -DNDEBUG -std=c++17`, pinned to CPU 3, and limited to 8 GiB of virtual address space. An alternating-order pair of fresh processes follows the per-method warm-up in each round. The coarse and length-bound series use six timed rounds per case. Complete RCA also has an independently paired four-round ablation on three restricted banks. The reference implementation uses its frozen `indexstar` mode. Full process time covers fork to exit. Kernel time adds the original profile and query intervals for each run. Peak RSS comes from wait4. Node exports are separate fresh invocations. Stronger and weaker variants each have their own paired reference measurements.
+Every timed engine is compiled with GCC 14.2, `-O3 -DNDEBUG -std=c++17`, pinned to CPU 3, and limited to 8 GiB of virtual address space. An alternating-order pair of fresh processes follows the per-method warm-up in each round. The coarse and length-bound series use six timed rounds per case. Complete RCA also has an independently paired four-round ablation on three restricted banks. The reference implementation uses its pinned `indexstar` mode. Full process time covers fork to exit. Kernel time adds the original profile and query intervals for each run. Peak RSS comes from wait4. Node exports are separate fresh invocations. Stronger and weaker variants each have their own paired reference measurements.
 
 ## Evidence files
 
@@ -55,10 +55,10 @@ Every timed engine is compiled with GCC 14.2, `-O3 -DNDEBUG -std=c++17`, pinned 
 | `nodes.json` | SHA-256 and row count of each complete five-column export for each method. |
 | `atlas_cases.csv.gz` in the two cached RCA series | Independent exhaustive double-deletion oracle ledger. |
 | `results/compact_nodes` | Reversible finite-bank exports. One (vertex-ID gap, core degree) stream per threshold plus the exceptional a,b rows in each bank. N is reconstructed exactly. |
-| `frozen/frozen_fullbank.csv` | Frozen canonical LF-file hashes and principal graph counts from the preceding cross-platform full-bank census. |
+| `pinned/pinned_fullbank.csv` | Pinned canonical LF-file hashes and principal graph counts from the preceding cross-platform full-bank census. |
 | `summary.csv`, `comparisons.csv` | Recomputed medians, spread, phase times, memory, exact answers and structural work across distinct cases and implementations. |
 
-`python -B compact_nodes.py --extract pokec_k8_b8192 --output reproduced.csv` reconstructs the exact node CSV for a finite bank and prints its hash. Full-bank files are already part of the frozen graph receipts. The supplied verifier compares both fresh full-bank exports against those hashes. A fresh node export can be regenerated with `PAIRCORE_NODES=nodes.csv run/guarded/residual graph.u32 8 0 71 residual 1`. The restricted subsets use the frozen seeded selection order. Setting the bank size to zero selects every core edge.
+`python -B compact_nodes.py --extract pokec_k8_b8192 --output reproduced.csv` reconstructs the exact node CSV for a finite bank and prints its hash. Full-bank files are already part of the pinned graph receipts. The supplied verifier compares both fresh full-bank exports against those hashes. A fresh node export can be regenerated with `PAIRCORE_NODES=nodes.csv run/guarded/residual graph.u32 8 0 71 residual 1`. The restricted subsets use the pinned seeded selection order. Setting the bank size to zero selects every core edge.
 
 The combined verification report in `results/verification.json` records the formal process count and vertex count over distinct graph, threshold and bank selections. The two implementations return the same oracle answer for each Atlas row. Their internal class counts can differ because the guard can remove zero-excess classes. Use `python -B verify_residual.py --replay-oracle` to recompile both sources, re-enumerate every pair and compare the resulting complete row streams byte for byte with the shipped oracle ledgers.
 

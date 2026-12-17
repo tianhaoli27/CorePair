@@ -1,0 +1,4 @@
+{"dataset": "pokec", "epoch": 1797162886.5678613, "caller": "parallel-pokec", "download": 1, "bytes": 132454730, "code": 0}
+{"dataset": "pokec", "epoch": 1797162886.9035413, "caller": "parallel-pokec", "url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz", "source_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14"}
+{"dataset": "pokec", "epoch": 1797163143.106258, "caller": "parallel-pokec", "normalized_sha256": "a12e173e859da5dfa726a6bbccefee5a9ccc0ab155e71134cfd2e3f574aa272a", "id_sha256": "a80511024b38ac9d67e878407ed891b29d5db39642292ded347e2ef558f93463", "rows": 30622564, "n": 1632803, "m": 22301964, "normalize_rss_kib": 259096}
+{"dataset": "pokec", "epoch": 1797163386.9464476, "caller": "parallel-pokec", "exit": 0}

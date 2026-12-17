@@ -1,4 +1,4 @@
-// Independent confirmation with the unchanged frozen induced_core() implementation.
+// Independent confirmation with the unchanged pinned induced_core() implementation.
 #include "corepair_common.hpp"
 #include <limits>
 int main(int argc,char** argv) {

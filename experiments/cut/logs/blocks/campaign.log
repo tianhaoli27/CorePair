@@ -1,0 +1,16 @@
+passed family-clique32-0 32 [496, 16368, 0]
+measured family-clique32-0 3
+passed family-clique64-0 64 [2016, 131040, 0]
+measured family-clique64-0 3
+passed family-clique128-0 128 [8128, 1048512, 0]
+measured family-clique128-0 3
+passed core-star128-0 256 [16384, 2097152, 32512]
+measured core-star128-0 6
+passed core-grqc-0 4674 [2991, 12353, 828]
+measured core-grqc-0 6
+passed core-astro-0 7576 [56100, 56100, 0]
+measured core-astro-0 3
+passed core-dblp-0 180276 [507447, 1528781, 133221]
+measured core-dblp-0 3
+passed core-amazon-0 208384 [630799, 3678352, 398050]
+measured core-amazon-0 3

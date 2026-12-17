@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this artifact, please cite CorePair and record the Git commit you used."
-title: "CorePair: Factorized Query Processing for Exact Second-Order Graph Core Resilience"
+title: "CorePair: Factorizing Pair Supports for Second-Order Deletion Queries"
 type: software
 repository-code: "https://github.com/tianhaoli27/CorePair"
 authors:
@@ -10,6 +10,10 @@ authors:
   - family-names: Sun
     given-names: Menglu
     orcid: "https://orcid.org/0009-0004-8905-6904"
+  - family-names: Lyu
+    given-names: Qiutong
+  - family-names: Wu
+    given-names: Bo
   - family-names: Ullah
     given-names: Farhan
   - family-names: Zhao

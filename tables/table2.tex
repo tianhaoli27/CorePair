@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering\small
+\caption{Full-bank census on simple undirected projections. $Q$ counts interacting pairs, $B=\sum_v b_v$ counts excess incidences and $H_0$ counts vertices with $a_v=0<b_v$. Hidden gives their share of $B$. Propagated gives the fraction of hidden losses after round one.}
+\label{tab:full-census}
+
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r r r r r r r r@{}}
+\toprule
+Graph, $k$ & $|V(H)|$ & $m$ & Unordered pairs & $Q$ & $B$ & $H_0$ & Hidden (\%) & Propagated (\%)\\
+\midrule
+Amazon, 5     & 57,499 & 208,384 & 21,711,841,536 & 630,799 & 3,678,352 & 8,597 & 41.73 & 94.69\\
+AstroPh, 10   & 8,177 & 158,774 & 12,604,512,151 & 30,545 & 43,405 & 327 & 80.35 & 51.75\\
+DBLP, 10      & 17,849 & 180,276 & 16,249,627,950 & 507,447 & 1,528,781 & 1,750 & 42.37 & 86.36\\
+YouTube, 8    & 71,244 & 1,167,638 & 681,688,665,703 & 377,147 & 512,390 & 6,600 & 76.94 & 40.19\\
+Wiki-Talk, 10 & 30,786 & 921,932 & 424,978,845,346 & 151,739 & 163,133 & 2,420 & 93.02 & 12.32\\
+Pokec, 8      & 980,916 & 20,181,409 & 203,644,624,521,936 & 1,978,517 & 2,446,422 & 38,770 & 82.12 & 30.68\\
+Pokec, 24     & 394,640 & 11,722,411 & 68,707,453,965,255 & 17,094,172 & 42,495,471 & 12,446 & 44.11 & 80.44\\
+\bottomrule
+\end{tabular*}
+\end{table*}

@@ -1,0 +1,1 @@
+{"processes": 72, "banks": 4, "overlaps": 0, "digest_mismatches": 0, "max_transition_ms": 0.2239429999999487, "max_child_rss_kib": 710928, "smallest_host_available_kib": 3451908, "host_total_kib": 10206444, "pass_guards": 5}

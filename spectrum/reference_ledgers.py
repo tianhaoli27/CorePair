@@ -6,7 +6,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from verify_spectrum import REPEATS, PREVIOUS, FROZEN, old_ledger
+from verify_spectrum import REPEATS, PREVIOUS, PINNED, old_ledger
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
@@ -25,7 +25,7 @@ def main():
                 sha.update(block);count+=block.count(b'\n')
         assert sha.hexdigest()==report['audit']['node_csv_sha256'] and count==report['audit']['node_rows']+1
         out.append(dict(graph=name,k=k,ledger=fn,full_csv_sha256=sha.hexdigest(),non_header_rows=count-1,
-                        source_archive=PREVIOUS if name in ('orkut','livejournal') else FROZEN,
+                        source_archive=PREVIOUS if name in ('orkut','livejournal') else PINNED,
                         actual_export_compressed_bytes=source.stat().st_size,byte_for_byte_equal=True))
         if source!=backup:
             if backup.exists():raise FileExistsError(backup)

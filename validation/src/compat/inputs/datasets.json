@@ -1,0 +1,90 @@
+[
+  {
+    "dataset": "amazon",
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-amazon.ungraph.txt.gz",
+    "source_name": "com-amazon.ungraph.txt.gz",
+    "compressed_sha256": "bb4b9fcf549c9174049e885e9a0a4057c9724846e7297c4a1ea299b8e92eec34",
+    "edge_file_sha256": "1e19010993a57505c49e898ce6d9a58fae3b9cfa8b500daa3d23871b193c8468",
+    "id_file_sha256": "b349a66b2455667cb8b6b8abecee8850f521b73ef876561c858597ec2bb496fa",
+    "source_rows_cap": 925872,
+    "vertices": 334863,
+    "undirected_edges": 925872
+  },
+  {
+    "dataset": "astro",
+    "url": "https://snap.stanford.edu/data/ca-AstroPh.txt.gz",
+    "source_name": "ca-AstroPh.txt.gz",
+    "compressed_sha256": "51bf1e2cace269b884481a8502474efa67c0fd01d998ff7f5a154d7d3e527f27",
+    "edge_file_sha256": "bb91653b40056b87c7f859a911e0f506109a0b1812e2b7df79caaf41447ee438",
+    "id_file_sha256": "0a215d09d08fd3b6390f6e9e8c3bf48dbfb96082f33680ef6484ecc03e35325d",
+    "source_rows_cap": 396160,
+    "vertices": 18771,
+    "undirected_edges": 198050
+  },
+  {
+    "dataset": "dblp",
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-dblp.ungraph.txt.gz",
+    "source_name": "com-dblp.ungraph.txt.gz",
+    "compressed_sha256": "9eb0bd30312ddd04e2624f7c36c0983a2e99b116f0385be5a7fce6d6170f4cb3",
+    "edge_file_sha256": "d25ed6a024aedc4010e9e55c4bae1bf34073de38911f17dc7da6395ab4876523",
+    "id_file_sha256": "28f6453ee8c2cb4336e2a1a3f9513b51aaebc7d4a4f75ffb4214f050f7a65b66",
+    "source_rows_cap": 1049866,
+    "vertices": 317080,
+    "undirected_edges": 1049866
+  },
+  {
+    "dataset": "youtube",
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-youtube.ungraph.txt.gz",
+    "source_name": "com-youtube.ungraph.txt.gz",
+    "compressed_sha256": "dff1b97ba7d2fa9c59884b67dcd2275e717ff9501f86ed82ce6582ed4971f3e0",
+    "edge_file_sha256": "8b524b6e0c1fe097d94f8d4874104d6cf287ab4d5866971acc365d33d8e5df11",
+    "id_file_sha256": "e1f044f9418dcddf45dad3ecc256ef0c5b38e2212fc8eed098b2fd76120ad66e",
+    "source_rows_cap": 3000000,
+    "vertices": 1134890,
+    "undirected_edges": 2987624
+  },
+  {
+    "dataset": "wiki",
+    "url": "https://snap.stanford.edu/data/wiki-talk-temporal.txt.gz",
+    "source_name": "wiki-talk-temporal.txt.gz",
+    "compressed_sha256": "2053b1f5bb3c46320f8e4da91aa6d7d79ec8d78e2c8cc99cede609c0c375f33e",
+    "edge_file_sha256": "10dc2510c659a68cbc6087c174af30b5fab78966b650dc609f221b4a8f0635d5",
+    "id_file_sha256": "98d72e74b2a86c4bd0ab04aa131b186cc574d122e12ec4243c882a1661d011d6",
+    "source_rows_cap": 9000000,
+    "vertices": 1094018,
+    "undirected_edges": 2787967
+  },
+  {
+    "dataset": "pokec",
+    "url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz",
+    "source_name": "soc-pokec-relationships.txt.gz",
+    "compressed_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14",
+    "edge_file_sha256": "a12e173e859da5dfa726a6bbccefee5a9ccc0ab155e71134cfd2e3f574aa272a",
+    "id_file_sha256": "a80511024b38ac9d67e878407ed891b29d5db39642292ded347e2ef558f93463",
+    "source_rows_cap": 30622564,
+    "vertices": 1632803,
+    "undirected_edges": 22301964
+  },
+  {
+    "dataset": "livejournal",
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-lj.ungraph.txt.gz",
+    "source_name": "com-lj.ungraph.txt.gz",
+    "compressed_sha256": "e0e8996341b963ecbe0a572c71446c03fd6e93a6c521578eaae7566c68ff608e",
+    "edge_file_sha256": "343cd8cc0602a7e629fe338f75b023d8797d36c14b013dcdcba35c8ddb4ab55a",
+    "id_file_sha256": "b37afb0738280414484992cb6d43ef676c9524ffd5a52b00d977e97e25c1393c",
+    "source_rows_cap": 34681189,
+    "vertices": 3997962,
+    "undirected_edges": 34681189
+  },
+  {
+    "dataset": "orkut",
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-orkut.ungraph.txt.gz",
+    "source_name": "com-orkut.ungraph.txt.gz",
+    "compressed_sha256": "f73e33fb685f411a10c952f2ba3ea788380b91a17bc636e38da1a23f6c6b2bc6",
+    "edge_file_sha256": "14985e31134f21cfe5d646d3c111bedcfba2d4a7376756d1db54bd8bd8f46d04",
+    "id_file_sha256": "17ff12190e7d50ea6b61e570b35435762fb039ae9d6dc216e0abc64607fd9e7b",
+    "source_rows_cap": 117185083,
+    "vertices": 3072441,
+    "undirected_edges": 117185083
+  }
+]

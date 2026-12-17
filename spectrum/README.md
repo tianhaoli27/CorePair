@@ -1,6 +1,6 @@
 # Structural spectrum over real graph cores
 
-The complete edge bank was evaluated at five thresholds per graph. Maximum coreness came from an independent linear-time bucket decomposition of the canonical topology. The final threshold on every graph is its actual maximum. Each row in `raw/spectrum.csv` contains medians from three fresh frozen-serial processes pinned to logical CPU 4. A fourth process exports the complete vertex ledger. The run completed all 25 configurations.
+The complete edge bank was evaluated at five thresholds per graph. Maximum coreness came from an independent linear-time bucket decomposition of the canonical topology. The final threshold on every graph is its actual maximum. Each row in `raw/spectrum.csv` contains medians from three fresh pinned-serial processes pinned to logical CPU 4. A fourth process exports the complete vertex ledger. The run completed all 25 configurations.
 
 | Graph | Maximum coreness | Thresholds |
 |---|---:|---|
@@ -27,7 +27,7 @@ Load time includes file input and construction of the full graph CSR. Core time 
 | Input hashes, selected thresholds, compiler and protocol | `raw/design.json` |
 | Core counts at every integer threshold | `raw/GRAPH.cores.csv` and process receipt `raw/GRAPH.cores.json` |
 | Independent checks of all deep-edge numerators | `raw/GRAPH.deepcheck.csv` and `raw/GRAPH.deepcheck.json` |
-| Frozen engine stdout, stderr, exact sums, node hash, peak RSS and CPU pin | `raw/GRAPH_kK_nodes.{csv,json,stderr}` |
+| Pinned engine stdout, stderr, exact sums, node hash, peak RSS and CPU pin | `raw/GRAPH_kK_nodes.{csv,json,stderr}` |
 | Three fresh process outputs and resource receipts | `raw/GRAPH_kK_t1.*`, `raw/GRAPH_kK_t2.*`, `raw/GRAPH_kK_t3.*` |
 | Complete new vertex tables | Nineteen `raw/GRAPH_kK.nodes.csv.gz` files |
 | Six identical inherited ledgers and exact byte comparisons | `raw/ledger_references.json` and the two archives in `../history/` |
@@ -53,15 +53,15 @@ The online replay requires the canonical little-endian `graph.u32` files. Use `i
 
 ~~~bash
 RUN=$(mktemp -d)
-FROZEN=history/CorePair_Pokec_CrossPlatform_Data.zip
+PINNED=history/CorePair_Pokec_CrossPlatform_Data.zip
 SMALL=/path/to/normalized/small
 LARGE=/path/to/normalized/large
-python3 spectrum/run_spectrum.py --frozen "$FROZEN" --small-graphs "$SMALL" \
+python3 spectrum/run_spectrum.py --pinned "$PINNED" --small-graphs "$SMALL" \
   --large-graphs "$LARGE" --work "$RUN/build" --raw "$RUN/raw" \
   --lock "$RUN/large.lock" --cpu 4 --timeout 100 --rounds 3
 python3 spectrum/check_deep.py --work "$RUN/build" --raw "$RUN/raw" \
   --small-graphs "$SMALL" --large-graphs "$LARGE" --lock "$RUN/large.lock" --cpu 4
-python3 spectrum/max_shell.py --frozen "$FROZEN" --large-graphs "$LARGE" \
+python3 spectrum/max_shell.py --pinned "$PINNED" --large-graphs "$LARGE" \
   --work "$RUN/build" --raw "$RUN/raw" --lock "$RUN/large.lock" --cpu 4
 python3 spectrum/verify_spectrum.py --raw "$RUN/raw" --history history \
   --write "$RUN/raw/spectrum.csv" --write-shell "$RUN/raw/max_shell/summary.csv"

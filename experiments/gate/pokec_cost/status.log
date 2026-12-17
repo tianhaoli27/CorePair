@@ -1,0 +1,17 @@
+input {"download": 1, "bytes": 132454730, "code": 0}
+input {"url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz", "source_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14"}
+Precheck passed
+Normalization passed
+Reference matches ae1d1093c4f4ab0421074e6dcc2b7f9e3c08cd94c7b11a6e689335814eb79971
+Matched NONE {'compact': 0, 'active': 510665, 'classes': 510665, 'dictionary': 0, 'keys': 411819, 'rows': 823054, 'base_rows': 2214247, 'witnesses': 46943988, 'hash': 9510403464298814077, 'sampled': 0, 'duplicates': 0, 'partners': 0, 'saved2': 0, 'group': 0, 'gate': 0, 'budget': 0, 'cutoff': 0, 'early': 0}
+Matched BIT {'compact': 0, 'active': 510665, 'classes': 510665, 'dictionary': 505877, 'keys': 411819, 'rows': 823054, 'base_rows': 2214247, 'witnesses': 46943988, 'hash': 9510403464298814077, 'sampled': 0, 'duplicates': 0, 'partners': 0, 'saved2': 0, 'group': 0, 'gate': 0, 'budget': 0, 'cutoff': 0, 'early': 0}
+Matched COST {'compact': 0, 'active': 510665, 'classes': 510665, 'dictionary': 0, 'keys': 411819, 'rows': 823054, 'base_rows': 2214247, 'witnesses': 46943988, 'hash': 9510403464298814077, 'sampled': 715, 'duplicates': 0, 'partners': 0, 'saved2': 0, 'group': 19863169, 'gate': 24335, 'budget': 4904185, 'cutoff': 0, 'early': 0}
+Measured 1 NONE 26287716243 6946050630 4108284
+Measured 1 BIT 23699580307 8092581573 4108288
+Measured 1 COST 22226241250 7695364358 4108284
+Measured 2 BIT 27202364634 7981327893 4108324
+Measured 2 COST 21246816045 6950400988 4108284
+Measured 2 NONE 21107445115 6542427002 4108284
+Measured 3 COST 22554500253 7892614306 4108284
+Guard halted: available memory floor
+input {"exit": -9}

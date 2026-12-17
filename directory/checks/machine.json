@@ -1,0 +1,15 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "os": "Linux",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "python": "3.12.16",
+  "libc": [
+    "glibc",
+    "2.41"
+  ],
+  "seed": 7117,
+  "processor": 0,
+  "measured_flags": "-std=c++20 -pipe -O3 -march=native",
+  "storage": "sealed input, anonymous array and compact files, local metadata",
+  "pack_reference_source_sha": "6c8ae05b3a5d785b2bc1aae10b78341b6cec676426d544b730b8c7b21c47fbef"
+}

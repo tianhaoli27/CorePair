@@ -6,7 +6,7 @@
   "stderr": "livejournal_k360_t3.stderr",
   "process": {
     "argv": [
-      "./bin/frozen",
+      "./bin/pinned",
       "./graphs/livejournal/graph.u32",
       "360",
       "0",

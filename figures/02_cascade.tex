@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=1bp,y=-1bp,font=\small\sffamily,text=CPink,
+ dot/.style={circle,draw=CPblue,fill=white,line width=.85bp,minimum size=12bp,inner sep=0bp},
+ lost/.style={dot,draw=CPred,fill=CPred,text=white},
+ failed/.style={CPred,line width=1.15bp,dash pattern=on 2.6bp off 1.7bp}]
+\path[use as bounding box] (0,0) rectangle (240,73);
+\foreach \x/\s/\labeltext in {40/1/{(a) Delete $e$},120/2/{(b) Delete $f$},200/3/{(c) Delete $e,f$}}{
+\begin{scope}[shift={(\x,0)}]
+\node[font=\small\sffamily\bfseries] at (0,5){\labeltext};
+\coordinate (top) at (0,22);\coordinate (left) at (-27,44);
+\coordinate (low) at (0,65);\coordinate (right) at (27,44);
+\draw[CPslate,line width=.9bp] (left)--(top)--(right) (top)--(low);
+\ifnum\s=2 \draw[CPslate,line width=.9bp] (left)--(low);\node[dot] at (left){1};
+\else \draw[failed] (left)--(low);\node[lost] at (left){1};\fi
+\ifnum\s=1 \draw[CPslate,line width=.9bp] (low)--(right);\node[dot] at (right){3};
+\else \draw[failed] (low)--(right);\node[lost] at (right){3};\fi
+\ifnum\s=3 \node[dot,double,draw=CPteal,double distance=1.15bp] at (top){0};\node[lost] at (low){2};
+\else \node[dot] at (top){0};\node[dot] at (low){2};\fi
+\end{scope}}
+\end{tikzpicture}

@@ -1,0 +1,7 @@
+input {"download": 1, "bytes": 132454730, "code": 0}
+input {"url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz", "source_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14"}
+Same inputs and executable, starting full replacement rotation.
+Measured 3 COST 28414207147 7075505626 4108284
+Measured 3 NONE 25285603179 6933981919 4108284
+Measured 3 BIT 28890936034 8622833224 4108284
+input {"exit": 0}
