@@ -4,8 +4,6 @@
 
 Tianhao Li, Menglu Sun, Qiutong Lyu, Bo Wu, Farhan Ullah and Yue Zhao
 
-Menglu Sun: 1366742@wku.edu.cn
-
 [Technical notes (PDF)](docs/technical_notes.pdf) · [Reproduction guide](REPRODUCIBILITY.md) · [Figures and tables](EXHIBITS.md) · [Experiments](experiments/README.md)
 
 When two edges are deleted from a graph, which vertices or edges disappear only because the deletions occur together? CorePair uses the effects of each single deletion to identify pairs that need joint evaluation. The same index supports weighted counts, queries over a subset of edges and explanations for individual pairs.
@@ -43,11 +41,11 @@ bash offline.sh archives
 
 | Command | What it checks |
 | --- | --- |
-| `integrity` | File digests, archived inputs, [table values](checks/table-source-checks.tsv) and [links between claims and records](checks/ledger-links.csv) |
+| `integrity` | File digests, input snapshots, [table values](checks/table-source-checks.tsv) and [links between claims and records](checks/ledger-links.csv) |
 | `measurements` | Tables regenerated from recorded runs, including the [directory timings](directory/results/paired.csv) |
 | `correctness` | Newly compiled solvers against [independent checks](validation/METHODS.md) for small graphs and [recursive views](recursive/README.md) |
 | `examples` | Block propagation, substitution, both directory writers and weighted queries over 1,512 ledgers |
-| `archives` | Census counts, rankings, protection choices and capacity estimates from the [archived measurements](history/README.md) |
+| `archives` | Census counts, rankings, protection choices and capacity estimates from the [recorded measurements](history/README.md) |
 
 `bash offline.sh all` runs only `integrity` and `correctness`. To measure performance on your machine, follow the [benchmark instructions](REPRODUCIBILITY.md#performance). The [timing protocol](REPRODUCIBILITY.md#measurement-setup) defines which operations each measurement includes.
 

@@ -1,4 +1,4 @@
-"""Reconstruct the observed median reversals and the two validation grids of Figure 9."""
+"""Reconstruct the observed median reversals and the two validation grids of Figure 8."""
 import csv
 import json
 import statistics

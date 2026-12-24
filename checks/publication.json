@@ -49,11 +49,11 @@
     "citation_groups": 48,
     "max_citation_group": 4
   },
-  "sources_sha256": "6b8f99cc436627eaa276049a6cb4b64aef984c267f593b6e55b2baeaeefbd904",
-  "source_package_sha256": "38e69e1514f88bb6803788d95d62f12a6074b9717452a707c5b23a4f3c39b35a",
+  "sources_sha256": "6155cd87a497552067495dc9c9d1ea92e247d4a4fef7cb5ff3933da0ed885311",
+  "source_package_sha256": "2e429328c7f74e89828c657c34da2a0d313bc26717ea11ee19f2532f13cc5b7c",
   "technical_notes": {
     "file": "docs/technical_notes.pdf",
-    "sha256": "231b232eed09a9382281acff99333c434177fa73dfe9f60fb8173bb6e03e018f",
+    "sha256": "201af814c09451f499a61bcb0d4c05f457d6f3330a7be6650fd10c7bdece9bce",
     "pages": 14,
     "displays": {
       "FS1": 1,

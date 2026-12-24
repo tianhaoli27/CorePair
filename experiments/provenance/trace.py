@@ -7,7 +7,7 @@ from itertools import product
 from collections import Counter
 
 if not __debug__:raise SystemExit('Verification requires Python assertions. Disable -O.')
-SOURCE_DIGEST='b233aff39d894dd94293bc74c40a6fc885afbaa3e8531650e22b766c0936418f'
+SOURCE_DIGEST='766cec879bfbdf2c7e5391f82b6d9a038e20cc40bf4d56647face66c2dd26d1f'
 ROOT=Path(__file__).resolve().parent
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('--base',type=Path,default=ROOT.parent/'base',help='Project root or artifact ZIP')

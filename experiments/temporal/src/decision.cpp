@@ -1,5 +1,5 @@
 // Exact scalarized pin scores using recursive factor support.
-// Caller supplies a frozen training bank and a held-out subset, never used in selection.
+// Selection uses a fixed training bank. The held-out subset is scored separately.
 #define main oracle_previous_main
 #include "oracle.cpp"
 #undef main
@@ -142,7 +142,7 @@ int main(int argc,char**argv){
     // All checkpoint scores verified, then paired timing against unmodified rollback scorer.
     for(int budget:{1,5})if(b==(budget==1?lo:hi)){
      states<<name<<','<<alpha<<','<<budget<<','<<b<<','<<pins_string(pin)<<','<<H0-curr.l.hidden<<','<<A0-curr.l.total<<','<<LH0.hidden-heldout.hidden<<','<<LH0.total-heldout.total<<','<<query_ms<<','<<choose_ms<<','<<cand<<','<<pruned<<','<<calls<<','<<replays<<','<<base_pos<<",1\n";
-     // alpha=50: 3 paired timing repetitions on same frozen state. Additional full checks
+     // alpha=50: 3 paired timing repetitions on the same fixed state. Additional full checks
      // are outside timing. Shared host, query-only, no disk serialization.
      if(alpha==50&&verify_delta)for(int rep=0;rep<3;rep++)for(int turn=0;turn<2;turn++){
       bool implicit=(rep+turn)%2==0;wf::Stats st;auto t=Clock::now();Ledger l;

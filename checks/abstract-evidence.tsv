@@ -1,13 +1,13 @@
 id	claim	display	unit	before_rounding	source_selection	ledger_links	source	hardware	body_page	scope	in_abstract
 CP1016	Orkut 8-core unordered eligible pairs	6.74	quadrillion	6.735609720532153	choose(116065583,2) / 10^15	CP0440, CP0123	history/scale/raw/capacity_claims.csv	AMD EPYC 9V74 / Linux	7	Hypothetical pairwise evaluation count.	yes
-CP1020	Orkut profile and query	0.947	s	0.947375	orkut k=8 / median_profile_query_s	CP0145	history/scale/raw/capacity_claims.csv	AMD EPYC 9V74 / Linux	7	Included in the census wall time.	yes
+CP1020	Orkut profile and query	0.947	s	0.947375	orkut k=8 / median_profile_query_s	CP0145	history/scale/raw/capacity_claims.csv	AMD EPYC 9V74 / Linux	7	Included in the census wall time.	no
 CP1021	Orkut end-to-end single-core census	12.55	s	12.547	orkut k=8 / median_all_in_s	CP0441, CP0143	history/scale/raw/capacity_claims.csv	AMD EPYC 9V74 / Linux	7	Same full-bank capacity run as the profile and query.	yes
-CP1023	Native directed Pokec input	30.62	million arcs	30.622564	30622564 / 10^6	CP0375, CP0311	recursive/results/pokec-graph.json	Intel Xeon Platinum 8573C	11	Native arcs under nested roles.	yes
-M005	Eligible pairs	2,096,128	pairs	2096128	DBLP 5 2048 / pairs	checks/current.csv	experiments/truss/costs.csv	Intel Xeon Platinum 8573C / Linux	12	T8	yes
-M006	Interacting pairs	7	pairs	7	DBLP 5 2048 / Q	checks/current.csv	experiments/truss/costs.csv	Intel Xeon Platinum 8573C / Linux	12	T8	yes
-M007	Replay keys	7	keys	7	DBLP 5 2048 / K	checks/current.csv	experiments/truss/costs.csv	Intel Xeon Platinum 8573C / Linux	12	T8	yes
-M008	Gain against faster paired baseline	3.19	x	3.187679253676347	DBLP 5 2048 / gain	checks/current.csv	experiments/truss/costs.csv	Intel Xeon Platinum 8573C / Linux	12	T8	yes
-M009	No dictionary process	25.29	s	25.285603179000002	Pokec Never / wall_seconds	checks/current.csv	experiments/gate/pokec_cost/comparison.csv	Intel Xeon Platinum 8573C / Linux	11	S21	yes
-M010	BIT process	27.20	s	27.202364634000002	Pokec Always / wall_seconds	checks/current.csv	experiments/gate/pokec_cost/comparison.csv	Intel Xeon Platinum 8573C / Linux	11	S21	yes
+CP1023	Native directed Pokec input	30.62	million arcs	30.622564	30622564 / 10^6	CP0375, CP0311	recursive/results/pokec-graph.json	Intel Xeon Platinum 8573C	11	Native arcs under nested roles.	no
+M005	Eligible pairs	2,096,128	pairs	2096128	DBLP 5 2048 / pairs	checks/current.csv	experiments/truss/costs.csv	Intel Xeon Platinum 8573C / Linux	12	T8	no
+M006	Interacting pairs	7	pairs	7	DBLP 5 2048 / Q	checks/current.csv	experiments/truss/costs.csv	Intel Xeon Platinum 8573C / Linux	12	T8	no
+M007	Replay keys	7	keys	7	DBLP 5 2048 / K	checks/current.csv	experiments/truss/costs.csv	Intel Xeon Platinum 8573C / Linux	12	T8	no
+M008	Gain against faster paired baseline	3.19	x	3.187679253676347	DBLP 5 2048 / gain	checks/current.csv	experiments/truss/costs.csv	Intel Xeon Platinum 8573C / Linux	12	T8	no
+M009	No dictionary process	25.29	s	25.285603179000002	Pokec Never / wall_seconds	checks/current.csv	experiments/gate/pokec_cost/comparison.csv	Intel Xeon Platinum 8573C / Linux	11	S21	no
+M010	BIT process	27.20	s	27.202364634000002	Pokec Always / wall_seconds	checks/current.csv	experiments/gate/pokec_cost/comparison.csv	Intel Xeon Platinum 8573C / Linux	11	S21	no
 M011	Directory layout size ratio	10.75	x	10.749459264447317	Pokec 8 / ratio	checks/current.csv	directory/results/capacity.csv	Intel Xeon Platinum 8573C / Linux	9	T5b	yes
-M012	Reduction in first process session	20.91	%	20.914643797934296	Pokec 8 / wall1_reduction_pct	checks/current.csv	directory/results/summary.csv	Intel Xeon Platinum 8573C / Linux	8	7.1	yes
+M012	Reduction in first process session	20.91	%	20.914643797934296	Pokec 8 / wall1_reduction_pct	checks/current.csv	directory/results/summary.csv	Intel Xeon Platinum 8573C / Linux	8	7.1	no

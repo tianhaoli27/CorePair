@@ -1,4 +1,4 @@
-// Independent oracle: literal queue-based peeling, no factorization, no X14 headers.
+// Independent oracle using queue-based peeling.
 #include <algorithm>
 #include <array>
 #include <cassert>

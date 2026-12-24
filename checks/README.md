@@ -1,16 +1,27 @@
 # Reading the evidence
 
-[The current map](publication.json) provides pagination. [Current measurements](current.csv) and [abstract evidence](abstract-evidence.tsv) use the paired runs reported in the paper. The detailed claim ledger and its links keep original comparison IDs and locators so the clock verifier can reproduce each reference run. Measurement page fields are historical locators; citation pages and numbers follow the current article. The old full-signature and ablation process clocks are separate controls described on page 13 of the technical notes. Current article usage takes precedence over those locators.
+The [publication index](publication.json) maps figures and tables to pages. The [measurements](current.csv) and [abstract evidence](abstract-evidence.tsv) identify the runs behind the reported values. The detailed claim ledger and its links keep original comparison IDs and locators so the clock verifier can reproduce each reference run. Measurement page fields are historical locators; citation pages and numbers follow the current article. Page 13 of the technical notes describes the full-signature and ablation timings as separate controls.
 
-# Evidence resolution
+## Numerical claims in the abstract
+
+| Claim | Reported value | Evidence |
+| --- | --- | --- |
+| Orkut 8-core candidate pairs | 6.74 quadrillion | CP1016, choose two of 116,065,583 edges |
+| Orkut interacting pairs | 1.48 million | CP0127, Table 4, 1,479,233 pairs |
+| AstroPh 50-core silent stars and interacting pairs | 44 stars covering 56,100 pairs | [Figure 4d](current.csv), AstroPh 50 symbolic S and L keys, [cut measurements](../experiments/cut/summary.csv) |
+| Pokec 8-core index size ratio | 10.75 | M011, Table 5b |
+| Orkut core vertices | 2.77 million | CP0121, Table 4, 2,767,105 vertices |
+| Orkut complete pass | 12.55 seconds | CP1021, Table 4, 12.547 seconds |
+
+## Evidence resolution
 
 [Publication index](publication.json) gives the SHA-256 of each PDF, each figure and table page, and the pages where the numbered results start. The article digest identifies the separately distributed PDF. To compare an article file, run `python3 -B scripts/verify_publication.py ARTICLE.pdf`. Running the command without a filename checks the local technical notes, citation list and exhibit locations. Pass `--sources SOURCE.zip` to authenticate the separately distributed LaTeX archive. The citation index preserves BibTeX field spelling and markup.
 
-Use the 1,016 [claim IDs](claim-evidence.csv) to join [local file references](ledger-links.csv) on `id`. Multiple direct paths are separated by a vertical bar. The [exhibit map](exhibits.csv) identifies members within the two historical ZIPs. In compact source descriptions, `core/` denotes the repository root, `history/legacy/` denotes the legacy section in the census archive, and `exhibits/pairs.csv` denotes [pairs.csv](pairs.csv).
+Use the 1,021 [claim IDs](claim-evidence.csv) to join [local file references](ledger-links.csv) on `id`. Multiple direct paths are separated by a vertical bar. The [exhibit map](exhibits.csv) identifies members within the two historical ZIPs. In compact source descriptions, `core/` denotes the repository root, `history/legacy/` denotes the legacy section in the census archive, and `exhibits/pairs.csv` denotes [pairs.csv](pairs.csv).
 
-- [Source digests](source-code.sha256) identify the included typesetting fragments. The integrity check authenticates the included diagrams and typesetting fragments. [Citation entries](citations.tsv) record 42 references, with BibTeX fields and stable claim IDs.
+- [Source digests](source-code.sha256) identify the included typesetting fragments. The integrity check authenticates the included diagrams and typesetting fragments. [Citation entries](citations.tsv) record 47 references, with BibTeX fields and stable claim IDs.
 - [Table cells](table-cells.tsv) and [independent calculations](table-source-checks.tsv) cover 284 values in Tables 2–7, 9 and S1. Table 1 gives analytical bounds. Table S2 uses the ordered [sampling calculation](../sampling/scripts/table.py). The two [Amazon controls](../EXHIBITS.md#controls) use their own raw-data check.
-- [Measurements](measurements.tsv), [summary measurements](abstract-evidence.tsv) and [platform pairs](pairs.csv) specify row selections, units and cohorts. The 126 measurement selectors preserve the historical input cohorts. Their page references predate the current layout. Use the summary for the current abstract and current.csv for the added comparisons. Of 137 [input mappings](raw-sources.tsv), 121 are byte matches. The other records use portable command roots or neutral source labels. Their measured values and record order are preserved. Nine logical reference paths use the validation store.
+- [Measurements](measurements.tsv), [summary measurements](abstract-evidence.tsv) and [platform pairs](pairs.csv) specify row selections, units and cohorts. The 126 measurement selectors preserve the historical input cohorts. Their page references predate the current layout. The summary retains all twelve measurements. Its `in_abstract` column marks the three rows cited in the abstract. The table above maps all numerical claims in the abstract to their sources. Of 137 [input mappings](raw-sources.tsv), 121 are byte matches. The other records use portable command roots or neutral source labels. Their measured values and record order are preserved. Nine logical reference paths use the validation store.
 - The [initial control summary](../recursive/results/initial-control.csv) provides 67 historical comparison rows and their upstream digests. The article uses the subsequent complete signed and core-bank receipts. Keep the cohorts distinct.
 - The [clock replay](../experiments/provenance/verify.sh) retains the original ledger inputs in its [ledger snapshot](../experiments/provenance/ledger/) and checks that the referenced current claims and links agree. The [record identity map](../provenance/record-identities.tsv) lists the input and distributed digests of data files and process streams. The original build identities accompany the distributed counterparts in [build metadata](../provenance/build.json) and [driver metadata](../provenance/distributed-drivers.json).
 

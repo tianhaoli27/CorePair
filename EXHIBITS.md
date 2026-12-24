@@ -1,6 +1,6 @@
 # Exhibit index
 
-Each entry gives the manuscript location, data, driver, clock, expected result and check. The [CSV](checks/exhibits.csv) lists the same 45 entries for scripted use. Paths use the repository root. A name after `!` denotes a member of the preceding ZIP. The archive remains unopened until a check needs it.
+Each entry gives the manuscript location, data, driver, clock, expected result and check. The [main index](checks/exhibits.csv) lists 44 figures and tables in the article and technical notes. The [supplemental index](checks/supplemental-exhibits.csv) covers the protection plot. Paths use the repository root. A name after `!` denotes a member of the preceding ZIP. The archive remains unopened until a check needs it.
 
 [Technical and Reproducibility Notes](docs/technical_notes.pdf) · [Amazon controls](#controls) · [Claim index](checks/claim-evidence.csv)
 
@@ -135,7 +135,7 @@ Run each shared command once. Rendering creates all figures, a standalone PDF of
 - **Expected**  `figures/09_directed.pdf` — Median reversal, two validation grids, fan-out and 16 cumulative requests.
 - **Verification**  Run `python3 -B scripts/verify_grid.py` to reconstruct the marked reversals and the tested grid points. Check fan-out and index outputs separately.
 
-The diamonds locate intervals in which median wall times reverse order. For the [two-cohort check](checks/README.md#bank-densities-in-figure-9), the suffix consists of Epinions 5%, 7.5% and 10%, and Bitcoin OTC 20% and 25%.
+The diamonds locate intervals in which median wall times reverse order. For the [two-cohort check](checks/README.md#bank-densities-in-figure-8), the suffix consists of Epinions 5%, 7.5% and 10%, and Bitcoin OTC 20% and 25%.
 
 <a id="t1"></a>
 
