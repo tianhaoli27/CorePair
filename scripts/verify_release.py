@@ -100,7 +100,7 @@ def index():
         assert (r['kind'],r['page'])==(by_id[r['id']]['kind'],by_id[r['id']]['page'])
         for p in r['local_files'].split('|'):assert (R/p).is_file(),p
     ex=tab('checks/exhibits.csv',',')
-    assert {x['display'] for x in ex}=={prefix+str(i+1) for prefix,num in [('F',9),('T',9),('FS',3),('TS',24)] for i in range(num)}
+    assert {x['display'] for x in ex}=={prefix+str(i+1) for prefix,num in [('F',8),('T',9),('FS',3),('TS',24)] for i in range(num)}
     for r in ex:
         for f in ['evidence','source','expected_file']:
             for k in r[f].split('|'):

@@ -1,26 +1,25 @@
 {
   "article": {
     "title": "CorePair: Factorizing Pair Supports for Second-Order Deletion Queries",
-    "sha256": "298a075c81505f539d6efdf3424ad011e134cb64700bba82c4c38a3cd4c3cf2f",
+    "sha256": "18220c4c44516ffe632e0dce66150a883c3cef50d25d308d128c2c2f01c68bf7",
     "pages": 14,
     "displays": {
       "F1": 2,
       "F2": 3,
-      "T1": 4,
-      "T2": 6,
       "F3": 6,
-      "T3": 6,
       "F4": 7,
-      "T4": 7,
       "F5": 8,
       "F6": 8,
+      "F7": 10,
+      "F8": 12,
+      "T1": 4,
+      "T2": 6,
+      "T3": 6,
+      "T4": 7,
       "T5": 9,
       "T6": 9,
       "T7": 9,
-      "F7": 10,
-      "F8": 10,
       "T8": 12,
-      "F9": 12,
       "T9": 12
     },
     "numbered_results": {
@@ -40,18 +39,18 @@
       13,
       14
     ],
-    "citation_keys": 42,
+    "citation_keys": 47,
     "algorithms": {
       "1": 4,
       "2": 4
     },
     "file": "CorePair_PVLDB2027.pdf",
     "body_pages": 12,
-    "citation_groups": 46,
-    "max_citation_group": 2
+    "citation_groups": 48,
+    "max_citation_group": 4
   },
-  "sources_sha256": "74aaa43d6c8646eeb7f902695970de8967b31d93e4827cdb5d94cc0b8a255d13",
-  "source_package_sha256": "d6319fb6f9fa1f55ec41b0b3c6603824a3a0ca3cbf8cd4470b7c1ba1f56679bc",
+  "sources_sha256": "6b8f99cc436627eaa276049a6cb4b64aef984c267f593b6e55b2baeaeefbd904",
+  "source_package_sha256": "88678993821060a2378a2500c5b73f34a39788dfa723cd6cae5db7be1ee5bd6f",
   "technical_notes": {
     "file": "docs/technical_notes.pdf",
     "sha256": "231b232eed09a9382281acff99333c434177fa73dfe9f60fb8173bb6e03e018f",
@@ -88,8 +87,8 @@
     "title": "CorePair: Technical and Reproducibility Notes"
   },
   "source_package_file": "CorePair_LaTeX.zip",
-  "bibliography_sha256": "8c68eacab89b333cb7b719738f1edd41a65fa33f3e6ce3bf2289cb19fb7d389d",
-  "citation_index_sha256": "d3a839bafe2013190cb97b18adc2c744e8fdaa21b88ab0c54082de9f39575818",
+  "bibliography_sha256": "1781a9f1a215b54de9ce52ab7b9995ab543590f1459dd8514a8f8d47a19f92cb",
+  "citation_index_sha256": "74a3af20059ce172971ccfb704385d0754ec4a6af994a9a9e063527159744b73",
   "ledger": {
     "noncitation_id_ranges": [
       [
@@ -103,7 +102,7 @@
     ],
     "kind_counts": {
       "Abstract": 15,
-      "Citation": 42,
+      "Citation": 47,
       "Controlled": 15,
       "Core": 37,
       "Example": 5,
@@ -118,7 +117,7 @@
       "Trace": 5,
       "Validation": 2
     },
-    "claim_sha256": "286a93df9ccb33e5491a5edd993b889f15a4c7cbc051a82e8a370c18e559afe3",
-    "links_sha256": "0edfbf1364b1904c5daf8aaed0825179c2f030682e05fb92954383431cb9e02e"
+    "claim_sha256": "9e7b6977ee7601eb9f2687a09b3cf8c3e903bef4ff1aec16c99bece526d4e18d",
+    "links_sha256": "e21434937c8367656df30652a01918f59b48b398cb603284308b1705bce80963"
   }
 }

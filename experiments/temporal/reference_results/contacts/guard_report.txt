@@ -1,0 +1,10 @@
+adaptive_office 1 alpha {-1: np.int64(19), 0: np.int64(4)} H 28.58 A 24.59 baseline 20.78 24.43 train >= both 23 held >= both 23
+adaptive_office 5 alpha {-1: np.int64(13), 0: np.int64(10)} H 40.92 A 51.83 baseline 32.31 52.0 train >= both 23 held >= both 18
+adaptive_school 1 alpha {-1: np.int64(10), 0: np.int64(4), 50: np.int64(1)} H 86.93 A 65.09 baseline 83.28 64.46 train >= both 15 held >= both 14
+adaptive_school 5 alpha {-1: np.int64(9), 0: np.int64(5), 25: np.int64(1)} H 96.26 A 96.49 baseline 92.66 95.43 train >= both 15 held >= both 14
+fixed_office 1 alpha {-1: np.int64(9), 0: np.int64(2)} H 18.82 A 26.93 baseline 15.4 26.85 train >= both 11 held >= both 11
+fixed_office 5 alpha {-1: np.int64(6), 0: np.int64(5)} H 30.42 A 52.4 baseline 25.1 52.54 train >= both 11 held >= both 8
+fixed_school 1 alpha {-1: np.int64(12), 0: np.int64(3)} H 58.03 A 71.81 baseline 56.39 70.99 train >= both 15 held >= both 15
+fixed_school 5 alpha {-1: np.int64(9), 0: np.int64(6)} H 80.66 A 98.04 baseline 69.51 98.01 train >= both 15 held >= both 15
+college 1 alpha {0: np.int64(22), -1: np.int64(18)} H 13.76 A 15.88 baseline 10.84 16.33 train >= both 40 held >= both 30
+college 5 alpha {0: np.int64(29), -1: np.int64(11)} H 28.62 A 45.5 baseline 23.07 45.27 train >= both 40 held >= both 32

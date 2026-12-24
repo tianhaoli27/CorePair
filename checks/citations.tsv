@@ -9,35 +9,40 @@ number	key	citation_count	reference_page	evidence_id	title	author	year	doi
 8	datalog	1	13	CP0931	Circuits for {Datalog} Provenance	Daniel Deutch and Tova Milo and Sudeepa Roy and Val Tannen	2014	10.5441/002/icdt.2014.22
 9	FanKoutrisRoy2025	1	13	CP0932	{Circuits and Formulas for Datalog over Semirings}	Fan, Austen Z. and Koutris, Paraschos and Roy, Sudeepa	2025	10.1145/3725230
 10	FanWW2013	2	13	CP0933	{Incremental graph pattern matching}	Fan, Wenfei and Wang, Xin and Wu, Yinghui	2013	10.1145/2489791
-11	goltsev	1	13	CP0936	{$k$}-Core (Bootstrap) Percolation on Complex Networks: Critical Phenomena and Nonlocal Effects	Goltsev, A. V. and Dorogovtsev, S. N. and Mendes, J. F. F.	2006	10.1103/physreve.73.056101
-12	guo	3	13	CP0937	Parallel Order-Based Core Maintenance in Dynamic Graphs	Guo, Bin and Sekerinski, Emil	2023	10.1145/3605573.3605597
-13	dred	1	13	CP0938	Maintaining Views Incrementally	Ashish Gupta and Inderpal Singh Mumick and V. S. Subrahmanian	1993	10.1145/170035.170066
-14	ht1952	1	13	CP0985	A Generalization of Sampling Without Replacement from a Finite Universe	Horvitz, D. G. and Thompson, D. J.	1952	10.1080/01621459.1952.10483446
-15	hossain	3	13	CP0941	Quantifying Node-Based Core Resilience	"Hossain, Jakir and Soundarajan, Sucheta and Sar{\i}y{\""u}ce, Ahmet Erdem"	2023	10.1007/978-3-031-43418-1_16
-16	hu	1	13	CP0942	Output-Optimal Algorithms for Join-Aggregate Queries	Xiao Hu	2025	10.1145/3725241
-17	corecause	1	13	CP0943	Explanations for Core Decomposition	Konstantopoulos, Christos and Tsichlas, Konstantinos	2024	10.1007/978-3-031-63219-8_16
-18	flat	1	13	CP0946	The Data World Is Not Flat: Efficient Factorized Execution for Relational Systems	Stefan Lehner and Thomas Neumann	2026	10.14778/3836663.3836669
-19	snap	2	13	CP0947	{SNAP} Datasets: {Stanford} Large Network Dataset Collection	Leskovec, Jure and Krevl, Andrej	2014	
-20	lv2024	1	13	CP0952	Targeted {$k$}-Node Collapse Problem: Towards Understanding the Robustness of Local {$k$}-Core Structure	Lv, Yuqian and Zhou, Bo and Wang, Jinhuan and Xuan, Qi	2024	10.1016/j.physa.2024.129732
-21	MakhijaGatterbauer2025	1	13	CP0953	{Is Integer Linear Programming All You Need for Deletion Propagation? A Unified and Practical Approach for Generalized Deletion Propagation}	Makhija, Neha and Gatterbauer, Wolfgang	2025	10.14778/3742728.3742756
-22	medya	1	13	CP0956	A Game Theoretic Approach for Core Resilience	Medya, Sourav and Ma, Tianyi and Silva, Arlei and Singh, Ambuj	2020	10.24963/ijcai.2020/480
-23	meliou	1	13	CP0957	The Complexity of Causality and Responsibility for Query Answers and non-Answers	Alexandra Meliou and Wolfgang Gatterbauer and Katherine F. Moore and Dan Suciu	2010	10.14778/1880172.1880176
-24	fade	1	13	CP0960	{FaDE}: More Than a Million What-ifs Per Second	Haneen Mohammed and Alexander Yao and Charlie Summers and Hongbin Zhong and Gromit Yeuk-Yin Chan and Subrata Mitra and Lampros Flokas and Eugene Wu	2024	10.14778/3717755.3717757
-25	niedermeier	1	13	CP0961	Depth-Bounded Search Trees	Rolf Niedermeier	2006	10.1093/acprof:oso/9780198566076.003.0008
-26	olteanu2012factorised	1	13	CP0962	Factorised Representations of Query Results: Size Bounds and Readability	Dan Olteanu and Jakub Z{\'a}vodn{\'y}	2012	10.1145/2274576.2274607
-27	peng	1	13	CP0963	Efficient Probabilistic {$k$}-Core Computation on Uncertain Graphs	Peng, You and Zhang, Ying and Zhang, Wenjie and Lin, Xuemin and Qin, Lu	2018	10.1109/ICDE.2018.00110
-28	atlas	1	13	CP0964	An Atlas of Graphs	Read, Ronald C. and Wilson, Robin J.	1998	10.1093/oso/9780198532897.001.0001
-29	streaming	1	13	CP0965	Streaming Algorithms for {$k$}-Core Decomposition	"Sar{\i}y{\""u}ce, Ahmet Erdem and Gedik, Bu{\u{g}}ra and Jacques-Silva, Gabriela and Wu, Kun-Lung and {\c{C}}ataly{\""u}rek, {\""U}mit V."	2013	10.14778/2536336.2536344
-30	seidman	1	13	CP0967	Network Structure and Minimum Degree	Seidman, Stephen B.	1983	10.1016/0378-8733(83)90028-x
-31	faulttree	2	13	CP0969	Fault Tree Handbook with Aerospace Applications	Michael Stamatelatos and William Vesely and Joanne Dugan and Joseph Fragola and Minarick, III, Joseph and Jan Railsback	2002	
-32	pokec	2	13	CP0970	{Pokec} social network	{Stanford Network Analysis Project}	[n.d.]	
-33	collapser	1	13	CP0971	Discovering Group Collapser for Network Resilience	Guozhang Sun and Haoyuan Wang and Yuhai Zhao and Zhengkui Wang and Yuan Li and Xingwei Wang	2025	10.1145/3746252.3761073
-34	anchor	1	13	CP0972	Optimizing Network Resilience via Vertex Anchoring	Siyi Teng and Jiadong Xie and Fan Zhang and Can Lu and Juntao Fang and Kai Wang	2024	10.1145/3589334.3645465
-35	rbo	1	13	CP0973	A Similarity Measure for Indefinite Rankings	Webber, William and Moffat, Alistair and Zobel, Justin	2010	10.1145/1852102.1852106
-36	xiao	1	13	CP0974	Efficient Similarity Joins for Near Duplicate Detection	Xiao, Chuan and Wang, Wei and Lin, Xuemin and Yu, Jeffrey Xu	2008	10.1145/1367497.1367516
-37	communities	2	13	CP0976	Defining and Evaluating Network Communities Based on Ground-Truth	Yang, Jaewon and Leskovec, Jure	2012	10.1109/icdm.2012.138
-38	ffx	1	13	CP0977	Factorized and Vectorized Execution: Optimizing Analytical and Semantic Queries over Relations	Sunny Yasser and Anas Dorbani and Amine Mhedhbi	2026	10.1145/3802055
-39	collapsed	1	13	CP0979	Finding Critical Users for Social Network Engagement: The Collapsed {$k$}-Core Problem	Zhang, Fan and Zhang, Ying and Qin, Lu and Zhang, Wenjie and Lin, Xuemin	2017	10.1609/aaai.v31i1.10482
-40	order	2	13	CP0980	A Fast Order-Based Approach for Core Maintenance	Zhang, Yikai and Yu, Jeffrey Xu and Zhang, Ying and Qin, Lu	2017	10.1109/icde.2017.93
-41	zhu	2	14	CP0983	{$K$}-core Minimization: An Edge Manipulation Approach	Zhu, Weijie and Chen, Chen and Wang, Xiaoyang and Lin, Xuemin	2018	10.1145/3269206.3269254
-42	truss	1	14	CP0984	Pivotal Relationship Identification: The {K-Truss} Minimization Problem	Weijie Zhu and Mengqi Zhang and Chen Chen and Xiaoyang Wang and Fan Zhang and Xuemin Lin	2019	10.24963/ijcai.2019/677
+11	gemmetto	1	13	CP1037	Mitigation of Infectious Disease at School: Targeted Class Closure vs School Closure	Valerio Gemmetto and Alain Barrat and Ciro Cattuto	2014	10.1186/s12879-014-0695-9
+12	genois	1	13	CP1038	Data on Face-to-Face Contacts in an Office Building Suggest a Low-Cost Vaccination Strategy Based on Community Linkers	Mathieu G{\'e}nois and Christian L. Vestergaard and Julie Fournet and Andr{\'e} Panisson and Isabelle Bonmarin and Alain Barrat	2015	10.1017/nws.2015.10
+13	goltsev	1	13	CP0936	{$k$}-Core (Bootstrap) Percolation on Complex Networks: Critical Phenomena and Nonlocal Effects	Goltsev, A. V. and Dorogovtsev, S. N. and Mendes, J. F. F.	2006	10.1103/physreve.73.056101
+14	guo	3	13	CP0937	Parallel Order-Based Core Maintenance in Dynamic Graphs	Guo, Bin and Sekerinski, Emil	2023	10.1145/3605573.3605597
+15	dred	1	13	CP0938	Maintaining Views Incrementally	Ashish Gupta and Inderpal Singh Mumick and V. S. Subrahmanian	1993	10.1145/170035.170066
+16	ht1952	1	13	CP0985	A Generalization of Sampling Without Replacement from a Finite Universe	Horvitz, D. G. and Thompson, D. J.	1952	10.1080/01621459.1952.10483446
+17	hossain	3	13	CP0941	Quantifying Node-Based Core Resilience	"Hossain, Jakir and Soundarajan, Sucheta and Sar{\i}y{\""u}ce, Ahmet Erdem"	2023	10.1007/978-3-031-43418-1_16
+18	hu	1	13	CP0942	Output-Optimal Algorithms for Join-Aggregate Queries	Xiao Hu	2025	10.1145/3725241
+19	corecause	1	13	CP0943	Explanations for Core Decomposition	Konstantopoulos, Christos and Tsichlas, Konstantinos	2024	10.1007/978-3-031-63219-8_16
+20	flat	1	13	CP0946	The Data World Is Not Flat: Efficient Factorized Execution for Relational Systems	Stefan Lehner and Thomas Neumann	2026	10.14778/3836663.3836669
+21	snap	2	13	CP0947	{SNAP} Datasets: {Stanford} Large Network Dataset Collection	Leskovec, Jure and Krevl, Andrej	2014	
+22	lv2024	1	13	CP0952	Targeted {$k$}-Node Collapse Problem: Towards Understanding the Robustness of Local {$k$}-Core Structure	Lv, Yuqian and Zhou, Bo and Wang, Jinhuan and Xuan, Qi	2024	10.1016/j.physa.2024.129732
+23	MakhijaGatterbauer2025	1	13	CP0953	{Is Integer Linear Programming All You Need for Deletion Propagation? A Unified and Practical Approach for Generalized Deletion Propagation}	Makhija, Neha and Gatterbauer, Wolfgang	2025	10.14778/3742728.3742756
+24	mastrandrea	1	13	CP1039	Contact Patterns in a High School: A Comparison between Data Collected Using Wearable Sensors, Contact Diaries and Friendship Surveys	Rossana Mastrandrea and Julie Fournet and Alain Barrat	2015	10.1371/journal.pone.0136497
+25	medya	1	13	CP0956	A Game Theoretic Approach for Core Resilience	Medya, Sourav and Ma, Tianyi and Silva, Arlei and Singh, Ambuj	2020	10.24963/ijcai.2020/480
+26	meliou	1	13	CP0957	The Complexity of Causality and Responsibility for Query Answers and non-Answers	Alexandra Meliou and Wolfgang Gatterbauer and Katherine F. Moore and Dan Suciu	2010	10.14778/1880172.1880176
+27	fade	1	13	CP0960	{FaDE}: More Than a Million What-ifs Per Second	Haneen Mohammed and Alexander Yao and Charlie Summers and Hongbin Zhong and Gromit Yeuk-Yin Chan and Subrata Mitra and Lampros Flokas and Eugene Wu	2024	10.14778/3717755.3717757
+28	niedermeier	1	13	CP0961	Depth-Bounded Search Trees	Rolf Niedermeier	2006	10.1093/acprof:oso/9780198566076.003.0008
+29	olteanu2012factorised	1	13	CP0962	Factorised Representations of Query Results: Size Bounds and Readability	Dan Olteanu and Jakub Z{\'a}vodn{\'y}	2012	10.1145/2274576.2274607
+30	panzarasa	1	13	CP1040	Patterns and Dynamics of Users' Behavior and Interaction: Network Analysis of an Online Community	Pietro Panzarasa and Tore Opsahl and Kathleen M. Carley	2009	10.1002/asi.21015
+31	peng	1	13	CP0963	Efficient Probabilistic {$k$}-Core Computation on Uncertain Graphs	Peng, You and Zhang, Ying and Zhang, Wenjie and Lin, Xuemin and Qin, Lu	2018	10.1109/ICDE.2018.00110
+32	atlas	1	13	CP0964	An Atlas of Graphs	Read, Ronald C. and Wilson, Robin J.	1998	10.1093/oso/9780198532897.001.0001
+33	streaming	1	13	CP0965	Streaming Algorithms for {$k$}-Core Decomposition	"Sar{\i}y{\""u}ce, Ahmet Erdem and Gedik, Bu{\u{g}}ra and Jacques-Silva, Gabriela and Wu, Kun-Lung and {\c{C}}ataly{\""u}rek, {\""U}mit V."	2013	10.14778/2536336.2536344
+34	seidman	1	13	CP0967	Network Structure and Minimum Degree	Seidman, Stephen B.	1983	10.1016/0378-8733(83)90028-x
+35	faulttree	2	13	CP0969	Fault Tree Handbook with Aerospace Applications	Michael Stamatelatos and William Vesely and Joanne Dugan and Joseph Fragola and Minarick, III, Joseph and Jan Railsback	2002	
+36	pokec	2	13	CP0970	{Pokec} social network	{Stanford Network Analysis Project}	[n.d.]	
+37	stehle	1	13	CP1041	High-Resolution Measurements of Face-to-Face Contact Patterns in a Primary School	Juliette Stehl{\'e} and Nicolas Voirin and Alain Barrat and Ciro Cattuto and Lorenzo Isella and Jean-Fran{\c c}ois Pinton and Marco Quaggiotto and Wouter Van den Broeck and Corinne R{\'e}gis and Bruno Lina and Philippe Vanhems	2011	10.1371/journal.pone.0023176
+38	collapser	1	13	CP0971	Discovering Group Collapser for Network Resilience	Guozhang Sun and Haoyuan Wang and Yuhai Zhao and Zhengkui Wang and Yuan Li and Xingwei Wang	2025	10.1145/3746252.3761073
+39	anchor	1	13	CP0972	Optimizing Network Resilience via Vertex Anchoring	Siyi Teng and Jiadong Xie and Fan Zhang and Can Lu and Juntao Fang and Kai Wang	2024	10.1145/3589334.3645465
+40	rbo	1	13	CP0973	A Similarity Measure for Indefinite Rankings	Webber, William and Moffat, Alistair and Zobel, Justin	2010	10.1145/1852102.1852106
+41	xiao	1	13	CP0974	Efficient Similarity Joins for Near Duplicate Detection	Xiao, Chuan and Wang, Wei and Lin, Xuemin and Yu, Jeffrey Xu	2008	10.1145/1367497.1367516
+42	communities	2	14	CP0976	Defining and Evaluating Network Communities Based on Ground-Truth	Yang, Jaewon and Leskovec, Jure	2012	10.1109/icdm.2012.138
+43	ffx	1	14	CP0977	Factorized and Vectorized Execution: Optimizing Analytical and Semantic Queries over Relations	Sunny Yasser and Anas Dorbani and Amine Mhedhbi	2026	10.1145/3802055
+44	collapsed	1	14	CP0979	Finding Critical Users for Social Network Engagement: The Collapsed {$k$}-Core Problem	Zhang, Fan and Zhang, Ying and Qin, Lu and Zhang, Wenjie and Lin, Xuemin	2017	10.1609/aaai.v31i1.10482
+45	order	2	14	CP0980	A Fast Order-Based Approach for Core Maintenance	Zhang, Yikai and Yu, Jeffrey Xu and Zhang, Ying and Qin, Lu	2017	10.1109/icde.2017.93
+46	zhu	2	14	CP0983	{$k$}-Core Minimization: An Edge Manipulation Approach	Zhu, Weijie and Chen, Chen and Wang, Xiaoyang and Lin, Xuemin	2018	10.1145/3269206.3269254
+47	truss	1	14	CP0984	Pivotal Relationship Identification: The {$k$}-Truss Minimization Problem	Weijie Zhu and Mengqi Zhang and Chen Chen and Xiaoyang Wang and Fan Zhang and Xuemin Lin	2019	10.24963/ijcai.2019/677

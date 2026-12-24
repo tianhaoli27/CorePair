@@ -1,0 +1,41 @@
+{
+  "repository": "https://github.com/SocioPatterns/sociopatterns.github.io",
+  "inputs": [
+    {
+      "filename": "HighSchool2013_proximity_net.csv.gz",
+      "path": "assets/data/HighSchool2013_proximity_net.csv.gz",
+      "sha256": "ecf4a90312c8d72057f72e936c366b470e63876da7db846300044795f045e2ea",
+      "git_blob_sha": "9ad96b3e331a6744efdf198a1c2c94a0fe6b226d",
+      "source_page": "https://sociopatterns.org/datasets/high-school-contact-and-friendship-networks/",
+      "license": "CC BY-NC-SA 3.0"
+    },
+    {
+      "filename": "primaryschool.csv.gz",
+      "path": "assets/data/primaryschool.csv.gz",
+      "sha256": "5c93d9f5a61ad44b3c90fb5146d42345ae86dd44d77bc5da2461989d3d547fc9",
+      "git_blob_sha": "c87ff47de6ef3154988233b7bb3096c6f0bdaa4c",
+      "source_page": "https://sociopatterns.org/datasets/primary-school-temporal-network-data/",
+      "license": "CC BY-NC-SA 3.0"
+    },
+    {
+      "filename": "workplace_InVS_tij.dat.zip",
+      "path": "assets/data/workplace_InVS_tij.dat.zip",
+      "sha256": "bf818f7e819864e134c90ed82f2cda6ca9d9548d43fe4d05002ac068c91258c0",
+      "git_blob_sha": "268390bf5a3ab81b411a03edb02be59f4f172705",
+      "source_page": "https://sociopatterns.org/datasets/contacts-in-a-workplace/",
+      "license": "CC0 public domain dedication"
+    }
+  ],
+  "college": {
+    "filename": "CollegeMsg.txt",
+    "official": "https://snap.stanford.edu/data/CollegeMsg.html",
+    "official_download": "https://snap.stanford.edu/data/CollegeMsg.txt.gz",
+    "mirror": "https://github.com/aysedeniz09/IntroCSS/blob/main/data/CollegeMsg.txt",
+    "mirror_blob_sha": "1d8b9528bd5eadc787fa9c8991be6b596ada1a31",
+    "official_md5_manifest": "https://github.com/snap-stanford/roland/blob/master/public_dataset_MD5.txt",
+    "md5": "cac6751a872aa91d1d1fe24cede118dd",
+    "sha256": "e00ba2415373dee52c00616065bcceaa4750e78de60d1855c76470600f10740f",
+    "lines": 59835,
+    "citation": "Panzarasa, Opsahl, Carley (2009), doi:10.1002/asi.21015"
+  }
+}

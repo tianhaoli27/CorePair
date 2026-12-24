@@ -957,10 +957,10 @@ CP0971,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript ref
 CP0972,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
 CP0973,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
 CP0974,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
-CP0976,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
-CP0977,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
-CP0979,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
-CP0980,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0976,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0977,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0979,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP0980,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
 CP0983,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
 CP0984,Citation,14,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
 CP0985,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
@@ -1015,3 +1015,8 @@ CP1033,Example,2,checks/figure1.py|checks/figure1.json,Source map
 CP1034,Example,2,checks/figure1.py|checks/figure1.json,Source map
 CP1035,Example,2,checks/figure1.py|checks/figure1.json,Source map
 CP1036,Example,2,checks/figure1.py|checks/figure1.json,Source map
+CP1037,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP1038,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP1039,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP1040,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence
+CP1041,Citation,13,checks/citations.tsv|checks/source-code.sha256,Manuscript reference with local supporting evidence

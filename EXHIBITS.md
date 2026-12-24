@@ -96,9 +96,9 @@ Run each shared command once. Rendering creates all figures, a standalone PDF of
 - **Expected**  `figures/06_reuse.pdf` — Three panels of prefix costs.
 - **Verification**  Check mixed summaries and every plotted prefix in plots/values.json.
 
-<a id="f7"></a>
+<a id="supp-protection"></a>
 
-## Figure 7 · Ranking overlap and endpoint rescues
+## Supplemental exhibit · Ranking overlap and endpoint rescues
 
 §8 · AMD EPYC 9V74 · Linux, C++20, Python, authenticated inputs and rendering stack. Derived rankings and rescues. No timing ratio.
 
@@ -109,9 +109,9 @@ Run each shared command once. Rendering creates all figures, a standalone PDF of
 - **Expected**  `figures/07_protection.pdf` — Jaccard overlap and coverage under the stated pin budget.
 - **Verification**  Rebuild from the two recorded CSVs. Full upstream rerun via bash offline.sh extended.
 
-<a id="f8"></a>
+<a id="f7"></a>
 
-## Figure 8 · A signed-arc counterexample
+## Figure 7 · A signed-arc counterexample
 
 §9.1 · CPU-independent · Python 3.11+, local fixtures and rendering stack. Signed SNAP projection. No timed claim.
 
@@ -122,9 +122,9 @@ Run each shared command once. Rendering creates all figures, a standalone PDF of
 - **Expected**  `figures/08_signature.tex` — Five states at vertex 90.
 - **Verification**  Compare the rebuilt trace byte for byte with both stores.
 
-<a id="f9"></a>
+<a id="f8"></a>
 
-## Figure 9 · Banks, rewrites and reuse
+## Figure 8 · Banks, rewrites and reuse
 
 §9.2 · Intel Xeon Platinum 8573C · Linux, C++20, Python, authenticated inputs and rendering stack. Read each panel from its own cohort. Distinguish compiled and cold sessions.
 

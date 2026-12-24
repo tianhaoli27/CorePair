@@ -1,5 +1,7 @@
 # Additional experiments
 
+
+[Temporal what-if study (§8)](temporal/README.md): recorded configurations, exact checkpoints, timing logs and replay.
 The recorded runs and controls use a Xeon Platinum 8573C. All measurements below are distributed with input and answer fingerprints. The check command rebuilds summaries in a temporary copy. It takes a project checkout as its input and performs no timed graph campaigns.
 
 From the repository root run the following commands.

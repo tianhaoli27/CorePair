@@ -4,6 +4,8 @@
 
 Tianhao Li, Menglu Sun, Qiutong Lyu, Bo Wu, Farhan Ullah and Yue Zhao
 
+Menglu Sun: 1366742@wku.edu.cn
+
 [Technical notes (PDF)](docs/technical_notes.pdf) · [Reproduction guide](REPRODUCIBILITY.md) · [Figures and tables](EXHIBITS.md) · [Experiments](experiments/README.md)
 
 When two edges are deleted from a graph, which vertices or edges disappear only because the deletions occur together? CorePair uses the effects of each single deletion to identify pairs that need joint evaluation. The same index supports weighted counts, queries over a subset of edges and explanations for individual pairs.
@@ -49,6 +51,8 @@ bash offline.sh archives
 
 `bash offline.sh all` runs only `integrity` and `correctness`. To measure performance on your machine, follow the [benchmark instructions](REPRODUCIBILITY.md#performance). The [timing protocol](REPRODUCIBILITY.md#measurement-setup) defines which operations each measurement includes.
 
+The [temporal what-if study](experiments/temporal/README.md) includes the 104 settings, 1,248 exact checkpoints, 18 paired optimizer settings, raw per-case logs, and a replay command.
+
 ## Check the documents
 
 Run `python3 -B scripts/verify_publication.py` to check the technical notes and the [page index](checks/publication.json). The article PDF and LaTeX archive are distributed separately. If you have both, run `python3 -B scripts/verify_publication.py ARTICLE.pdf --sources SOURCE.zip` with their local paths. The [rendering instructions](REPRODUCIBILITY.md#rendering) explain how to rebuild the notes from the [TeX sources](docs/tex/technical_notes.tex), tables and figures.
@@ -62,9 +66,9 @@ Run `python3 -B scripts/verify_publication.py` to check the technical notes and 
 | What changes when the representation is held fixed? | [Fig. 4](EXHIBITS.md#f4), [Table 2](EXHIBITS.md#t2), [Table 3](EXHIBITS.md#t3) | [Fig. S1](EXHIBITS.md#fs1), [Amazon controls](EXHIBITS.md#controls) |
 | What determines capacity across thresholds? | [Fig. 5](EXHIBITS.md#f5), [Table 4](EXHIBITS.md#t4) | [Fig. S2](EXHIBITS.md#fs2), [Fig. S3](EXHIBITS.md#fs3) |
 | When does a persistent index pay for itself? | [Fig. 6](EXHIBITS.md#f6), [Table 5](EXHIBITS.md#t5), [Table 6](EXHIBITS.md#t6) | [Table S1](EXHIBITS.md#ts1), [directory](directory/README.md) and [6,144 pairs](experiments/gs/results/summary.json) |
-| How do protection choices affect other vertices? | [Fig. 7](EXHIBITS.md#f7), [Table 7](EXHIBITS.md#t7) | [Policy check](protection/README.md) |
+| How do protection choices affect other vertices? | [Table 7](EXHIBITS.md#t7) | [Policy check](protection/README.md), [temporal study](experiments/temporal/README.md), [supplemental plot](EXHIBITS.md#supp-protection) |
 | How much work does the truss boundary remove? | [Table 8](EXHIBITS.md#t8) | [Triangle losses](experiments/truss/inventory.csv) and [rollback counts](experiments/truss/costs.csv) |
-| When is sharing safe in a recursive view? | [Fig. 8](EXHIBITS.md#f8), [Fig. 9](EXHIBITS.md#f9), [Table 9](EXHIBITS.md#t9) | [Counterexamples](validation/counterexamples/fixtures.json) |
+| When is sharing safe in a recursive view? | [Fig. 7](EXHIBITS.md#f7), [Fig. 8](EXHIBITS.md#f8), [Table 9](EXHIBITS.md#t9) | [Counterexamples](validation/counterexamples/fixtures.json) |
 
 The [exhibit index](checks/exhibits.csv) lists commands and expected files for each figure and table. Match the `id` column in the [claim ledger](checks/claim-evidence.csv) to the same column in the [file index](checks/ledger-links.csv) to locate the supporting records. See the [source map](checks/README.md) for shared inputs and the [record index](provenance/record-identities.tsv) for file digests.
 
