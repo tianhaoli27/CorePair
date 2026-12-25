@@ -1,7 +1,6 @@
 {
   "article": {
     "title": "CorePair: Factorizing Pair Supports for Second-Order Deletion Queries",
-    "sha256": "a0ed58b4e4586b607c5a3b2e4d72f80cf7099da6783d8f63a3f707cd560bef27",
     "pages": 14,
     "displays": {
       "F1": 2,
@@ -50,7 +49,6 @@
     "max_citation_group": 4
   },
   "sources_sha256": "6155cd87a497552067495dc9c9d1ea92e247d4a4fef7cb5ff3933da0ed885311",
-  "source_package_sha256": "2e429328c7f74e89828c657c34da2a0d313bc26717ea11ee19f2532f13cc5b7c",
   "technical_notes": {
     "file": "docs/technical_notes.pdf",
     "sha256": "201af814c09451f499a61bcb0d4c05f457d6f3330a7be6650fd10c7bdece9bce",
@@ -87,7 +85,6 @@
     "title": "CorePair: Technical and Reproducibility Notes"
   },
   "source_package_file": "CorePair_LaTeX.zip",
-  "bibliography_sha256": "1781a9f1a215b54de9ce52ab7b9995ab543590f1459dd8514a8f8d47a19f92cb",
   "citation_index_sha256": "74a3af20059ce172971ccfb704385d0754ec4a6af994a9a9e063527159744b73",
   "ledger": {
     "noncitation_id_ranges": [

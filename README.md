@@ -53,7 +53,7 @@ The [temporal what-if study](experiments/temporal/README.md) includes the 104 se
 
 ## Check the documents
 
-Run `python3 -B scripts/verify_publication.py` to check the technical notes and the [page index](checks/publication.json). The article PDF and LaTeX archive are distributed separately. If you have both, run `python3 -B scripts/verify_publication.py ARTICLE.pdf --sources SOURCE.zip` with their local paths. The [rendering instructions](REPRODUCIBILITY.md#rendering) explain how to rebuild the notes from the [TeX sources](docs/tex/technical_notes.tex), tables and figures.
+Run `python3 -B scripts/verify_publication.py` to check the technical notes and the [reference page index](checks/publication.json). The article PDF and LaTeX archive are distributed separately and are not pinned by file digests. Optionally run `python3 -B scripts/verify_publication.py ARTICLE.pdf --sources SOURCE.zip` to compare their references with the recorded index and their citation groups with each other. The page index describes the reference layout, not every manuscript revision. The [rendering instructions](REPRODUCIBILITY.md#rendering) explain how to rebuild the notes from the [TeX sources](docs/tex/technical_notes.tex), tables and figures.
 
 ## Find a result
 

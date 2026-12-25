@@ -1,6 +1,6 @@
 # Reading the evidence
 
-The [publication index](publication.json) maps figures and tables to pages. The [measurements](current.csv) and [abstract evidence](abstract-evidence.tsv) identify the runs behind the reported values. The detailed claim ledger and its links keep original comparison IDs and locators so the clock verifier can reproduce each reference run. Measurement page fields are historical locators; citation pages and numbers follow the current article. Page 13 of the technical notes describes the full-signature and ablation timings as separate controls.
+The [publication index](publication.json) maps figures and tables to pages. The [measurements](current.csv) and [abstract evidence](abstract-evidence.tsv) identify the runs behind the reported values. The detailed claim ledger and its links keep original comparison IDs and locators so the clock verifier can reproduce each reference run. Measurement page fields are historical locators; citation pages and numbers follow the reference article. Page 13 of the technical notes describes the full-signature and ablation timings as separate controls.
 
 ## Numerical claims in the abstract
 
@@ -15,7 +15,7 @@ The [publication index](publication.json) maps figures and tables to pages. The 
 
 ## Evidence resolution
 
-[Publication index](publication.json) gives the SHA-256 of each PDF, each figure and table page, and the pages where the numbered results start. The article digest identifies the separately distributed PDF. To compare an article file, run `python3 -B scripts/verify_publication.py ARTICLE.pdf`. Running the command without a filename checks the local technical notes, citation list and exhibit locations. Pass `--sources SOURCE.zip` to authenticate the separately distributed LaTeX archive. The citation index preserves BibTeX field spelling and markup.
+[Publication index](publication.json) records the technical notes digest and the reference locations of displays and numbered results. The separately distributed article and LaTeX archive have no fixed file digests in this repository. To compare an article file against the reference layout and bibliography, run `python3 -B scripts/verify_publication.py ARTICLE.pdf`. Running the command without a filename checks the local technical notes, citation list and exhibit locations. Pass `--sources SOURCE.zip` to check the archive and bibliography; when both files are supplied their citation groups must agree. Citation frequencies are allowed to change. The citation index preserves the reference BibTeX spelling and markup.
 
 Use the 1,021 [claim IDs](claim-evidence.csv) to join [local file references](ledger-links.csv) on `id`. Multiple direct paths are separated by a vertical bar. The [exhibit map](exhibits.csv) identifies members within the two historical ZIPs. In compact source descriptions, `core/` denotes the repository root, `history/legacy/` denotes the legacy section in the census archive, and `exhibits/pairs.csv` denotes [pairs.csv](pairs.csv).
 
@@ -38,4 +38,4 @@ Use the 1,021 [claim IDs](claim-evidence.csv) to join [local file references](le
 | Directed experiment source archive, SHA-256 | `9113791d120032b28db9d000caaec5e94c28bd9e2a68471a77ce0d3c8fb16188` |
 | Controlled experiment source archive, SHA-256 | `9f29f52076046ea7ab2ef49c3c23c87bf96672da74fa4837e01d447081788242` |
 
-The original protection plot remains as a supplemental exhibit. The article display and citation indices refer to the final article; the unchanged legacy measurement ledger retains historical record locators. The temporal checkpoint ledger is at [experiments/temporal](../experiments/temporal/README.md).
+The original protection plot remains as a supplemental exhibit. The article display and citation indices refer to the reference article; the unchanged legacy measurement ledger retains historical record locators. The temporal checkpoint ledger is at [experiments/temporal](../experiments/temporal/README.md).
