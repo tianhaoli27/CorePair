@@ -7,7 +7,7 @@ from itertools import product
 from collections import Counter
 
 if not __debug__:raise SystemExit('Verification requires Python assertions. Disable -O.')
-SOURCE_DIGEST='766cec879bfbdf2c7e5391f82b6d9a038e20cc40bf4d56647face66c2dd26d1f'
+SOURCE_DIGEST='e23a03c2d69f12e0f472ffb2748d23c41f8413e930ac036246cd04e72ad94e6a'
 ROOT=Path(__file__).resolve().parent
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('--base',type=Path,default=ROOT.parent/'base',help='Project root or artifact ZIP')
@@ -228,7 +228,7 @@ paired(T,'B',AB['B'],'A',AB['A'],['wall','kernel','setup','query','load','core',
 # Independent reconstruction of the four matched F/S contexts on the same 1,024-edge bank.
 T='dblp10_focus'
 V='validation/'
-scan_driver('EXHIBITS.md',['§4.3 · Intel Xeon Platinum 8573C'])
+scan_driver('EXHIBITS.md',['§4.1 · Intel Xeon Platinum 8573C'])
 scan_driver(V+'scripts/build.sh',['-DFOCAL','-std=c++20 -O3'])
 scan_driver(V+'scripts/decouple.py',['62819','-1,5','taskset','time.perf_counter()'])
 scan_driver(V+'src/focal.inc',['z.size()<1024','g.degree(v)==k+1','g.degree(x.v)>k'])

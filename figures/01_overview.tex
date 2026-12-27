@@ -1,95 +1,141 @@
-% H is K_{2,4} on {v,x} and {a,w,y,b}, with the path a--w--y--b.
-% The two degree-3 vertices have disjoint active groups. Edge e is vy.
-% The displayed products are individual examples, not totals over all keys.
-% The graph, postings, and supports can be checked with checks/figure1.py.
-\begin{tikzpicture}[x=1bp,y=-1bp,inner sep=0pt,outer sep=0pt,
-    text=black!93,font=\small,
-    coltitle/.style={font=\bfseries},
-    minor/.style={font=\small\sffamily},
-    rule/.style={draw=black!73,line width=.65pt},
-    link/.style={rule,-{Stealth[length=3.9bp,width=3.7bp]}},
-    live/.style={draw=CPblue,line width=.8pt},
-    quiet/.style={draw=black!77,line width=.72pt,dash pattern=on 2.2pt off 1.5pt},
-    vertex/.style={circle,fill=white,draw=black!80,line width=.7pt,
-                    minimum size=11.2bp,font=\normalsize},
-    ve/.style={vertex,draw=CPblue,text=CPblue}]
-\path[use as bounding box] (0,0) rectangle (504,131);
-% Shared headings follow the objects that are represented at each step.
-\node[coltitle] at (46,6){3-core $H$, $D=E(H)$};
-\node[coltitle] at (161,6){Inverted postings};
-\node[coltitle] at (288,6){Disjoint $\pairview$ supports};
-\node[coltitle] at (442,6){Access plans};
-\foreach \lft/\rgt in {1/91,113/209,232/344,380/503}
-  \draw[rule] (\lft,14)--(\rgt,14);
-% Active edges touch a or b. All five remaining edges are silent.
-\coordinate (v) at (46,27);
-\coordinate (x) at (46,77);
-\coordinate (a) at (8,52);
-\coordinate (w) at (33,52);
-\coordinate (y) at (59,52);
-\coordinate (b) at (84,52);
-\draw[quiet] (v)--(w)--(x)--(y)--cycle (w)--(y);
+% CorePair overview: 9 deletion pairs -> 1 shared cascade -> 36 excess rows.
+% Unified edge semantics: solid navy = active intact, thin solid slate = silent intact.
+\begin{tikzpicture}[x=1bp,y=-1bp,inner sep=0pt,outer sep=0pt,font=\small\sffamily,
+ text=CPink,
+ ptitle/.style={font=\footnotesize\sffamily\bfseries,anchor=west},
+ silent/.style={CPslate!50,line width=.65bp},
+ live/.style={CPblue,line width=1.2bp},
+ pt/.style={circle,fill=white,draw=CPslate!80,minimum size=11.5bp,line width=.7bp,font=\footnotesize},
+ surv/.style={pt,draw=CPteal,fill=CPteal!12,text=CPteal,line width=.85bp},
+ actv/.style={pt,draw=CPblue,fill=CPblue,text=white,line width=.85bp},
+ flow/.style={CPink!80,line width=.85bp,-{Stealth[length=4bp,width=3.2bp]}}]
+\path[use as bounding box] (0,0) rectangle (505,116);
+
+% =========================================================================
+% STAGE 1: Single deletions (light flanking module)  [x: 0..102]
+% =========================================================================
+\draw[draw=CPslate!35,line width=.5pt,fill=white,rounded corners=1.2bp] (0,0) rectangle (102,116);
+\draw[CPslate!80,line width=1.2pt] (0,0.6)--(102,0.6);
+\node[ptitle,text=CPink] at (5,8.5){1\enspace Single deletions};
+\draw[CPgrid,line width=.5pt] (4,16)--(98,16);
+
+% Subtle active-group halos
+\fill[CPblue!6,rounded corners=3.5bp] (5,25) rectangle (36,83);
+\fill[CPblue!6,rounded corners=3.5bp] (66,25) rectangle (97,83);
+
+\coordinate (v) at (51,31);
+\coordinate (x) at (51,77);
+\coordinate (a) at (13,54);
+\coordinate (w) at (38,54);
+\coordinate (y) at (64,54);
+\coordinate (b) at (89,54);
+
+% Unified edge semantics: silent = thin solid gray (NO dashes!), active = bold solid navy
+\draw[silent] (v)--(w)--(x)--(y)--cycle (w)--(y);
 \draw[live] (v)--(a)--(x) (a)--(w) (v)--(b)--(x) (b)--(y);
-\foreach \p in {a,b} \node[ve] at (\p){$\p$};
-\foreach \p in {v,x,w,y} \node[vertex] at (\p){$\p$};
-\node[text=CPblue] at (13,34){$D_i$};
-\node[text=CPblue] at (79,34){$D_j$};
-\node at (56.5,39){$e$};
-\node at (72,23){$s_v=1$};
-\draw[live] (2,95)--(13,95);
-\node[minor,anchor=west] at (16,95){active};
-\draw[quiet] (51,95)--(62,95);
-\node[minor,anchor=west] at (65,95){silent};
-\draw[link] (94,52)--(110,52);
-% Only the two rows that yield the same AA key are shown.
-\node at (119,24){$u$};
-\node at (143,24){$L_i(u)$};
-\node at (174,24){$L_j(u)$};
-\node at (202,24){$s_u$};
-\draw[rule] (113,31)--(209,31);
-\foreach \u/\cy in {v/40,x/55}{
-  \node at (119,\cy){$\u$};
-  \node[text=CPblue] at (143,\cy){$\{a\}$};
-  \node[text=CPblue] at (174,\cy){$\{b\}$};
-  \node at (202,\cy){$1$};
-  \draw[rule] (209,\cy)--(218,\cy);}
-\draw[link] (218,55)--(218,40)--(230,40);
-\draw[rule] (113,63)--(209,63);
-\node at (161,76){$\lvert L_i(v)\cup L_j(v)\rvert={\color{CPred}2>s_v}$};
-\node at (161,94){Two hits, one key $(i,j)$};
-% A size is associated with one factor and counts input pairs.
-\node[minor] at (241,24){Type};
-\node[minor] at (285,24){Example factor};
-\node[minor] at (335,24){Pairs};
-\draw[rule] (232,31)--(344,31);
-\foreach \kind/\cy/\ct in {AA/40/9,AS/55/3,SS/71/1}{
-  \node[minor] at (241,\cy){\kind};
-  \node at (335,\cy){$\ct$};}
-\node at (277,40){$({\color{CPblue}D_i}\odot{\color{CPblue}D_j})$};
-\node at (277,55){$({\color{CPblue}D_i}\odot\{e\})$};
-\node at (277,71){$\binom{S_v}{2}$};
-\foreach \cy/\outset in {40/X_{ij},55/X_{ie},71/C_v}
-  \node[anchor=west] at (299,\cy){$\times\;{\color{CPred}\outset}$};
-\draw[rule] (232,81)--(344,81);
-\draw[rule,densely dashed] (288,81)--(288,88);
-\node at (288,96){\S\ref{sec:views}\enspace Conjunctive witnesses $(F_e,D_e)$};
-% A single relation serves three access paths. Only B exports to C.
-\draw[rule] (348,34)--(352,34)--(352,77)--(348,77)
-            (352,55.5)--(365,55.5) (365,29)--(365,85);
-\foreach \cy in {29,55.5,85}
-  \draw[link] (365,\cy)--(378,\cy);
-\foreach \plan/\liney/\desc/\task in
- {A/29/Residual aggregation/Weighted census,
-  B/55.5/Implicit CSR join/Restricted bank,
-  C/85/Persistent index/Reweight and explain}{
-  \node[anchor=west,font=\small\bfseries] at (381,\liney){Plan \plan};
-  \node[anchor=west] at (413,\liney-3.8){\desc};
-  \node[anchor=west,font=\small\itshape] at (413,\liney+6.5){\task};}
-\draw[link,densely dashed] (477,52)--(501,52)--(501,81)--(474,81);
-\node[minor,anchor=east] at (497,68){export};
-\draw[CPslate,line width=.55pt] (1,105)--(503,105);
-\foreach \px/\stage/\desc in {47/Discover/First deficits,143/Factorize/Products and stars,244/Generalize/Witness unions,348/Certify/Safe substitution,452/Persist/Effective edge IDs}{
-  \node[font=\small\sffamily\bfseries,text=CPblue] at (\px,113){\stage};
-  \node[font=\small] at (\px,124){\desc};}
-\foreach \px in {95,193,295,401} \draw[CPslate!65,line width=.45pt] (\px,110)--(\px,128);
+\foreach \p in {w,y} \node[pt] at (\p){$\p$};
+\foreach \p in {v,x} \node[surv] at (\p){$\p$};
+\foreach \p in {a,b} \node[actv] at (\p){$\p$};
+\node[text=CPblue,font=\scriptsize\bfseries] at (14,32){$D_i$};
+\node[text=CPblue,font=\scriptsize\bfseries] at (88,32){$D_j$};
+\node[font=\scriptsize,text=CPslate] at (51,92){$k=3,\ D=E(H)$};
+
+% Inline edge legend (eliminates dashed-edge ambiguity with Fig. 2)
+\draw[live] (9,106)--(20,106);
+\node[anchor=west,font=\scriptsize,text=CPslate] at (23,106){active};
+\draw[silent] (57,106)--(68,106);
+\node[anchor=west,font=\scriptsize,text=CPslate] at (71,106){silent};
+
+% Flow 1 -> 2
+\draw[flow] (102.5,56)--(112.5,56);
+
+% =========================================================================
+% STAGE 2: Boundary Join at survivors (HIGHLIGHTED CORE)  [x: 113..245]
+% =========================================================================
+\draw[draw=CPblue!55,line width=.65pt,fill=CPblue!3,rounded corners=1.2bp] (113,0) rectangle (245,116);
+\fill[CPblue] (113,0) rectangle (245,15.5);
+\node[ptitle,text=white] at (118,8){2\enspace Boundary join at survivors};
+
+% Table headers
+\node[font=\scriptsize\sffamily\bfseries,text=CPteal] at (123,24.5){$u$};
+\node[font=\scriptsize\sffamily\bfseries,text=CPblue] at (148,24.5){$L_i(u)$};
+\node[font=\scriptsize\sffamily\bfseries,text=CPblue] at (178,24.5){$L_j(u)$};
+\node[font=\scriptsize\sffamily\bfseries,text=CPslate] at (202,24.5){$s_u$};
+\node[font=\scriptsize\sffamily\bfseries,text=CPred] at (227,24.5){deficit?};
+\draw[CPblue!25,line width=.5pt] (117,30.5)--(241,30.5);
+
+% Two survivor rows v and x with explicit violation check
+\foreach \row/\cy in {v/42,x/59}{
+  \fill[white,rounded corners=.8bp] (117,\cy-6) rectangle (241,\cy+6);
+  \draw[CPblue!20,line width=.4pt,rounded corners=.8bp] (117,\cy-6) rectangle (241,\cy+6);
+  \node[font=\footnotesize\bfseries,text=CPteal] at (123,\cy){$\row$};
+  \node[font=\footnotesize,text=CPblue] at (148,\cy){$\{a\}$};
+  \node[font=\footnotesize,text=CPblue] at (178,\cy){$\{b\}$};
+  \node[font=\footnotesize] at (202,\cy){$1$};
+  \node[font=\scriptsize\bfseries,text=CPred] at (227,\cy){$2>1$};
+}
+
+% Explicit visual convergence of the two red 2>1 hits -> one key (i,j)
+\draw[CPred!80,line width=.75pt] (241,42)--(243.2,42)--(243.2,74)--(179,74) (241,59)--(243.2,59);
+\draw[CPred!85,line width=.8pt,-{Stealth[length=3.2bp,width=2.6bp]}] (179,74)--(179,82.5);
+
+% Deduplicated key pill
+\draw[fill=white,draw=CPblue!70,line width=.65pt,rounded corners=1.2bp] (121,83.5) rectangle (237,108);
+\fill[CPred] (121,83.5) rectangle (123.5,108);
+\node[font=\scriptsize\bfseries,text=CPink] at (180,91.5){$|\{a,b\}| = {\color{CPred}2 > s_u}\ \Rightarrow$ emit once};
+\node[font=\scriptsize\sffamily\bfseries,text=CPblue] at (180,102){Two hits merge $\rightarrow$ one key $(i,j)$};
+
+% Merge bracket 2 -> 3
+\draw[CPblue,line width=.9pt,-{Stealth[length=4.2bp,width=3.4bp]}] (245.5,56)--(256.5,56);
+
+% =========================================================================
+% STAGE 3: Evaluate once (HIGHLIGHTED HERO: 9 -> 1 -> 36)  [x: 257..388]
+% =========================================================================
+\draw[draw=CPblue!55,line width=.65pt,fill=CPblue!3,rounded corners=1.2bp] (257,0) rectangle (388,116);
+\fill[CPblue] (257,0) rectangle (388,15.5);
+\node[ptitle,text=white] at (262,8){3\enspace Evaluate once};
+
+% Step 3a: 3x3 visual pair matrix -> 9 deletion pairs
+\draw[fill=white,draw=CPblue!30,line width=.5pt,rounded corners=1bp] (263,21) rectangle (382,45);
+\foreach \mx in {0,1,2}{\foreach \my in {0,1,2}{
+  \fill[CPblue!80] (269+\mx*4.2, 26.5+\my*4.2) rectangle ++(3.0,3.0);}}
+\node[anchor=west,font=\footnotesize\sffamily\bfseries,text=CPblue] at (286,29){9 pairs in this product};
+\node[anchor=west,font=\scriptsize,text=CPslate] at (286,39.5){$D_i\odot D_j\ (3\times 3)$};
+
+% Causal arrow down -> 1 shared cascade
+\draw[CPblue,line width=.9pt,-{Stealth[length=3.5bp,width=3bp]}] (322.5,45.5)--(322.5,53.5);
+
+% Step 3b: Hero badge "1 shared cascade"
+\draw[fill=CPblue,draw=CPblue,rounded corners=1.2bp] (271,54.5) rectangle (374,70.5);
+\node[font=\footnotesize\sffamily\bfseries,text=white] at (322.5,62.5){1 shared cascade};
+
+% Causal arrow down -> X_ij & 36 excess rows
+\draw[CPblue,line width=.9pt,-{Stealth[length=3.5bp,width=3bp]}] (322.5,71)--(322.5,79);
+
+% Step 3c: 4 exits -> 36 excess rows
+\draw[fill=white,draw=CPteal!55,line width=.55pt,rounded corners=1bp] (263,80) rectangle (382,110);
+\node[font=\scriptsize,text=CPink] at (322.5,85.5){$v,x$ first, then $w,y$};
+\node[font=\scriptsize,text=CPink] at (322.5,94){$X_{ij}=\{v,w,x,y\}$ (4 exits)};
+\node[font=\footnotesize\sffamily\bfseries,text=CPblue] at (322.5,103.5){$9 \times 4 = \mathbf{36}$ excess rows};
+
+% Flow 3 -> 4
+\draw[flow] (388.5,56)--(398.5,56);
+
+% =========================================================================
+% STAGE 4: Answer queries (light flanking module)  [x: 399..505]
+% =========================================================================
+\draw[draw=CPslate!35,line width=.5pt,fill=white,rounded corners=1.2bp] (399,0) rectangle (505,116);
+\draw[CPslate!80,line width=1.2pt] (399,0.6)--(505,0.6);
+\node[ptitle,text=CPink] at (404,8.5){4\enspace Use the factors};
+\draw[CPgrid,line width=.5pt] (403,16)--(501,16);
+
+\foreach \yy/\plan/\lab/\q/\pcol in {
+  23/A/Aggregate/{Add 9 to each exit}/CPred,
+  54/B/Export/{Store one product}/CPteal,
+  85/C/Look up/{Read four extra IDs}/CPblue}{
+  \draw[fill=\pcol!5,draw=\pcol!40,line width=.45pt,rounded corners=1bp] (404,\yy) rectangle (500,\yy+25);
+  \fill[\pcol] (404,\yy) rectangle (406.5,\yy+25);
+  \node[anchor=west,font=\footnotesize\sffamily\bfseries,text=\pcol] at (411,\yy+8.5){\plan\enspace\color{CPink}\lab};
+  \node[anchor=west,font=\scriptsize,text=CPslate] at (411,\yy+18.5){\q};
+}
 \end{tikzpicture}

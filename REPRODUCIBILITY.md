@@ -39,9 +39,13 @@ bash scripts/build_additions.sh "$W/extensions"
 
 The first command preserves the verification copies under `bin/`. The second builds the recursive solvers, controlled drivers, truss and ordered sampler with local sources. It verifies all 19 pinned inputs for the native comparator. The original notice in THIRD_PARTY.md ends just before the additional input section. The local build verifies the distributed source digests, including the notice prefix. The independent Git build verifies the original digests. The root checksums cover the full notice. The external GS implementation has an independent [build procedure](recursive/README.md#external-comparator). The pinned C++ entry points embedded in test programs can produce compiler diagnostics for renamed, unused main functions.
 
+## Local grouping
+
+From the repository root, run `python3 -B local_join/summarize.py` for Table 3(b) and Table S25. Run `bash local_join/verify.sh` for the cycle tests, Atlas comparisons and independent enumeration. With normalized Amazon, AstroPh and DBLP inputs, use `bash local_join/verify.sh "$G"` to check the three full banks as well. The [measurement protocol](local_join/README.md) gives the compiler flags, CPU settings and trial order.
+
 ## Rendering
 
-Install ReportLab, the regular and bold Liberation Sans TTF faces, Poppler tools and pdfLaTeX with the ACM dependencies, Libertine and TikZ. Set `LIBERATION_DIR` if needed. The reference build uses TeX Live 2025. Point `TPL` at the directory containing the two class files from the manuscript, or fetch these files once online using the first command below. The renderer verifies both hashes before use.
+Install Matplotlib, NumPy, Liberation Sans, Poppler tools and pdfLaTeX with the ACM dependencies, Libertine and TikZ. Matplotlib falls back to DejaVu Sans if needed. The reference build uses TeX Live 2025. Point `TPL` at the directory containing the two class files from the manuscript, or fetch these files once online using the first command below. The renderer verifies both hashes before use.
 
 ```bash
 bash scripts/get_template.sh "$W/template"
@@ -50,7 +54,7 @@ python3 -B scripts/tables.py
 python3 -B scripts/render.py "$W/render" "$TPL"
 ```
 
-`render.json` reports byte equality for nine plots and the technical notes. Both serialized plot inputs and the timing fragment must match exactly. The standalone example sheet is `diagrams/diagrams.pdf`. Its three TikZ inputs must match the manuscript hashes. Inspect `add/technical_notes.pdf` and compare it with [the reference PDF](docs/technical_notes.pdf). Set `STRICT_PDF=1` to require identical PDF bytes on a matching toolchain. A renderer or font change can affect bytes without changing the values. The checks include page counts, embedded fonts, raster objects and TeX overflows. The [exhibit index](EXHIBITS.md) maps the manuscript numbers to asset names.
+`render.json` reports byte equality for nine plots and the technical notes. Both serialized plot inputs and the timing fragment must match exactly. The 15-page notes include the local grouping measurements on the last page. The standalone example sheet is `diagrams/diagrams.pdf`. Its three TikZ inputs must match the manuscript hashes. Inspect `add/technical_notes.pdf` and compare it with [the reference PDF](docs/technical_notes.pdf). Set `STRICT_PDF=1` to require identical PDF bytes on a matching toolchain. A renderer or font change can affect bytes without changing the values. The checks include page counts, embedded fonts, raster objects and TeX overflows. The [exhibit index](EXHIBITS.md) maps the manuscript numbers to asset names.
 
 ## Performance
 
@@ -74,7 +78,7 @@ An existing directory with authenticated `graph.u32` and `graph.ids.u32` per dat
 | Native directed Pokec | `python3 -B scripts/benchmark.py pokec "$W/pokec"` | Stress, signature and point records with fixed CPU caps |
 | External trace and bank sweeps | `python3 -B scripts/benchmark.py core "$W/gs"` | Requires both Git source objects, as described in [the comparator guide](recursive/README.md) |
 | All three preceding suites in one new directory | `python3 -B scripts/benchmark.py recursive "$W/views"` | Alternative to separate campaigns. The raw cache can be shared. |
-| Full controls and secondary validation cohorts | `python3 -B scripts/benchmark.py validation "$W/validation"` | Includes the earlier comparison series. Only the ordered campaign supplies Figure 3 and Table S2. |
+| Full controls and secondary validation cohorts | `python3 -B scripts/benchmark.py validation "$W/validation"` | Includes the earlier comparison series. Only the ordered campaign supplies Figure 4 and Table S2. |
 
 The [historical protocols](#large-network-and-historical-runs) cover capacity, synthetic sweeps, Windows and intervention replay. For the stress driver use [Figure S1](EXHIBITS.md#fs1). The [paper index](checks/exhibits.csv) identifies the expected reference file for each result. A fresh run may yield different latency or peak RSS. Compare exact digests, row counts, rank tie sets and point projections first. The main core campaigns use AMD EPYC 9V74. The directed, external comparison, controlled and ordered receipt families use Intel Xeon Platinum 8573C. Windows receipts form an independent paired block. Cold wall, resident service, preparation, joint loop and reset are distinct measurements.
 

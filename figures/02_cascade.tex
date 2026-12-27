@@ -1,19 +1,67 @@
+% Unified edge semantics: thin solid slate = intact edge, crimson dashed = deleted edge.
 \begin{tikzpicture}[x=1bp,y=-1bp,font=\small\sffamily,text=CPink,
- dot/.style={circle,draw=CPblue,fill=white,line width=.85bp,minimum size=12bp,inner sep=0bp},
+ pframe/.style={draw=CPslate!42,line width=.5pt,fill=white,rounded corners=1.2bp},
+ dot/.style={circle,draw=CPblue,fill=white,line width=.9bp,minimum size=12bp,inner sep=0bp,font=\footnotesize\sffamily\bfseries,text=CPblue},
  lost/.style={dot,draw=CPred,fill=CPred,text=white},
- failed/.style={CPred,line width=1.15bp,dash pattern=on 2.6bp off 1.7bp}]
-\path[use as bounding box] (0,0) rectangle (240,73);
-\foreach \x/\s/\labeltext in {40/1/{(a) Delete $e$},120/2/{(b) Delete $f$},200/3/{(c) Delete $e,f$}}{
+ cascade/.style={dot,double,draw=CPteal,fill=CPteal!12,text=CPteal,double distance=1.1bp},
+ failed/.style={CPred,line width=1.15bp,dash pattern=on 2.5bp off 1.5bp},
+ intact/.style={CPslate!60,line width=.8bp}]
+\path[use as bounding box] (0,0) rectangle (240,80);
+
+\foreach \x/\s/\labeltext in {
+  38.5/1/{(a) Delete $e$},
+  120/2/{(b) Delete $f$},
+  201.5/3/{(c) Delete $e,f$}}{
 \begin{scope}[shift={(\x,0)}]
-\node[font=\small\sffamily\bfseries] at (0,5){\labeltext};
-\coordinate (top) at (0,22);\coordinate (left) at (-27,44);
-\coordinate (low) at (0,65);\coordinate (right) at (27,44);
-\draw[CPslate,line width=.9bp] (left)--(top)--(right) (top)--(low);
-\ifnum\s=2 \draw[CPslate,line width=.9bp] (left)--(low);\node[dot] at (left){1};
-\else \draw[failed] (left)--(low);\node[lost] at (left){1};\fi
-\ifnum\s=1 \draw[CPslate,line width=.9bp] (low)--(right);\node[dot] at (right){3};
-\else \draw[failed] (low)--(right);\node[lost] at (right){3};\fi
-\ifnum\s=3 \node[dot,double,draw=CPteal,double distance=1.15bp] at (top){0};\node[lost] at (low){2};
-\else \node[dot] at (top){0};\node[dot] at (low){2};\fi
+  \draw[pframe] (-37.5,0) rectangle (37.5,63);
+  \fill[CPslate!10] (-37.5,0) rectangle (37.5,12);
+  \draw[CPslate!30,line width=.4pt] (-37.5,12)--(37.5,12);
+  \node[font=\scriptsize\sffamily\bfseries,text=CPink] at (0,6){\labeltext};
+
+  \coordinate (top) at (0,23);
+  \coordinate (left) at (-22.5,39.5);
+  \coordinate (low) at (0,54.5);
+  \coordinate (right) at (22.5,39.5);
+
+  \ifnum\s=3
+    \fill[CPteal!12] (top) circle (9.2bp);
+    \draw[CPteal!50,line width=.45pt,densely dashed] (top) circle (9.2bp);
+  \fi
+
+  \draw[intact] (left)--(top)--(right) (top)--(low);
+  \ifnum\s=2
+    \draw[intact] (left)--(low);
+    \node[dot] at (left){1};
+  \else
+    \draw[failed] (left)--(low);
+    \node[font=\scriptsize\itshape\bfseries,text=CPred] at (-16.5,51.5){$e$};
+    \node[lost] at (left){1};
+  \fi
+  \ifnum\s=1
+    \draw[intact] (low)--(right);
+    \node[dot] at (right){3};
+  \else
+    \draw[failed] (low)--(right);
+    \node[font=\scriptsize\itshape\bfseries,text=CPred] at (16.5,51.5){$f$};
+    \node[lost] at (right){3};
+  \fi
+  \ifnum\s=3
+    \draw[CPteal,line width=.65pt,-{Stealth[length=2.8bp,width=2.2bp]}] (-14.5,34)--(-7,28);
+    \draw[CPteal,line width=.65pt,-{Stealth[length=2.8bp,width=2.2bp]}] (14.5,34)--(7,28);
+    \draw[CPteal,line width=.65pt,-{Stealth[length=2.8bp,width=2.2bp]}] (0,47)--(0,32.5);
+    \node[cascade] at (top){0};
+    \node[lost] at (low){2};
+  \else
+    \node[dot] at (top){0};
+    \node[dot] at (low){2};
+  \fi
 \end{scope}}
+
+\draw[fill=CPslate!6,draw=CPslate!32,line width=.45pt,rounded corners=1bp] (1,67.5) rectangle (239,79.5);
+\node[circle,fill=CPred,draw=CPred,minimum size=5bp,inner sep=0bp] at (12,73.5){};
+\node[anchor=west,font=\scriptsize\sffamily,text=CPink] at (18,73.5){Round-1 exit};
+\node[circle,double,draw=CPteal,fill=CPteal!12,double distance=.8bp,minimum size=5bp,inner sep=0bp] at (85,73.5){};
+\node[anchor=west,font=\scriptsize\sffamily,text=CPink] at (92,73.5){Round-2 cascade};
+\draw[failed] (172,73.5)--(185,73.5);
+\node[anchor=west,font=\scriptsize\sffamily,text=CPink] at (189,73.5){Deleted edge};
 \end{tikzpicture}

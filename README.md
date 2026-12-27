@@ -49,6 +49,8 @@ bash offline.sh archives
 
 `bash offline.sh all` runs only `integrity` and `correctness`. To measure performance on your machine, follow the [benchmark instructions](REPRODUCIBILITY.md#performance). The [timing protocol](REPRODUCIBILITY.md#measurement-setup) defines which operations each measurement includes.
 
+The [local grouping experiments](local_join/README.md) cover Table 3(b) and Table S25. Run `python3 -B local_join/summarize.py` to regenerate the rows or `bash local_join/verify.sh` to run the independent checks.
+
 The [temporal what-if study](experiments/temporal/README.md) includes the 104 settings, 1,248 exact checkpoints, 18 paired optimizer settings, raw per-case logs, and a replay command.
 
 ## Check the documents
@@ -60,8 +62,9 @@ Run `python3 -B scripts/verify_publication.py` to check the technical notes and 
 | Question | Main text | Additional measurements |
 | --- | --- | --- |
 | Which pairs require joint evaluation? | [Fig. 1](EXHIBITS.md#f1), [Fig. 2](EXHIBITS.md#f2), [Table 1](EXHIBITS.md#t1) | [Six-vertex check](checks/figure1.py) |
-| How does screening affect the ranking? | [Fig. 3](EXHIBITS.md#f3) | [Table S2](EXHIBITS.md#ts2) |
-| What changes when the representation is held fixed? | [Fig. 4](EXHIBITS.md#f4), [Table 2](EXHIBITS.md#t2), [Table 3](EXHIBITS.md#t3) | [Fig. S1](EXHIBITS.md#fs1), [Amazon controls](EXHIBITS.md#controls) |
+| How does screening affect the ranking? | [Fig. 4](EXHIBITS.md#f4) | [Table S2](EXHIBITS.md#ts2) |
+| What changes when the representation is held fixed? | [Fig. 3](EXHIBITS.md#f3), [Table 2](EXHIBITS.md#t2), [Table 3](EXHIBITS.md#t3) | [Fig. S1](EXHIBITS.md#fs1), [Amazon controls](EXHIBITS.md#controls) |
+| When does grouping reduce join work? | §3.1 and §5 | [Table S25](EXHIBITS.md#ts25) and [paired measurements](local_join/results/paired.csv) |
 | What determines capacity across thresholds? | [Fig. 5](EXHIBITS.md#f5), [Table 4](EXHIBITS.md#t4) | [Fig. S2](EXHIBITS.md#fs2), [Fig. S3](EXHIBITS.md#fs3) |
 | When does a persistent index pay for itself? | [Fig. 6](EXHIBITS.md#f6), [Table 5](EXHIBITS.md#t5), [Table 6](EXHIBITS.md#t6) | [Table S1](EXHIBITS.md#ts1), [directory](directory/README.md) and [6,144 pairs](experiments/gs/results/summary.json) |
 | How do protection choices affect other vertices? | [Table 7](EXHIBITS.md#t7) | [Policy check](protection/README.md), [temporal study](experiments/temporal/README.md), [supplemental plot](EXHIBITS.md#supp-protection) |

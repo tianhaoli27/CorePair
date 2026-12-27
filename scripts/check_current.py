@@ -39,13 +39,14 @@ for campaign, method in [('bounded','G'),('symbolic','S')]:
     fields = []
     for i in [1,2,0]:
         row = cohort[i]
-        emit('F4d', 'AstroPh 50 '+campaign+' '+['P','L',method][i], summary,
+        emit('F3d', 'AstroPh 50 '+campaign+' '+['P','L',method][i], summary,
              keys=row['K'], wall_ms=row['wall_ms_med'])
         fields.extend([format(int(row['K']),','),format(float(row['wall_ms_med']),'.2f')])
-    check('figures/04_transfer.tex',method+',',fields)
+    prefix = 'G,' if method == 'G' else r'\textcolor{CPblue}{\textbf{S,'
+    check('figures/04_transfer.tex',prefix,fields)
 for a in r:
     if a['sequence']=='bounded' and a['case']=='truss-amazon-2048' and a['arm'] in ('0','2'):
-        emit('4.3','Amazon truss '+('P' if a['arm']=='0' else 'G'),summary,keys=a['K'],
+        emit('4.1','Amazon truss '+('P' if a['arm']=='0' else 'G'),summary,keys=a['K'],
              work_ms=a['work_ms_med'],wall_ms=a['wall_ms_med'])
 
 cost = 'experiments/truss/costs.csv'

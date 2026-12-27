@@ -53,7 +53,8 @@ def verify_article(article, info, citations):
     pages = proc.stdout.decode('utf-8').split('\f')
     assert pages[-1] == '' and len(pages)-1 == info['pages']
     body = '\n'.join(pages[:info['body_pages']])
-    assert 'ARTIFACT AVAILABILITY' in pages[info['body_pages']-1]
+    assert 'PVLDB Artifact Availability' in ' '.join(pages[0].split())
+    assert 'github.com/tianhaoli27/CorePair' in re.sub(r'\s+', '', pages[0])
     assert 'REFERENCES' in pages[info['references'][0]-1]
     assert not re.search(r'\?\?|\[\?\]', body)
     refs = {}
@@ -112,7 +113,7 @@ def verify(article=None, sources=None):
     assert len(bytes.fromhex(info['technical_notes']['sha256'])) == 32
     assert digest(ROOT / 'docs/technical_notes.pdf') == info['technical_notes']['sha256']
     assert digest(CHECKS / 'source-code.sha256') == info['sources_sha256']
-    assert info['article']['pages'] == 14 and info['technical_notes']['pages'] == 14
+    assert info['article']['pages'] == 14 and info['technical_notes']['pages'] == 15
     assert info['article']['references'] == [13, 14]
     with (CHECKS / 'citations.tsv').open() as stream:
         citations = list(csv.DictReader(stream, delimiter='\t'))
@@ -131,7 +132,7 @@ def verify(article=None, sources=None):
         key = row['display']
         section = info['technical_notes' if key[1] == 'S' else 'article']
         assert int(row['page']) == section['displays'][key]
-        assert 1 <= int(row['page']) <= (14 if key[1] == 'S' else 12)
+        assert 1 <= int(row['page']) <= (section['pages'] if key[1] == 'S' else section['body_pages'])
         assert key not in ids
         ids.add(key)
     assert ids == set(info['article']['displays']) | set(info['technical_notes']['displays'])

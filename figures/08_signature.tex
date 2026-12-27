@@ -1,30 +1,56 @@
 % Signs and support labels refer to the original, fixed snapshot.
 \begin{tikzpicture}[x=1bp,y=-1bp,font=\small\sffamily,text=CPink,
- dot/.style={circle,draw=CPblue,fill=white,line width=.82bp,minimum size=18bp,inner sep=0bp},
- up/.style={draw=CPblue,line width=1.05bp,-{Stealth[length=4bp,width=4bp]}},
- lab/.style={font=\small\sffamily\bfseries}]
+ pframe/.style={draw=CPslate!42,line width=.5pt,fill=white,rounded corners=1.2bp},
+ dot/.style={circle,draw=CPblue,fill=white,line width=.85bp,minimum size=16.5bp,inner sep=0bp,font=\footnotesize\sffamily\bfseries,text=CPink},
+ up/.style={draw=CPblue,line width=1.05bp,-{Stealth[length=3.8bp,width=3.2bp]}},
+ rtag/.style={fill=CPslate!9,draw=CPslate!35,line width=.4pt,rounded corners=.8bp,inner xsep=2.2pt,inner ysep=1.2pt,font=\scriptsize}]
 \path[use as bounding box] (0,0) rectangle (240,129);
-\node[lab,anchor=west,inner sep=0] at (1,5) {(a) Support at source 90};
-\node[dot,fill=CPblue!7] (source) at (13,51){90};
-\node[dot] (a) at (77,28){365};
-\node[dot] (b) at (77,51){855};
-\node[dot] (c) at (77,74){91};
-\draw[up,CPred,dash pattern=on 2.8bp off 1.7bp] (source) to[bend left=12] node[pos=.44,above=0bp,text=CPred] {$e^-$} (a);
-\draw[up] (source)--node[pos=.47,above=0bp,text=CPblue] {$f^+$} (b);
-\draw[up] (source) to[bend right=12] node[pos=.44,below=0bp,text=CPblue] {$g^+$} (c);
-\node[anchor=west,inner sep=0] at (92,28) {$R_1$};
-\node[anchor=west,inner sep=0] at (92,51) {$R_0,R_1$};
-\node[anchor=west,inner sep=0] at (92,74) {$R_0$};
-\draw[CPgrid,line width=.8bp] (123,1)--(123,83);
-\node[lab,anchor=west,inner sep=0] at (132,5) {(b) Single deletions};
-\node at (184,26) {$F_e=F_f=\{R_1(90)\}$};
-\node at (184,43) {$D_e=\varnothing\quad D_f=\{w_f\}$};
-\node[text=CPblue] at (184,60) {$w_f:\ R_0(90)\gets f,R_0(855)$};
-\node at (184,76) {$F_g=\varnothing$};
-\draw[CPgrid,line width=.8bp] (0,88)--(240,88);
-\node[lab,anchor=west,inner sep=0] at (1,98){(c) Paired with $g$};
-\fill[CPteal!7] (0,106) rectangle (118,127);
-\fill[CPred!7] (122,106) rectangle (240,127);
-\node at (59,116) {$e+g$\quad $R_0(90)$ \textcolor{CPteal}{\textbf{stays}}};
-\node at (181,116) {$f+g$\quad $R_0(90)$ \textcolor{CPred}{\textbf{exits}}};
+
+% === Panel (a): Support at source 90 ===
+\draw[pframe] (0,0) rectangle (117,85);
+\fill[CPslate!10] (0,0) rectangle (117,12.5);
+\draw[CPblue,line width=1.0pt] (0,0.5)--(117,0.5);
+\draw[CPslate!30,line width=.4pt] (0,12.5)--(117,12.5);
+\node[font=\scriptsize\sffamily\bfseries,text=CPink,anchor=west] at (4,6.5){(a) Support at source 90};
+
+\node[dot,fill=CPblue!12,text=CPblue] (source) at (16,49.5){90};
+\node[dot] (a) at (69,28){365};
+\node[dot] (b) at (69,49.5){855};
+\node[dot] (c) at (69,71){91};
+
+\draw[up,CPred,dash pattern=on 2.5bp off 1.5bp] (source) to[bend left=12] node[pos=.44,above=1bp,text=CPred,font=\footnotesize\bfseries] {$e^-$} (a);
+\draw[up] (source)--node[pos=.46,above=.8bp,text=CPblue,font=\footnotesize\bfseries] {$f^+$} (b);
+\draw[up] (source) to[bend right=12] node[pos=.44,below=1bp,text=CPblue,font=\footnotesize\bfseries] {$g^+$} (c);
+
+\node[rtag,anchor=west,text=CPslate] at (81.5,28){$R_1$};
+\node[rtag,anchor=west,fill=CPblue!10,draw=CPblue!50,text=CPblue] at (81.5,49.5){$R_0,R_1$};
+\node[rtag,anchor=west,text=CPslate] at (81.5,71){$R_0$};
+
+% === Panel (b): Single deletions ===
+\draw[pframe] (122,0) rectangle (240,85);
+\fill[CPslate!10] (122,0) rectangle (240,12.5);
+\draw[CPblue,line width=1.0pt] (122,0.5)--(240,0.5);
+\draw[CPslate!30,line width=.4pt] (122,12.5)--(240,12.5);
+\node[font=\scriptsize\sffamily\bfseries,text=CPink,anchor=west] at (126,6.5){(b) Single deletions};
+
+\node[font=\scriptsize] at (181,25){$F_e=F_f=\{R_1(90)\}$};
+\node[font=\scriptsize] at (181,38.5){$D_e=\varnothing\quad D_f=\{{\color{CPblue}\mathbf{w_f}}\}$};
+\draw[fill=CPblue!6,draw=CPblue!50,line width=.5pt,rounded corners=1bp] (126.5,48) rectangle (235.5,63.5);
+\fill[CPblue] (126.5,48) rectangle (128.5,63.5);
+\node[font=\scriptsize,text=CPblue,anchor=west] at (132,55.8){$w_f:\ R_0(90)\gets f,R_0(855)$};
+\node[font=\scriptsize,text=CPslate] at (181,74.5){$F_g=\varnothing$};
+
+% === Panel (c): Paired with g ===
+\draw[pframe] (0,90) rectangle (240,129);
+\fill[CPslate!10] (0,90) rectangle (240,101.5);
+\draw[CPslate!30,line width=.4pt] (0,101.5)--(240,101.5);
+\node[font=\scriptsize\sffamily\bfseries,text=CPink,anchor=west] at (4,95.8){(c) Paired with $g$};
+
+\draw[fill=CPteal!8,draw=CPteal!55,line width=.5pt,rounded corners=1bp] (4,105.5) rectangle (117,124.5);
+\fill[CPteal] (4,105.5) rectangle (6.5,124.5);
+\node[font=\scriptsize] at (61.5,115){$\mathrm{delete}\ \{e,g\}\Rightarrow R_0(90)$ \textcolor{CPteal}{\textbf{stays}}};
+
+\draw[fill=CPred!8,draw=CPred!55,line width=.5pt,rounded corners=1bp] (123,105.5) rectangle (236,124.5);
+\fill[CPred] (123,105.5) rectangle (125.5,124.5);
+\node[font=\scriptsize] at (180.5,115){$\mathrm{delete}\ \{f,g\}\Rightarrow R_0(90)$ \textcolor{CPred}{\textbf{exits}}};
 \end{tikzpicture}

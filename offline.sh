@@ -10,6 +10,7 @@ trap 'rm -rf -- "$T"' EXIT
 export TMPDIR="$T" MPLCONFIGDIR="$T/mpl"
 integrity() { python3 -B scripts/verify_release.py; }
 correctness() {
+    bash local_join/verify.sh
     sh scripts/check_quick.sh "$T/quick"
     python3 -B validation/scripts/certificates.py --verify
     for n in logic cuts; do

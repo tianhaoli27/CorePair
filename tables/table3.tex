@@ -1,8 +1,8 @@
 \begin{table}[t]
 \centering\small
-\caption{Plan A has the lower kernel time on six full banks. The ratios compare median process times and peak RSS over six paired runs per core on AMD EPYC 9V74.}
+\caption{Times in ms. (a) Full banks on EPYC, six paired runs. Ratios compare medians over whole processes. (b) Restricted banks on Xeon, medians of three processes including graph preparation and result hashing.}
 \label{tab:residual}
-
+\textbf{(a) Residual aggregation vs.\ boundary join}\par
 \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
  & \multicolumn{2}{c}{Profile + query (ms)} & \multicolumn{2}{c}{Process ratio A/B}\\
 \cmidrule(lr){2-3}\cmidrule(l){4-5}
@@ -14,6 +14,17 @@ YouTube, 8 & 16.9 & 27.2 & 0.90 & 1.00 \\
 Wiki-Talk, 10 & 7.28 & 9.37 & 1.04 & 1.00 \\
 Pokec, 8 & 528.6 & 501.4 & 1.05 & 1.03 \\
 Pokec, 24 & 248.2 & 598.3 & 0.82 & 1.01 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\textbf{(b) Boundary join vs.\ incremental maintenance}\par
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{1 worker}&\multicolumn{2}{c}{8 workers}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Core&Edges& B& GS& B& GS\\
+\midrule
+\csname @@input\endcsname gsrows.tex 
 \bottomrule
 \end{tabular*}
 \end{table}

@@ -1,0 +1,1 @@
+33867 graphs, 72182 applicable (graph,k) settings, 1831590 pairs, 383022 interacting (SS/AS/AA) 162135 149958 70929, 208305288 substitution checks, 385101 weighted rows, no mismatch

@@ -32,7 +32,7 @@ def manifest():
         if name.startswith(('algorithms/','figures/','tables/','docs/tex/','sampling/')):
             assert sha(R/name)==h,name
             fragments+=1
-    assert fragments==22
+    assert fragments==25
     print('Article fragments:',fragments)
     raw=tab('checks/raw-sources.tsv')
     for r in raw:
@@ -100,7 +100,7 @@ def index():
         assert (r['kind'],r['page'])==(by_id[r['id']]['kind'],by_id[r['id']]['page'])
         for p in r['local_files'].split('|'):assert (R/p).is_file(),p
     ex=tab('checks/exhibits.csv',',')
-    assert {x['display'] for x in ex}=={prefix+str(i+1) for prefix,num in [('F',8),('T',9),('FS',3),('TS',24)] for i in range(num)}
+    assert {x['display'] for x in ex}=={prefix+str(i+1) for prefix,num in [('F',8),('T',9),('FS',3),('TS',25)] for i in range(num)}
     for r in ex:
         for f in ['evidence','source','expected_file']:
             for k in r[f].split('|'):
@@ -111,6 +111,11 @@ def index():
     print('Ledger links:',len(ledger),'exhibits:',len(ex))
 def main():
     manifest();verify_records();check_inputs();index();supports()
+    py('local_join/summarize.py')
+    for src, dst in [('tables/gsrows.tex', 'tables/gsrows.tex'),
+                     ('tables/localrows.tex', 'docs/tex/localrows.tex'),
+                     ('CorePair_Technical_Notes.pdf', 'docs/technical_notes.pdf')]:
+        assert sha(R/'local_join'/src) == sha(R/dst), dst
     for p in ['scripts/verify_publication.py','scripts/check_current.py','scripts/verify_grid.py','scripts/tables.py','scripts/verify_controls.py','review/verify_measurements.py','point_lookup/verify.py']:
         py(p)
     py('protection/policy_scope.py','--check')

@@ -1,22 +1,22 @@
 display,workload,measure,value,source
-F4d,AstroPh 50 bounded L,keys,56100,experiments/cut/summary.csv
-F4d,AstroPh 50 bounded L,wall_ms,283.651882,experiments/cut/summary.csv
-F4d,AstroPh 50 bounded G,keys,56100,experiments/cut/summary.csv
-F4d,AstroPh 50 bounded G,wall_ms,260.22737,experiments/cut/summary.csv
-F4d,AstroPh 50 bounded P,keys,44,experiments/cut/summary.csv
-F4d,AstroPh 50 bounded P,wall_ms,17.477893,experiments/cut/summary.csv
-F4d,AstroPh 50 symbolic L,keys,56100,experiments/cut/summary.csv
-F4d,AstroPh 50 symbolic L,wall_ms,322.967806,experiments/cut/summary.csv
-F4d,AstroPh 50 symbolic S,keys,44,experiments/cut/summary.csv
-F4d,AstroPh 50 symbolic S,wall_ms,27.296255,experiments/cut/summary.csv
-F4d,AstroPh 50 symbolic P,keys,44,experiments/cut/summary.csv
-F4d,AstroPh 50 symbolic P,wall_ms,15.597492,experiments/cut/summary.csv
-4.3,Amazon truss P,keys,66,experiments/cut/summary.csv
-4.3,Amazon truss P,work_ms,26.811804,experiments/cut/summary.csv
-4.3,Amazon truss P,wall_ms,980.883777,experiments/cut/summary.csv
-4.3,Amazon truss G,keys,66,experiments/cut/summary.csv
-4.3,Amazon truss G,work_ms,182.830132,experiments/cut/summary.csv
-4.3,Amazon truss G,wall_ms,839.78412,experiments/cut/summary.csv
+F3d,AstroPh 50 bounded L,keys,56100,experiments/cut/summary.csv
+F3d,AstroPh 50 bounded L,wall_ms,283.651882,experiments/cut/summary.csv
+F3d,AstroPh 50 bounded G,keys,56100,experiments/cut/summary.csv
+F3d,AstroPh 50 bounded G,wall_ms,260.22737,experiments/cut/summary.csv
+F3d,AstroPh 50 bounded P,keys,44,experiments/cut/summary.csv
+F3d,AstroPh 50 bounded P,wall_ms,17.477893,experiments/cut/summary.csv
+F3d,AstroPh 50 symbolic L,keys,56100,experiments/cut/summary.csv
+F3d,AstroPh 50 symbolic L,wall_ms,322.967806,experiments/cut/summary.csv
+F3d,AstroPh 50 symbolic S,keys,44,experiments/cut/summary.csv
+F3d,AstroPh 50 symbolic S,wall_ms,27.296255,experiments/cut/summary.csv
+F3d,AstroPh 50 symbolic P,keys,44,experiments/cut/summary.csv
+F3d,AstroPh 50 symbolic P,wall_ms,15.597492,experiments/cut/summary.csv
+4.1,Amazon truss P,keys,66,experiments/cut/summary.csv
+4.1,Amazon truss P,work_ms,26.811804,experiments/cut/summary.csv
+4.1,Amazon truss P,wall_ms,980.883777,experiments/cut/summary.csv
+4.1,Amazon truss G,keys,66,experiments/cut/summary.csv
+4.1,Amazon truss G,work_ms,182.830132,experiments/cut/summary.csv
+4.1,Amazon truss G,wall_ms,839.78412,experiments/cut/summary.csv
 T8,GrQc 4 full,input_edges,14484,experiments/truss/inventory.csv
 T8,GrQc 4 full,bank,9756,experiments/truss/inventory.csv
 T8,GrQc 4 full,triangles,46894,experiments/truss/inventory.csv

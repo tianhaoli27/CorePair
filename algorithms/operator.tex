@@ -14,7 +14,7 @@ $Q_i=\sum_{e\in D_i}t_e^2$. Stream factors when requested.
 \EndFor
 \For{each vertex $v$ with slack $s_v>0$}
   \State Sort $P_v$ by decreasing boundary length.
-  \For{each $i$ and later $j$ in $P_v$}
+  \For{each $i$ and each later $j$ in $P_v$}
     \State Break the $j$-loop if $|L_i(v)|+|L_j(v)|\leq s_v$.
     \State Insert $\{i,j\}$ in $\mathcal K$ if $|L_i(v)\cup L_j(v)|>s_v$.
   \EndFor

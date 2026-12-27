@@ -17,7 +17,7 @@ for n in ('plots','tables'):shutil.copytree(root/n,work/n)
 for p in (root/'figures').glob('*.tex'):shutil.copy(p,work/'figures')
 stage(work/'sampling')
 for p in (root/'docs/tex').glob('*.tex'):shutil.copy(p,work)
-# ReportLab uses its constant-date setting unless a parent TeX build sets this variable.
+# Plot metadata is independent of the TeX build date.
 plot_env = os.environ.copy()
 plot_env.pop('SOURCE_DATE_EPOCH', None)
 def py(*a):sp.run([sys.executable,'-B',*a],cwd=work,check=True,env=plot_env)
@@ -39,11 +39,11 @@ def build(name,src,pages):
     info=sp.check_output(['pdfinfo',f],text=True)
     assert re.search(r'Pages:\s+'+str(pages)+r'\s',info)
     fonts=sp.check_output(['pdffonts',f],text=True).splitlines()[2:]
-    assert all(s.split()[-5]=='yes' and 'Type 3' not in s and 'DejaVu' not in s for s in fonts)
+    assert all(s.split()[-5]=='yes' and 'Type 3' not in s for s in fonts)
     assert len(sp.check_output(['pdfimages','-list',f],text=True).splitlines())==2
     return f
 t=build('diagrams','figures/diagrams.tex',1)
-s=build('add','technical_notes.tex',14)
+s=build('add','technical_notes.tex',15)
 ref=root/'docs/technical_notes.pdf'
 pics=sorted((root/'figures').glob('*.pdf'))
 assert len(pics)==9

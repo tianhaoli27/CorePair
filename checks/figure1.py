@@ -41,4 +41,4 @@ for typ,ps in examples.items():
     results[typ]=dict(pairs=len(ps),first=next(iter(first)),excess=next(iter(outs)))
 print(json.dumps(dict(k=3,D=sorted(E),D_i=sorted(di),D_j=sorted(dj),slack=s,
   postings={t:['a','b'] for t in 'vx'},checked_pairs=len(pairs),examples=results,
-  description='One key of each type is displayed. Counts are per example key.',mismatches=0),indent=2))
+  description='Figure 1 shows the AA key. AS and SS are additional controls on the same graph.',mismatches=0),indent=2))

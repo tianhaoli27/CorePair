@@ -1,0 +1,34 @@
+\datahead{Local grouping in the active join}
+\begin{measures}{Three implementations of the active--active loop in Plan B. Each posting identifies a group and the neighbors it loses at one survivor. Classes count distinct loss vectors separately at each survivor. Tests count exact union predicates after the length guard. Times are medians of 12 queries per method on one AMD EPYC 9V74 logical CPU.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Active boundary}&\multicolumn{3}{c}{Union tests}&\multicolumn{3}{c}{Query after profiling (ms)}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Graph & Bank & Postings & Classes & Plain & Eager & Delayed & Plain & Eager & Delayed\\
+\midrule
+\csname @@input\endcsname localrows.tex 
+\bottomrule
+\end{tabular*}
+\end{measures}
+\stage{A row is the unit of reuse.}
+Suppose $v$ has slack one and the loss vectors for groups 1, 2, 3 and 4 are $\{x\},\{x\},\{x\},\{y\}$. The plain loop tests six unions. The eager loop tests one, then inserts keys $(1,4),(2,4),(3,4)$. The three groups that lose $x$ can behave differently everywhere else. Any of these keys already seen at another vertex keeps a single entry in the global set.
+
+\stage{Counting the switch.}
+The delayed loop keeps the original length order until at least $t$ tests on the row have failed, where $t$ is its initial posting count. It finishes the current outer iteration, retains all emitted keys and partitions the untouched suffix if at least two postings remain. For $t>0$ fewer than $2t$ failures precede the switch. A failed pair of distinct vectors may have been tested in the prefix and then be tested once more in the suffix. Charging the prefix separately covers this repetition. Sorting by length and then lexicographically keeps saturated entries first for the subsequent active--silent loop.
+
+\stage{The cycle family.}
+There are $4r+1$ vertices and $8r$ edges. The only eligible edges are $a_ib_i$, one per clique. At $k=3$, losing $a_i,b_i$ drops $p_i$ to degree two and breaks the tight cycle. After two deletions the intact cliques still have minimum degree three. Hence $Q=0$ and every loop returns an empty excess list. At the shared $z$ each posting contains three distinct lost branch vertices. Every pair passes the slack constraint by length. The $r-1$ postings at $p_j$ all contain the single ID $x_j$. Summed over all vertices there are $r^2$ postings in $2r$ local classes.
+
+For $r\ge5$ the first two outer iterations at $p_j$ incur $2r-5$ failures. This reaches the threshold $r-1$. Grouping the suffix eliminates all further tests. At $r=512$, the resulting 521,728 tests replace 66,716,160. Eager grouping skips all of them. Building the singleton profiles still requires writing the $r^2$ postings.
+
+\stage{Where the saving ends.}
+Amazon has 100,146 active postings and 96,798 local classes. Of 7,506 exact tests, 6,045 produce hits. The delayed rule switches at 36 rows. It saves 93 tests, while eager grouping saves 1,727. DBLP triggers 17 switches and AstroPh none. Query time includes building the inverted lists, sorting, all three pair types, global key insertion, joint peels and excess accumulation. It excludes loading, core extraction, singleton profiling and output. Each method counts its own tests. The full-process measurements in Table S18 use the original implementation on a separate host.
+
+\stage{Order and validation.}
+One C++20 executable uses the same graph and singleton profiles for all three loops. A preliminary pass compares key sets, hit counts, adjacency probes, replay counts, pair totals and all vertex counts. For each workload we use the six orders twice and check counts outside the timed region. Linux runs the process on one pinned logical CPU with GCC 14.2 at \texttt{-O3}. We retain all 108 measured triples. The prototype labels these variants \texttt{plain}, \texttt{grouped} and \texttt{lazy} in the raw records.
+
+\stage{Cross-checks and independent enumeration.}
+First, on each nonempty core of the 1,253 Atlas graphs, we compare all three implementations on the full bank and the even and odd edge IDs. This gives 9,378 comparisons over 3,126 graph--threshold settings. Second, a separate enumerator forms the union of all feasible induced subsets for each labeled simple graph on one to six vertices. The 72,182 settings with at least two eligible edges give 1,831,590 pairs, including 162,135 SS, 149,958 AS and 70,929 AA interactions. The enumerator checks 385,101 weighted counts and 208,305,288 substitution contexts, counting repeated tests across settings.
+
+\stage{Recalculation.}
+The extension's \texttt{summarize.py} regenerates this table and the main article's Table 3(b) from the paired measurements and the archived maintenance records. Its \texttt{verify.sh} checks both tables, runs the enumerator and compares the compiled loops. Supplying the normalized graph directory adds the three full real banks.

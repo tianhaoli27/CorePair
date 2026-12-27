@@ -28,8 +28,8 @@ Run each shared command once. Rendering creates all figures, a standalone PDF of
 - **Code**  `checks/figure1.py`, `figures/diagrams.tex`
 - **Replay or check**  `python3 -B checks/figure1.py`
 - **Render or map**  `python3 -B scripts/render.py "$W/render" "$TPL"`
-- **Expected**  `figures/01_overview.tex` — 55 unordered pairs. The illustrated keys own 9, 3 and 1 input pairs.
-- **Verification**  Compare subset enumeration with checks/figure1.json and the three displayed keys.
+- **Expected**  `figures/01_overview.tex` — Of the 55 unordered pairs, the illustrated AA factor covers nine and contributes 36 excess rows.
+- **Verification**  Compare the AA factor with `checks/figure1.json`. The AS and SS examples are separate controls.
 
 <a id="f2"></a>
 
@@ -46,9 +46,22 @@ Run each shared command once. Rendering creates all figures, a standalone PDF of
 
 <a id="f3"></a>
 
-## Figure 3 · Screening and ranking
+## Figure 3 · Structural rules and executor agreement
 
-§4.1 · Intel Xeon Platinum 8573C · Linux, C++20, Python, authenticated inputs and rendering stack. Ordered replay. Separate build from incremental work. See Table S2 for the paired total.
+§4.1 · Intel Xeon Platinum 8573C · Linux, C++20, Python, authenticated inputs and rendering stack. Five independent processes per cell. Keep wall, service and joint loop separate.
+
+- **Evidence**  `validation/results/raw/D.jsonl`, `validation/results/raw/D2.jsonl`, `validation/results/processed/D_cells.csv`, `validation/results/processed/D_gaps.csv`, `validation/results/processed/D_struct.csv`, `validation/results/processed/D_contrasts.csv`
+- **Code**  `validation/src/decouple.cpp`, `validation/scripts/dec_stats.py`, `plots/supports.py`
+- **Replay or check**  `python3 -B scripts/benchmark.py controls "$W/controls" --graphs "$G"`
+- **Render or map**  `python3 -B scripts/render.py "$W/render" "$TPL"`
+- **Expected**  `figures/attribution.pdf` and `figures/04_transfer.tex` — 168 scored cells, 840 processes. The Amazon contrast schedules 1,513,403 and 52 branches.
+- **Verification**  Check bank digests, outputs, dispatch counts and gaps. Exclude seven reference processes.
+
+<a id="f4"></a>
+
+## Figure 4 · Screening and ranking
+
+§4.2 · Intel Xeon Platinum 8573C · Linux, C++20, Python, authenticated inputs and rendering stack. Ordered replay. Separate build from incremental work. See Table S2 for the paired total.
 
 - **Evidence**  `sampling/results/raw/V.jsonl`, `sampling/results/processed/V.csv`, `sampling/results/processed/phase-medians.csv`
 - **Code**  `sampling/src/significance.cpp`, `sampling/scripts/process.py`, `sampling/scripts/verify.py`, `plots/supports.py`
@@ -57,24 +70,11 @@ Run each shared command once. Rendering creates all figures, a standalone PDF of
 - **Expected**  `figures/screening.pdf` — Six cores, four fractions and seven seeds per core plus six screens.
 - **Verification**  Check digests, 174 accuracy and tie records, and plots/supports.json. No earlier timing input.
 
-<a id="f4"></a>
-
-## Figure 4 · Structural rules and executor agreement
-
-§4.3 · Intel Xeon Platinum 8573C · Linux, C++20, Python, authenticated inputs and rendering stack. Five independent processes per cell. Keep wall, service and joint loop separate.
-
-- **Evidence**  `validation/results/raw/D.jsonl`, `validation/results/raw/D2.jsonl`, `validation/results/processed/D_cells.csv`, `validation/results/processed/D_gaps.csv`, `validation/results/processed/D_struct.csv`, `validation/results/processed/D_contrasts.csv`
-- **Code**  `validation/src/decouple.cpp`, `validation/scripts/dec_stats.py`, `plots/supports.py`
-- **Replay or check**  `python3 -B scripts/benchmark.py controls "$W/controls" --graphs "$G"`
-- **Render or map**  `python3 -B scripts/render.py "$W/render" "$TPL"`
-- **Expected**  `figures/attribution.pdf` — 168 scored cells, 840 processes. The Amazon contrast schedules 1,513,403 and 52 branches.
-- **Verification**  Check bank digests, outputs, dispatch counts and gaps. Exclude seven reference processes.
-
 <a id="f5"></a>
 
 ## Figure 5 · Threshold spectrum
 
-§6.1 · AMD EPYC 9V74 · Linux, C++20, Python, authenticated inputs and rendering stack. Three process trials where feasible. Preserve recorded fast paths and size checks.
+§6 · AMD EPYC 9V74 · Linux, C++20, Python, authenticated inputs and rendering stack. Three process trials where feasible. Preserve recorded fast paths and size checks.
 
 - **Evidence**  `spectrum/raw/spectrum.csv`
 - **Code**  `spectrum/run_spectrum.py`, `spectrum/verify_spectrum.py`, `plots/collect.py`, `plots/draw.py`
@@ -165,9 +165,9 @@ The diamonds locate intervals in which median wall times reverse order. For the 
 
 <a id="t3"></a>
 
-## Table 3 · Guarded residual and implicit execution
+## Table 3 · Residual aggregation, boundary join and incremental maintenance
 
-§4.2 · AMD EPYC 9V74 · Linux, C++20, Python, authenticated inputs. Separate kernel medians, process wall and peak RSS.
+Panel (a) · §4.3 · AMD EPYC 9V74 · Linux, C++20, Python, authenticated inputs. Separate kernel medians, process wall and peak RSS.
 
 - **Evidence**  `residual/comparisons.csv`, `residual/summary.csv`
 - **Code**  `residual/run_pairs.py`, `residual/verify_residual.py`, `residual/residual_guarded.cpp`, `scripts/tables.py`
@@ -175,6 +175,8 @@ The diamonds locate intervals in which median wall times reverse order. For the 
 - **Render or map**  `python3 -B scripts/tables.py`
 - **Expected**  `tables/table3.tex` — Full and restricted banks.
 - **Verification**  Check printed cells with python3 -B scripts/tables.py. Verify comparison cells and Atlas with bash offline.sh archives.
+
+Panel (b) · §4.1 · Intel Xeon Platinum 8573C. The [recorded runs](local_join/results/maintenance) compare Plan B with incremental maintenance using one or eight workers. Run `python3 -B local_join/summarize.py` to reproduce [the rows](tables/gsrows.tex) from the three process times per method and worker count.
 
 <a id="t4"></a>
 
@@ -277,7 +279,7 @@ Full and restricted banks share the truss computation. Use [costs](experiments/t
 
 ## Figure S3 · Threshold detail
 
-§6.1 · AMD EPYC 9V74 · Linux, C++20, Python, authenticated inputs and rendering stack. Same campaign as Figure 5.
+§6 · AMD EPYC 9V74 · Linux, C++20, Python, authenticated inputs and rendering stack. Same campaign as Figure 5.
 
 - **Evidence**  `spectrum/raw/spectrum.csv`
 - **Code**  `spectrum/run_spectrum.py`, `spectrum/verify_spectrum.py`, `plots/collect.py`, `plots/draw.py`
@@ -303,7 +305,7 @@ Full and restricted banks share the truss computation. Use [costs](experiments/t
 
 ## Table S2 · Ordered partial replay
 
-§4.1 · Intel Xeon Platinum 8573C · Linux, C++20, Python, authenticated inputs and rendering stack. Shared preparation and ordered replay. Take the total on each paired run before summarizing.
+§4.2 · Intel Xeon Platinum 8573C · Linux, C++20, Python, authenticated inputs and rendering stack. Shared preparation and ordered replay. Take the total on each paired run before summarizing.
 
 - **Evidence**  `sampling/results/raw/V.jsonl`, `sampling/results/processed/phase-medians.csv`, `sampling/results/processed/V.csv`
 - **Code**  `sampling/scripts/process.py`, `sampling/src/significance.cpp`, `sampling/scripts/table.py`
@@ -329,12 +331,20 @@ python3 -B scripts/verify_controls.py
 - The [census archive](history/CorePair_PVLDB_Artifact.zip) contains `CorePair_PVLDB_Artifact/legacy/results/degree_swaps.csv` and `rollback_controls.csv` in the same directory. [Notes source](docs/tex/technical_notes.tex) gives the rounded values.
 - The same command checks the separate aggregate counts in §7.2. It matches the three plan receipts in `mixed/results/*_ledgers.csv` once per input, excludes point queries, and compares each Boolean slice with the corresponding resident unit-weight result.
 
+<a id="ts25"></a>
+
+## Table S25 · Local grouping in the active join
+
+§3.1 and §5 · AMD EPYC 9V74. The [108 matched triples](local_join/results/paired.csv) cover six cycle banks and three real graphs. Each timing excludes singleton profiling. The [counts](local_join/results/counts.csv) record how many union tests each loop performs.
+
+Run `python3 -B local_join/summarize.py` to reproduce [the rows](docs/tex/localrows.tex). See the [experiment instructions](local_join/README.md) for the independent checks and full-bank runs.
+
 ## Additional panels and proofs
 
 | Exhibit | Local evidence |
 | --- | --- |
 | Algorithm 2 | [Plan A](experiments/gate/PLAN_A.md) and [all 1,512 checks](experiments/gate/logs/plan.json) |
-| Figure 4d | [Controlled propagation](experiments/cut/summary.csv), bounded and symbolic AstroPh rows |
+| Figure 3d | [Controlled propagation](experiments/cut/summary.csv), bounded and symbolic AstroPh rows |
 | Table 5b | [File sizes](directory/results/capacity.csv) and [wall times](directory/results/summary.csv) |
 | Table 5c | [GS and Plan C](experiments/gs/results/summary.json) with reset charged per request |
 | Tables S3–S4 | [Context proof](experiments/equiv/PROOF.md) and [nested cases](experiments/equiv/nested.csv) |

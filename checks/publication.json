@@ -5,59 +5,60 @@
     "displays": {
       "F1": 2,
       "F2": 3,
-      "F3": 6,
+      "F3": 7,
       "F4": 7,
       "F5": 8,
       "F6": 8,
       "F7": 10,
       "F8": 12,
       "T1": 4,
-      "T2": 6,
+      "T2": 5,
       "T3": 6,
-      "T4": 7,
+      "T4": 8,
       "T5": 9,
       "T6": 9,
-      "T7": 9,
+      "T7": 10,
       "T8": 12,
       "T9": 12
     },
     "numbered_results": {
       "1": 2,
       "2": 2,
-      "3": 3,
-      "4": 3,
+      "3": 2,
+      "4": 2,
       "5": 3,
       "6": 3,
       "7": 3,
-      "8": 5,
-      "9": 10,
+      "8": 4,
+      "9": 5,
       "10": 10,
-      "11": 11
+      "11": 11,
+      "12": 11
     },
     "references": [
       13,
       14
     ],
-    "citation_keys": 47,
+    "citation_keys": 48,
     "algorithms": {
-      "1": 4,
+      "1": 3,
       "2": 4
     },
     "file": "CorePair_PVLDB2027.pdf",
     "body_pages": 12,
-    "citation_groups": 48,
+    "citation_groups": 43,
     "max_citation_group": 4
   },
-  "sources_sha256": "6155cd87a497552067495dc9c9d1ea92e247d4a4fef7cb5ff3933da0ed885311",
+  "sources_sha256": "7fc6cc665f7f1ac4ddcaf5b72a29f4329ba205bf2ac8f1011220e9673396e1ec",
   "technical_notes": {
     "file": "docs/technical_notes.pdf",
-    "sha256": "201af814c09451f499a61bcb0d4c05f457d6f3330a7be6650fd10c7bdece9bce",
-    "pages": 14,
+    "sha256": "33a7cd9da70242d3b5f5cddd8715f802978b47524b3190e11441b7a9d9e66790",
+    "pages": 15,
     "displays": {
       "FS1": 1,
       "FS2": 1,
-      "TS1": 1,
       "FS3": 2,
+      "TS1": 1,
       "TS2": 2,
       "TS3": 3,
       "TS4": 4,
@@ -80,12 +81,13 @@
       "TS21": 13,
       "TS22": 13,
       "TS23": 13,
-      "TS24": 14
+      "TS24": 14,
+      "TS25": 15
     },
     "title": "CorePair: Technical and Reproducibility Notes"
   },
   "source_package_file": "CorePair_LaTeX.zip",
-  "citation_index_sha256": "74a3af20059ce172971ccfb704385d0754ec4a6af994a9a9e063527159744b73",
+  "citation_index_sha256": "2c0913e544d8f98bff609c69d7f0c87bc6bf0d6ec05add69564676d73c4d842a",
   "ledger": {
     "noncitation_id_ranges": [
       [
@@ -99,7 +101,7 @@
     ],
     "kind_counts": {
       "Abstract": 15,
-      "Citation": 47,
+      "Citation": 48,
       "Controlled": 15,
       "Core": 37,
       "Example": 5,
@@ -114,7 +116,7 @@
       "Trace": 5,
       "Validation": 2
     },
-    "claim_sha256": "9e7b6977ee7601eb9f2687a09b3cf8c3e903bef4ff1aec16c99bece526d4e18d",
-    "links_sha256": "e21434937c8367656df30652a01918f59b48b398cb603284308b1705bce80963"
+    "claim_sha256": "a0182b6f2f3956fc3799488cb37418f523b4642b756d430aabe72e596dad0b77",
+    "links_sha256": "a39d470e2c6fcdad3ae1b84de5ac77488c10ec8e3bd27754e527c82592eb240c"
   }
 }
