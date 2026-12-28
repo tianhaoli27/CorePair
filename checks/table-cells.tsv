@@ -55,34 +55,34 @@ table	row	value_column	row_id	value	page	baseline_pt	rendered_row	source
 2	7	6	Pokec, 24	12,446	5	213.0	Pokec, 24 394,640 11,722,411 68,707,453,965,255 17,094,172 42,495,471 12,446 44.11 80.44	Article
 2	7	7	Pokec, 24	44.11	5	213.0	Pokec, 24 394,640 11,722,411 68,707,453,965,255 17,094,172 42,495,471 12,446 44.11 80.44	Article
 2	7	8	Pokec, 24	80.44	5	213.0	Pokec, 24 394,640 11,722,411 68,707,453,965,255 17,094,172 42,495,471 12,446 44.11 80.44	Article
-3	1	1	Amazon, 5	36.7	6	187.0	Amazon, 5 36.7 86.8 0.62 0.98	Article
-3	1	2	Amazon, 5	86.8	6	187.0	Amazon, 5 36.7 86.8 0.62 0.98	Article
-3	1	3	Amazon, 5	0.62	6	187.0	Amazon, 5 36.7 86.8 0.62 0.98	Article
-3	1	4	Amazon, 5	0.98	6	187.0	Amazon, 5 36.7 86.8 0.62 0.98	Article
-3	2	1	AstroPh, 10	1.08	6	197.0	AstroPh, 10 1.08 1.53 0.95 1.01	Article
-3	2	2	AstroPh, 10	1.53	6	197.0	AstroPh, 10 1.08 1.53 0.95 1.01	Article
-3	2	3	AstroPh, 10	0.95	6	197.0	AstroPh, 10 1.08 1.53 0.95 1.01	Article
-3	2	4	AstroPh, 10	1.01	6	197.0	AstroPh, 10 1.08 1.53 0.95 1.01	Article
-3	3	1	DBLP, 10	3.47	6	207.0	DBLP, 10 3.47 8.80 0.81 1.00	Article
-3	3	2	DBLP, 10	8.80	6	207.0	DBLP, 10 3.47 8.80 0.81 1.00	Article
-3	3	3	DBLP, 10	0.81	6	207.0	DBLP, 10 3.47 8.80 0.81 1.00	Article
-3	3	4	DBLP, 10	1.00	6	207.0	DBLP, 10 3.47 8.80 0.81 1.00	Article
-3	4	1	YouTube, 8	16.9	6	216.9	YouTube, 8 16.9 27.2 0.90 1.00	Article
-3	4	2	YouTube, 8	27.2	6	216.9	YouTube, 8 16.9 27.2 0.90 1.00	Article
-3	4	3	YouTube, 8	0.90	6	216.9	YouTube, 8 16.9 27.2 0.90 1.00	Article
-3	4	4	YouTube, 8	1.00	6	216.9	YouTube, 8 16.9 27.2 0.90 1.00	Article
-3	5	1	Wiki-Talk, 10	7.28	6	226.9	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
-3	5	2	Wiki-Talk, 10	9.37	6	226.9	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
-3	5	3	Wiki-Talk, 10	1.04	6	226.9	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
-3	5	4	Wiki-Talk, 10	1.00	6	226.9	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
-3	6	1	Pokec, 8	528.6	6	236.9	Pokec, 8 528.6 501.4 1.05 1.03	Article
-3	6	2	Pokec, 8	501.4	6	236.9	Pokec, 8 528.6 501.4 1.05 1.03	Article
-3	6	3	Pokec, 8	1.05	6	236.9	Pokec, 8 528.6 501.4 1.05 1.03	Article
-3	6	4	Pokec, 8	1.03	6	236.9	Pokec, 8 528.6 501.4 1.05 1.03	Article
-3	7	1	Pokec, 24	248.2	6	246.8	Pokec, 24 248.2 598.3 0.82 1.01	Article
-3	7	2	Pokec, 24	598.3	6	246.8	Pokec, 24 248.2 598.3 0.82 1.01	Article
-3	7	3	Pokec, 24	0.82	6	246.8	Pokec, 24 248.2 598.3 0.82 1.01	Article
-3	7	4	Pokec, 24	1.01	6	246.8	Pokec, 24 248.2 598.3 0.82 1.01	Article
+3	1	1	Amazon, 5	36.7	6	198.0	Amazon, 5 36.7 86.8 0.62 0.98	Article
+3	1	2	Amazon, 5	86.8	6	198.0	Amazon, 5 36.7 86.8 0.62 0.98	Article
+3	1	3	Amazon, 5	0.62	6	198.0	Amazon, 5 36.7 86.8 0.62 0.98	Article
+3	1	4	Amazon, 5	0.98	6	198.0	Amazon, 5 36.7 86.8 0.62 0.98	Article
+3	2	1	AstroPh, 10	1.08	6	208.0	AstroPh, 10 1.08 1.53 0.95 1.01	Article
+3	2	2	AstroPh, 10	1.53	6	208.0	AstroPh, 10 1.08 1.53 0.95 1.01	Article
+3	2	3	AstroPh, 10	0.95	6	208.0	AstroPh, 10 1.08 1.53 0.95 1.01	Article
+3	2	4	AstroPh, 10	1.01	6	208.0	AstroPh, 10 1.08 1.53 0.95 1.01	Article
+3	3	1	DBLP, 10	3.47	6	217.9	DBLP, 10 3.47 8.80 0.81 1.00	Article
+3	3	2	DBLP, 10	8.80	6	217.9	DBLP, 10 3.47 8.80 0.81 1.00	Article
+3	3	3	DBLP, 10	0.81	6	217.9	DBLP, 10 3.47 8.80 0.81 1.00	Article
+3	3	4	DBLP, 10	1.00	6	217.9	DBLP, 10 3.47 8.80 0.81 1.00	Article
+3	4	1	YouTube, 8	16.9	6	227.9	YouTube, 8 16.9 27.2 0.90 1.00	Article
+3	4	2	YouTube, 8	27.2	6	227.9	YouTube, 8 16.9 27.2 0.90 1.00	Article
+3	4	3	YouTube, 8	0.90	6	227.9	YouTube, 8 16.9 27.2 0.90 1.00	Article
+3	4	4	YouTube, 8	1.00	6	227.9	YouTube, 8 16.9 27.2 0.90 1.00	Article
+3	5	1	Wiki-Talk, 10	7.28	6	237.9	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
+3	5	2	Wiki-Talk, 10	9.37	6	237.9	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
+3	5	3	Wiki-Talk, 10	1.04	6	237.9	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
+3	5	4	Wiki-Talk, 10	1.00	6	237.9	Wiki-Talk, 10 7.28 9.37 1.04 1.00	Article
+3	6	1	Pokec, 8	528.6	6	247.8	Pokec, 8 528.6 501.4 1.05 1.03	Article
+3	6	2	Pokec, 8	501.4	6	247.8	Pokec, 8 528.6 501.4 1.05 1.03	Article
+3	6	3	Pokec, 8	1.05	6	247.8	Pokec, 8 528.6 501.4 1.05 1.03	Article
+3	6	4	Pokec, 8	1.03	6	247.8	Pokec, 8 528.6 501.4 1.05 1.03	Article
+3	7	1	Pokec, 24	248.2	6	257.8	Pokec, 24 248.2 598.3 0.82 1.01	Article
+3	7	2	Pokec, 24	598.3	6	257.8	Pokec, 24 248.2 598.3 0.82 1.01	Article
+3	7	3	Pokec, 24	0.82	6	257.8	Pokec, 24 248.2 598.3 0.82 1.01	Article
+3	7	4	Pokec, 24	1.01	6	257.8	Pokec, 24 248.2 598.3 0.82 1.01	Article
 4	1	1	Input vertices	3,997,962	8	512.0	Input vertices 3,997,962 3,072,441	Article
 4	1	2	Input vertices	3,072,441	8	512.0	Input vertices 3,997,962 3,072,441	Article
 4	2	1	Input edges	34,681,189	8	522.0	Input edges 34,681,189 117,185,083	Article
@@ -221,48 +221,48 @@ S1	6	3	100\%	1.574	1	598.0	100% 133.8 4.31 1.574 0.112 1.904 0.063	docs/technica
 S1	6	4	100\%	0.112	1	598.0	100% 133.8 4.31 1.574 0.112 1.904 0.063	docs/technical_notes.pdf
 S1	6	5	100\%	1.904	1	598.0	100% 133.8 4.31 1.574 0.112 1.904 0.063	docs/technical_notes.pdf
 S1	6	6	100\%	0.063	1	598.0	100% 133.8 4.31 1.574 0.112 1.904 0.063	docs/technical_notes.pdf
-7	1	1	Singleton $a$	9.73	9	581.3	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
-7	1	2	Singleton $a$	9.63	9	581.3	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
-7	1	3	Singleton $a$	65.37	9	581.3	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
-7	1	4	Singleton $a$	64.41	9	581.3	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
-7	1	5	Singleton $a$	99.99995	9	581.3	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
-7	1	6	Singleton $a$	80.64	9	581.3	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
-7	2	1	Highest degree	0	9	591.3	Highest degree 0 0 0 0 0 0	Article
-7	2	2	Highest degree	0	9	591.3	Highest degree 0 0 0 0 0 0	Article
-7	2	3	Highest degree	0	9	591.3	Highest degree 0 0 0 0 0 0	Article
-7	2	4	Highest degree	0	9	591.3	Highest degree 0 0 0 0 0 0	Article
-7	2	5	Highest degree	0	9	591.3	Highest degree 0 0 0 0 0 0	Article
-7	2	6	Highest degree	0	9	591.3	Highest degree 0 0 0 0 0 0	Article
-7	3	1	Lowest degree	4.61	9	601.2	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
-7	3	2	Lowest degree	6.90	9	601.2	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
-7	3	3	Lowest degree	47.76	9	601.2	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
-7	3	4	Lowest degree	50.74	9	601.2	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
-7	3	5	Lowest degree	99.99998	9	601.2	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
-7	3	6	Lowest degree	91.04	9	601.2	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
-7	4	1	Degree screen	0.000253	9	611.2	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
-7	4	2	Degree screen	8.57	9	611.2	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
-7	4	3	Degree screen	0.000177	9	611.2	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
-7	4	4	Degree screen	33.31	9	611.2	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
-7	4	5	Degree screen	3.41	9	611.2	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
-7	4	6	Degree screen	92.27	9	611.2	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
-7	5	1	Excess $b$	4.02	9	621.1	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
-7	5	2	Excess $b$	16.57	9	621.1	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
-7	5	3	Excess $b$	38.46	9	621.1	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
-7	5	4	Excess $b$	73.56	9	621.1	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
-7	5	5	Excess $b$	71.12	9	621.1	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
-7	5	6	Excess $b$	100	9	621.1	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
-7	6	1	Hidden $h$	0.00161	9	631.1	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
-7	6	2	Hidden $h$	31.39	9	631.1	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
-7	6	3	Hidden $h$	0.000450	9	631.1	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
-7	6	4	Hidden $h$	84.23	9	631.1	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
-7	6	5	Hidden $h$	3.27	9	631.1	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
-7	6	6	Hidden $h$	100	9	631.1	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
-7	7	1	Propagated $c$	0.00161	9	641.1	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
-7	7	2	Propagated $c$	31.35	9	641.1	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
-7	7	3	Propagated $c$	0.000450	9	641.1	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
-7	7	4	Propagated $c$	84.23	9	641.1	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
-7	7	5	Propagated $c$	4.56	9	641.1	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
-7	7	6	Propagated $c$	87.87	9	641.1	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+7	1	1	Singleton $a$	9.73	10	167.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	1	2	Singleton $a$	9.63	10	167.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	1	3	Singleton $a$	65.37	10	167.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	1	4	Singleton $a$	64.41	10	167.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	1	5	Singleton $a$	99.99995	10	167.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	1	6	Singleton $a$	80.64	10	167.5	Singleton 𝑎 9.73 9.63 65.37 64.41 99.99995 80.64	Article
+7	2	1	Highest degree	0	10	177.5	Highest degree 0 0 0 0 0 0	Article
+7	2	2	Highest degree	0	10	177.5	Highest degree 0 0 0 0 0 0	Article
+7	2	3	Highest degree	0	10	177.5	Highest degree 0 0 0 0 0 0	Article
+7	2	4	Highest degree	0	10	177.5	Highest degree 0 0 0 0 0 0	Article
+7	2	5	Highest degree	0	10	177.5	Highest degree 0 0 0 0 0 0	Article
+7	2	6	Highest degree	0	10	177.5	Highest degree 0 0 0 0 0 0	Article
+7	3	1	Lowest degree	4.61	10	187.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	3	2	Lowest degree	6.90	10	187.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	3	3	Lowest degree	47.76	10	187.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	3	4	Lowest degree	50.74	10	187.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	3	5	Lowest degree	99.99998	10	187.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	3	6	Lowest degree	91.04	10	187.4	Lowest degree 4.61 6.90 47.76 50.74 99.99998 91.04	Article
+7	4	1	Degree screen	0.000253	10	197.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	4	2	Degree screen	8.57	10	197.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	4	3	Degree screen	0.000177	10	197.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	4	4	Degree screen	33.31	10	197.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	4	5	Degree screen	3.41	10	197.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	4	6	Degree screen	92.27	10	197.4	Degree screen 0.000253 8.57 0.000177 33.31 3.41 92.27	Article
+7	5	1	Excess $b$	4.02	10	207.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	5	2	Excess $b$	16.57	10	207.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	5	3	Excess $b$	38.46	10	207.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	5	4	Excess $b$	73.56	10	207.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	5	5	Excess $b$	71.12	10	207.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	5	6	Excess $b$	100	10	207.4	Excess 𝑏 4.02 16.57 38.46 73.56 71.12 100	Article
+7	6	1	Hidden $h$	0.00161	10	217.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	6	2	Hidden $h$	31.39	10	217.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	6	3	Hidden $h$	0.000450	10	217.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	6	4	Hidden $h$	84.23	10	217.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	6	5	Hidden $h$	3.27	10	217.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	6	6	Hidden $h$	100	10	217.3	Hidden ℎ 0.00161 31.39 0.000450 84.23 3.27 100	Article
+7	7	1	Propagated $c$	0.00161	10	227.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+7	7	2	Propagated $c$	31.35	10	227.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+7	7	3	Propagated $c$	0.000450	10	227.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+7	7	4	Propagated $c$	84.23	10	227.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+7	7	5	Propagated $c$	4.56	10	227.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
+7	7	6	Propagated $c$	87.87	10	227.3	Propagated 𝑐 0.00161 31.35 0.000450 84.23 4.56 87.87	Article
 9	1	1	Bitcoin Alpha	24,186	12	526.7	Bitcoin Alpha 24,186 8 0 1,425 0.35%	Article
 9	1	2	Bitcoin Alpha	8	12	526.7	Bitcoin Alpha 24,186 8 0 1,425 0.35%	Article
 9	1	3	Bitcoin Alpha	0	12	526.7	Bitcoin Alpha 24,186 8 0 1,425 0.35%	Article
