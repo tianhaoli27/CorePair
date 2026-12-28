@@ -49,10 +49,10 @@
     "citation_groups": 43,
     "max_citation_group": 4
   },
-  "sources_sha256": "7fc6cc665f7f1ac4ddcaf5b72a29f4329ba205bf2ac8f1011220e9673396e1ec",
+  "sources_sha256": "8ed312098f016f2072284113182dde1fcf7c340d7ba9c1ad9fa8d52c6ce64805",
   "technical_notes": {
     "file": "docs/technical_notes.pdf",
-    "sha256": "33a7cd9da70242d3b5f5cddd8715f802978b47524b3190e11441b7a9d9e66790",
+    "sha256": "24824dafcb3ec823e6f19249352905280e4f7538984c623a90a1b385a2845d01",
     "pages": 15,
     "displays": {
       "FS1": 1,
